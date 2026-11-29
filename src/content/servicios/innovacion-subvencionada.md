@@ -1,24 +1,25 @@
 ---
 title: "Innovación Subvencionada"
 shortTitle: "Innovación"
-tagline: "Identificamos ayudas públicas y preparamos tu proyecto"
-summary: "Comprobamos qué convocatorias públicas están abiertas y encajan con tu empresa, y preparamos la memoria técnica y la documentación de la solicitud. Si no hay una ayuda vigente que encaje, te lo decimos antes de que pierdas tiempo con ella."
-description: "Identificamos ayudas públicas y preparamos proyectos cuando existe una convocatoria vigente que encaja con tu empresa. Antes comprobamos el estado, el plazo, la elegibilidad y las bases oficiales. IA360 2026/2027 figura cerrada y Red.es sitúa el fin del proyecto inicial KTED en marzo de 2026; no damos por abierta una convocatoria sucesora."
+tagline: "Preparamos la solicitud y desarrollamos tu proyecto de IA"
+summary: "OSIX Tech prepara la solicitud de ayudas y desarrolla proyectos de IA para empresas de Galicia y España. Antes revisamos los plazos, los requisitos y las bases de cada convocatoria."
+description: "OSIX Tech prepara la solicitud de ayudas y desarrolla proyectos de IA para empresas de Galicia y España. Revisamos las bases y la elegibilidad antes de recomendar una convocatoria; la concesión depende del organismo que la gestiona."
 order: 3
 icon: "lightbulb"
 serviceType: "Innovation and Grants Consulting"
-updated: "2026-11-23"
+updated: "2026-11-29"
 problem:
   title: "Hay ayudas, pero no sabes cuáles encajan"
   body: "Existen convocatorias públicas que podrían financiar tu próximo proyecto, pero encontrar las que encajan con tu empresa y diseñar un proyecto que cumpla los requisitos es un trabajo en sí mismo."
 solution:
-  title: "Comprobamos la convocatoria y diseñamos el proyecto"
-  body: "Analizamos tu empresa y revisamos las bases oficiales, el plazo y la elegibilidad antes de recomendar una solicitud. Si no hay una convocatoria abierta que encaje, te lo decimos con claridad."
+  title: "De la solicitud al desarrollo del proyecto"
+  body: "Analizamos tu empresa y revisamos las bases oficiales, el plazo y la elegibilidad antes de recomendar una solicitud. Preparamos la memoria y la documentación, y desarrollamos la solución acordada. Si no hay una convocatoria abierta que encaje, te lo decimos con claridad."
 highlightsTitle: "Prepara tu proyecto con las bases en la mano"
 highlights:
   - "Comprobación de convocatorias, plazos y requisitos oficiales"
   - "Diseño del proyecto adaptado a las bases vigentes"
   - "Memoria técnica y documentación de solicitud"
+  - "Desarrollo de la solución de IA acordada"
   - "Solo recomendamos solicitar ayudas con plazo confirmado"
 stats:
   - value: "OK"
@@ -37,6 +38,12 @@ guides:
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "cuanto-tarda-ia-primeros-resultados-pyme-espana"
 ---
+
+## Un proyecto de IA financiado
+
+OSIX desarrolló ALIA, una herramienta para analizar galego hablado. Su caso de uso fue seleccionado y financiado dentro de la colaboración con el Proxecto Nós de la USC. La demo está en producción; su uso externo observable es mínimo. Esto muestra el desarrollo de un proyecto financiado, no acredita la gestión de su solicitud.
+
+[Ver el caso de ALIA](/casos/alia-galego/)
 
 ## Estado de las convocatorias
 
