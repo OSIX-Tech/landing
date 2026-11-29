@@ -3,12 +3,12 @@ title: "Automatización con IA para empresas de distribución"
 shortTitle: "Distribución"
 tagline: "Pedidos, albaranes, facturas de proveedores y ofertas de una distribuidora o un mayorista, preparados por IA dentro del ERP que ya usa. En producción en dos distribuidoras desde febrero y marzo de 2026."
 summary: "OSIX Tech automatiza con IA los procesos de distribuidoras y mayoristas en España: la entrada de pedidos por correo, PDF o foto, los albaranes y facturas de proveedores hacia el ERP, y los borradores de oferta a partir del histórico de precios. Los flujos de documentos y de correo están en producción en Roydisa e ICIGA."
-description: "OSIX Tech, desde Santiago de Compostela, automatiza con IA los procesos de empresas de distribución y mayoristas en España: pedidos por correo, PDF o foto, albaranes y facturas de proveedores al ERP y borradores de oferta con el precio trazado, sin cambiar de ERP."
+description: "Si los pedidos se pierden entre correos y llamadas, OSIX Tech puede preparar un registro común para tu distribuidora, conectado al ERP que ya usas y con revisión humana."
 seoTitle: "Automatización con IA para distribuidoras y mayoristas en España | OSIX Tech"
 order: 11
 icon: "file"
 serviceType: "AI Process Automation for Distribution Companies"
-updated: "2026-11-20"
+updated: "2026-11-29"
 problem:
   title: "En una distribuidora, el trabajo entra en forma de papel y correo"
   body: "Pedidos de clientes por correo, foto o PDF, albaranes de varias delegaciones, facturas de proveedores y peticiones de oferta sobre catálogos de miles de referencias. Alguien los lee, los busca en el ERP y los vuelve a teclear, y la cola crece justo en los días de más entradas."
@@ -49,7 +49,15 @@ guides:
   - "integrar-erp-crm-sistemas-pyme"
 ---
 
-En OSIX Tech automatizamos con IA los procesos de empresas de distribución y mayoristas en España, desde Santiago de Compostela: la entrada de pedidos por correo, PDF o foto, los albaranes y facturas de proveedores hacia el ERP, los borradores de oferta a partir del histórico de precios y el registro del correo comercial en el CRM. Trabajamos sobre el ERP que la distribuidora ya usa y una persona aprueba lo que tiene consecuencias. Tenemos dos sistemas en producción en distribuidoras, con sus cifras y sus límites publicados.
+## Si los pedidos llegan por todas partes, empieza por un registro común
+
+OSIX Tech puede desarrollar un flujo para reunir los pedidos de una distribuidora en un registro común. Los correos y sus adjuntos pueden procesarse; los pedidos por teléfono o WhatsApp pueden registrarse a mano. Una integración automática de esos canales se estudia según los accesos disponibles. El equipo revisa los datos antes de confirmar el pedido y la integración se diseña alrededor del ERP existente, sin exigir su sustitución.
+
+En ICIGA, el sistema clasifica el correo comercial, incluidos pedidos, prepara propuestas de respuesta y registra transacciones en un CRM. En Roydisa, otro flujo procesa documentos de proveedores, no pedidos de clientes: trató más de 30.000 ficheros y tardó 27 segundos de mediana de la foto al Excel. Son resultados de esos procesos concretos, no una garantía para todos los canales o documentos.
+
+[Ver el caso de ICIGA](/casos/iciga-correo-crm/)
+
+[Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
 
 <figure>
   <img src="/brand-logo-512.png" alt="Logotipo de OSIX Tech" width="120" height="120" style="width: 120px; max-width: 100%; height: auto; margin: 0; border: 0;" />
