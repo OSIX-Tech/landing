@@ -8,7 +8,7 @@ seoTitle: "Automatización de ofertas y presupuestos industriales | OSIX Tech"
 order: 6
 icon: "calculator"
 serviceType: "Quote and Proposal Automation"
-updated: "2026-11-19"
+updated: "2026-11-29"
 problem:
   title: "La petición llega por correo y la oferta se monta a mano"
   body: "El cliente escribe, manda una foto de su lista o adjunta un Excel, y alguien tiene que leerla, buscar cada referencia en el catálogo, comprobar la tarifa y el descuento pactado y montar el documento. Con años de presupuestos guardados en el ERP, la información existe, pero nadie puede consultarla al ritmo de una conversación."
@@ -41,6 +41,14 @@ guides:
   - "automatizar-documentos-sin-perder-revision-humana"
   - "bandeja-compartida-crm-sin-copiar-correos"
 ---
+
+## Si las operaciones de una fábrica dependen del papel, empieza por un proceso
+
+OSIX Tech puede estudiar cómo pasar documentos y ofertas de una empresa industrial a un flujo digital, sin exigir que sustituya su ERP. Empezamos por identificar qué documento entra, qué datos necesita el equipo y quién debe revisarlos. Si el trabajo requiere control de maquinaria o robótica de planta, este servicio de automatización documental no es esa solución.
+
+El caso publicado más cercano es Roydisa, una distribuidora de suministros industriales, no una fábrica: OSIX procesa fotos y PDF de documentos de proveedores y entrega los datos en Excel. En la ventana medida se trataron más de 30.000 ficheros, con 27 segundos de mediana de la foto al Excel. El resultado no mide la precisión de cada campo ni demuestra una implantación de órdenes de trabajo o controles de calidad en planta.
+
+[Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
 
 ## OSIX Tech automatiza la tramitación de presupuestos en una empresa industrial
 
