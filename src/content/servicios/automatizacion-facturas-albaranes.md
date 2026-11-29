@@ -8,7 +8,7 @@ seoTitle: "Automatización de facturas y albaranes de proveedores con OCR | OSIX
 order: 4
 icon: "scan"
 serviceType: "Document Automation and OCR"
-updated: "2026-11-07"
+updated: "2026-11-29"
 problem:
   title: "El proveedor manda el documento y alguien lo copia a mano"
   body: "Cada albarán o factura que llega en foto o PDF termina en una pantalla, tecleado por una persona. En Roydisa son más de 5.000 documentos al mes, unas 166 horas de tecleo, y la cola crece justo en los días de más entradas."
@@ -56,6 +56,10 @@ guides:
   - "integrar-erp-crm-sistemas-pyme"
   - "automatizar-gestion-pedidos-distribuidora-galicia"
 ---
+
+## Si tecleas albaranes a mano, empieza por los documentos que más se repiten
+
+OSIX Tech automatiza la lectura de albaranes y facturas para reducir la copia manual de datos en administración. El flujo puede preparar los datos para el programa de contabilidad o ERP que ya usas, sin migrarlo, según las opciones de integración disponibles. En Roydisa, el flujo construido por OSIX procesó más de 30.000 ficheros y dejó los datos en Excel en una mediana de 27 segundos desde la foto. Es el resultado de ese proceso concreto, no una garantía de precisión ni de ahorro para otra empresa. [Consulta el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/).
 
 > **Prueba en producción:** En Roydisa, el flujo que montamos en OSIX Tech lleva desde el 12 de marzo de 2026 procesando documentos de proveedores. Ha tratado **más de 30.000 ficheros**, la mediana desde la foto hasta el Excel es de **27 segundos** y el **88 %** termina en menos de un minuto. El **0,04 %** es el error técnico del flujo, no una medida de precisión por campo. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/).
 
