@@ -1,23 +1,23 @@
 ---
 title: "Consultoría de IA e integración con ERP y CRM"
 shortTitle: "Consultoría"
-tagline: "Diagnosticamos en tu empresa y construimos el sistema. La consultoría no acaba en un informe."
-summary: "Consultoría de IA para pymes de Galicia y España. Entramos en la empresa, decidimos qué procesos merecen automatizarse, construimos el sistema y publicamos lo que rinde en producción. Si no merece la pena, te lo decimos antes de presupuestar."
-description: "OSIX Tech es una consultora de IA y desarrollo de software a medida en Santiago de Compostela. Integramos la inteligencia artificial con el ERP y el CRM que la empresa ya utiliza, sin sustituirlos. Diagnosticamos dentro de la empresa y el mismo equipo construye el sistema. Después se publica lo que rinde en producción, con su ventana de medición y sus límites."
+tagline: "Consultoría y desarrollo de IA en remoto para pymes de toda España, con visitas cuando el proyecto lo necesita."
+summary: "Consultoría de IA para pymes de Galicia y del resto de España. Trabajamos en remoto, analizamos el proceso y construimos el sistema. Las visitas se acuerdan según el proyecto."
+description: "OSIX Tech es una consultora de IA y automatización con sede en Santiago de Compostela que trabaja en remoto con pymes de toda España. El mismo equipo analiza el proceso, construye la solución e integra la IA con los sistemas que la empresa ya utiliza."
 seoTitle: "Integración de IA con tu ERP y CRM | Consultoría OSIX Tech"
 order: 2
 icon: "compass"
 serviceType: "Digital Transformation, AI and Systems Integration Consulting"
-updated: "2026-10-30"
+updated: "2026-11-29"
 problem:
   title: "La IA está en el presupuesto y no en la operativa"
   body: "La dirección aprobó explorar inteligencia artificial, alguien probó ChatGPT y meses después ningún proceso ha cambiado. En una pyme el problema casi nunca es el modelo: es que nadie ha mirado cómo se trabaja de verdad, ni quién va a construir lo que salga del análisis."
 solution:
   title: "Diagnostica, construye y mide el mismo equipo"
-  body: "Siete personas en Santiago de Compostela. Quien visita tu empresa es quien decide la arquitectura y quien programa. Si el proceso no merece automatizarse, te lo decimos y el encargo termina ahí."
+  body: "Un equipo en Santiago de Compostela que analiza el proceso y construye el sistema, tanto en remoto como en visitas acordadas. Si el proceso no merece automatizarse, te lo decimos y el encargo termina ahí."
 highlightsTitle: "Qué incluye un encargo de consultoría"
 highlights:
-  - "Visita a la empresa y análisis del proceso real, no del organigrama"
+  - "Análisis del proceso real en remoto o mediante una visita acordada"
   - "Informe con oportunidades, estimación de ahorro y plan priorizado"
   - "Construcción del sistema por el equipo que hizo el diagnóstico"
   - "Medición en producción publicada, con su ventana y sus límites"
@@ -57,7 +57,7 @@ guides:
 
 Una consultoría de IA en una pyme sirve para decidir qué procesos merecen automatizarse antes de gastar dinero en construirlos: se analiza cómo se trabaja hoy, se prioriza por ahorro y riesgo, y se define el plan. En OSIX ese análisis y la construcción posterior los hace el mismo equipo de Santiago de Compostela, así que el resultado del encargo es un sistema en producción, no una presentación.
 
-La diferencia con una gran consultora no es de metodología, es de quién ejecuta. Aquí quien visita la empresa es quien decide la arquitectura y quien programa. Eso significa que el plan que se entrega no se puede quedar en abstracto: lo va a construir la misma persona que lo escribió.
+La diferencia con una gran consultora no es de metodología, es de quién ejecuta. Aquí el equipo que analiza el proceso también decide la arquitectura y programa. El trabajo puede empezar en remoto; si el proyecto requiere una visita, la acordamos.
 
 ## La consultoría acaba en un sistema en producción, o no ha servido
 
@@ -65,14 +65,13 @@ La historia que más oímos es la misma. Alguien hizo una prueba con IA que func
 
 Lo que cambia el resultado no es el modelo, es el orden. Primero se mira el proceso real, con la persona que lo ejecuta cada día. Después se decide si merece automatizarse y con qué herramientas, incluidas las que ya están pagadas. Y solo entonces se construye, por fases, con algo usable al final de cada una.
 
-## Un encargo va de la visita a la medición en seis pasos
+## Cómo trabajamos en remoto desde la primera conversación
 
-1. **Visita a la empresa.** Vemos cómo se trabaja: qué se teclea, qué se copia, dónde se pierden las horas y qué no merece automatizarse. Si no necesitas nada, te lo decimos y ahí termina.
-2. **Informe en menos de 24 horas.** Las oportunidades concretas, con la estimación de ahorro y el orden en que conviene atacarlas.
-3. **Plan priorizado en menos de una semana.** Alcance por fases y presupuesto escrito antes de empezar. La fase siguiente no se compromete hasta ver la anterior.
-4. **Primera demo funcional en dos semanas.** Si el proyecto sigue adelante, la primera entrega es una parte del flujo funcionando. No es una maqueta: es lo que va a usar tu equipo.
-5. **Sistema en producción por fases.** Integrado con el ERP, el CRM, el correo y las carpetas que ya usáis, sin cambiar de sistemas para meter los nuestros.
-6. **Medición publicada.** Cada caso en producción indica la ventana medida, la fuente de las cifras y lo que esas cifras no demuestran. Si el sistema no mejora lo que decía, se ve en esa medición.
+1. **Primera conversación.** Por videollamada hablamos del problema y de lo que necesita tu equipo. La consulta inicial es gratuita.
+2. **Análisis del proceso.** Revisamos con las personas que lo conocen qué datos entran, qué sistemas intervienen y qué tareas merece la pena automatizar. Para proyectos en Galicia, el primer diagnóstico se hace en la empresa; fuera de Galicia, trabajamos en remoto y acordamos una visita si el proyecto la necesita.
+3. **Propuesta por escrito.** Definimos el alcance por fases y el presupuesto antes de empezar. Si no tiene sentido automatizar el proceso, te lo decimos.
+4. **Construcción y pruebas.** El equipo que analiza el proceso construye la solución y comprueba las integraciones con los sistemas existentes. El plazo depende del alcance y de las pruebas necesarias.
+5. **Puesta en producción y continuidad.** Acordamos cómo entregar el sistema y qué soporte se necesita. La cobertura, los horarios, las exclusiones y los tiempos de respuesta se definen por escrito para cada proyecto.
 
 ## Integrar IA en tu ERP y CRM
 
@@ -116,6 +115,6 @@ Está desarrollado en la guía de [cómo trabajar con una consultora de IA sin p
 
 ## Dónde estamos y con quién trabajamos
 
-La oficina está en Santiago del Estero, 2-4, 1G, 15702 Santiago de Compostela. Cuando el proyecto está en Galicia, el primer diagnóstico se hace en la empresa. Con el resto de España se trabaja en remoto y el equipo se desplaza cuando el proyecto lo necesita.
+La oficina está en Santiago del Estero, 2-4, 1G, 15702 Santiago de Compostela. Trabajamos en remoto con empresas de cualquier punto de España. Para proyectos en Galicia, el primer diagnóstico se hace en la empresa; en el resto de España, el equipo se desplaza cuando el proyecto lo necesita.
 
 Somos siete personas. La ventaja de un equipo así no es la antigüedad: es el ritmo, que hables siempre con quien construye, y que la IA multiplique a siete personas en lugar de sumar capas de gestión. El equipo y cómo trabajamos están en [quiénes somos](/nosotros/). Si lo que necesitas es construir software, está en [desarrollo a medida](/servicios/desarrollo-a-medida/); y si el proyecto depende de una convocatoria de ayudas, en [innovación subvencionada](/servicios/innovacion-subvencionada/).
