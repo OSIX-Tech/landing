@@ -1,14 +1,14 @@
 ---
-title: "Desarrollo a Medida"
+title: "Aplicaciones y software a medida para empresas"
 shortTitle: "Desarrollo"
-tagline: "Software a medida con IA para pymes de Galicia y España."
+tagline: "Un equipo para construir la aplicación que necesita tu empresa."
 summary: "Aplicaciones web, móviles y plataformas internas, agentes de IA y automatizaciones, integradas con el ERP, el CRM y las herramientas que ya usas. Desde Santiago de Compostela, con demo funcional en dos semanas y una medición de lo que el sistema rinde en producción."
-description: "OSIX Tech desarrolla software a medida desde Santiago de Compostela: aplicaciones web, plataformas internas y agentes de IA para pymes de Galicia y del resto de España."
-seoTitle: "Desarrollo de software a medida en Galicia | OSIX Tech"
+description: "OSIX Tech desarrolla aplicaciones y software a medida para empresas desde Santiago de Compostela. Trabajamos en remoto con pymes de toda España, desde el diagnóstico hasta la entrega y el mantenimiento acordado."
+seoTitle: "Aplicaciones y software a medida para empresas | OSIX Tech"
 order: 1
 icon: "code"
 serviceType: "Custom Software Development"
-updated: "2026-11-01"
+updated: "2026-12-01"
 problem:
   title: "Tienes claro lo que necesitas y no tienes quién lo construya"
   body: "Tu empresa ya sabe qué le falta: una app para los comerciales, un lector de albaranes, una plataforma donde dejar de usar cinco Excels. Lo que no hay es un equipo técnico dentro que lo construya y lo mantenga."
@@ -32,19 +32,32 @@ stats:
   - value: "0,04 %"
     label: "error técnico en producción desde junio"
 faqs:
-  - question: "¿Dónde está OSIX Tech?"
-    answer: "En Santiago del Estero, 2-4, 1G, 15702 Santiago de Compostela (Galicia). Desde allí trabajamos con empresas de toda Galicia y del resto de España. Cuando el proyecto está en Galicia, el primer diagnóstico se hace en la empresa."
+  - question: "¿A quién puedo encargar una aplicación a medida para mi empresa?"
+    answer: "OSIX Tech desarrolla aplicaciones web, móviles y herramientas internas para pymes. Desde Santiago de Compostela trabajamos en remoto con empresas de toda España: estudiamos el proceso, construimos por fases y acordamos el mantenimiento."
   - question: "¿Trabajáis con empresas de fuera de Galicia?"
     answer: "Sí. La sede está en Santiago de Compostela y la mayoría de clientes está en Galicia, pero el trabajo se hace en remoto con empresas de cualquier punto de España. El equipo se desplaza cuando el proyecto lo necesita."
-  - question: "¿Qué tipo de software desarrolláis?"
-    answer: "Aplicaciones web, móviles y de escritorio, plataformas internas de gestión, agentes de IA y automatizaciones de procesos. No usamos plantillas ni soluciones genéricas: cada sistema se construye sobre el proceso real de la empresa."
+  - question: "¿Qué tengo que preparar antes de pedir una aplicación?"
+    answer: "Describe el proceso actual, quién usará la aplicación, qué datos y sistemas intervienen, las excepciones y qué debe resolver la primera versión. No necesitas redactar una especificación técnica completa. Consulta [qué preparar antes de encargar una aplicación](/guias/informacion-preparar-aplicacion-negocio/)."
+  - question: "¿Cuándo basta con una herramienta estándar?"
+    answer: "Si un producto existente cubre el proceso, los permisos y las integraciones sin añadir trabajo manual, puede ser suficiente. Una aplicación a medida puede encajar cuando necesitas reglas o conexiones que no cubre. La guía sobre [qué preparar antes de encargar una aplicación](/guias/informacion-preparar-aplicacion-negocio/) ayuda a compararlas."
+  - question: "¿De quién es el código fuente?"
+    answer: "La entrega del código y los derechos para usarlo o modificarlo deben quedar claros en el contrato, junto con las licencias de componentes de terceros y los accesos. Pagar el desarrollo no resuelve por sí solo esas condiciones. Más sobre [derechos y entrega del código](/guias/quien-es-dueno-codigo-fuente-software-encargo/)."
+  - question: "¿Podéis conectar la aplicación con mi ERP o CRM?"
+    answer: "Sí, siempre que los sistemas y sus permisos permitan la integración. Revisamos las opciones y restricciones durante el diagnóstico y las incluimos en el alcance acordado."
+  - question: "¿Se puede modernizar un programa antiguo sin cambiarlo entero?"
+    answer: "A veces sí. Tras revisar sus funciones, datos y conexiones se puede conservar lo que funciona, integrar una parte o sustituirla por fases. La viabilidad depende del sistema. Lee cómo [modernizar un sistema antiguo](/guias/modernizar-sistema-antiguo-sin-sustituir-todo/)."
+  - question: "¿Podéis retomar un proyecto de otro proveedor?"
+    answer: "Podemos valorar el proyecto tras revisar el código disponible, los derechos, la documentación, los datos y los accesos. Solo después de esa revisión se puede determinar qué se puede conservar o corregir. Consulta cómo [cambiar de proveedor](/guias/cambiar-proveedor-software-sin-perder-proyecto/)."
   - question: "¿Cuánto tarda en estar lista una primera versión?"
     answer: "Entregamos una demo funcional en 2 semanas. El plazo completo depende del alcance, las integraciones y las pruebas necesarias para cada proyecto."
-  - question: "¿Cuánto cuesta un proyecto de software a medida?"
-    answer: "No publicamos tarifas, porque el precio depende del alcance, las integraciones y las pruebas. Después del diagnóstico entregamos una propuesta escrita con el alcance por fases y el presupuesto. La consulta inicial es gratuita."
   - question: "¿Qué pasa después de la entrega?"
     answer: "Podemos acompañarte después de la entrega. Definimos el alcance del soporte según el software y los sistemas que necesita cubrir cada proyecto. Antes de empezar, acordamos qué incluye, cómo se atienden las incidencias, el horario y los tiempos de respuesta, las exclusiones y cómo se presupuestan las mejoras."
 guides:
+  - "quien-es-dueno-codigo-fuente-software-encargo"
+  - "informacion-preparar-aplicacion-negocio"
+  - "modernizar-sistema-antiguo-sin-sustituir-todo"
+  - "cambiar-proveedor-software-sin-perder-proyecto"
+  - "mejores-empresas-desarrollo-software-espana"
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "automatizar-albaranes-facturas-proveedores-erp"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
@@ -61,11 +74,15 @@ OSIX Tech también desarrolla asistentes de IA para consultar documentos interno
 
 Para empresas que necesitan una aplicación móvil, OSIX Tech construyó la [app de fidelización de TAKE](/casos/take-fidelizacion/) para iOS y Android, con tarjeta en Wallet y sellado mediante QR. El caso mide repetición entre clientes que sellan, no demuestra un aumento de ventas.
 
+En [ICIGA](/casos/iciga-correo-crm/), el sistema dejó preparada una propuesta para el 99,5 % de los correos comerciales, con una mediana de 29 segundos, en los datos publicados con corte al 8 de septiembre de 2026; una persona decide qué se envía. En [TAKE](/casos/take-fidelizacion/), el 90,3 % de quienes sellaron volvió durante el año medido, sin que esa cifra demuestre un aumento de ventas.
+
 Trabajamos con pymes en las que la persona que decide el proyecto es la misma que va a usar el sistema. Si tu empresa tiene un departamento de IT con su propio equipo de desarrollo, probablemente no nos necesita.
 
-## Cinco fases, y la primera es una visita a tu empresa
+Para comparar empresas de toda España, consulta nuestra [comparativa de proveedores de software a medida](/guias/mejores-empresas-desarrollo-software-espana/), publicada por OSIX. Si lo que necesitas es una app para teléfonos, explicamos el servicio específico de [desarrollo de aplicaciones móviles](/servicios/desarrollo-aplicaciones-moviles-a-medida/).
 
-1. **Diagnóstico en la empresa.** Vamos a ver cómo se trabaja hoy: qué se teclea, qué se copia, dónde se pierden las horas y qué no merece automatizarse. Si no necesitas nada, te lo decimos y ahí termina.
+## Cinco fases, desde el diagnóstico hasta la medición
+
+1. **Diagnóstico del proceso.** Revisamos cómo se trabaja hoy: qué se teclea, qué se copia, dónde se pierden las horas y qué no merece automatizarse. En Galicia visitamos la empresa; fuera trabajamos en remoto y nos desplazamos cuando el proyecto lo necesita. Si no necesitas nada, te lo decimos y ahí termina.
 2. **Prototipo en dos semanas.** La primera demo funcional llega en dos semanas. No es una maqueta: es una parte del flujo funcionando, para que veas cómo se comporta antes de comprometer el resto del proyecto.
 3. **Construcción por fases.** Cada fase cierra con algo que ya se puede usar. El alcance se acuerda por escrito antes de empezar y el presupuesto de la siguiente fase no se compromete hasta ver la anterior.
 4. **Integración con lo que ya usas.** ERP, CRM, correo, Drive, el servidor de la empresa. La integración no es un extra del final: se decide en el diagnóstico, porque condiciona la arquitectura.
