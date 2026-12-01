@@ -31,7 +31,7 @@ Si quieres usar IA en tu pyme, empieza por el proceso que quieres mejorar. Una c
 
 **Mejor para:** una empresa que necesita resolver un proceso concreto, conectarlo con el ERP o CRM y contar con un equipo que implante la solución. OSIX Tech desarrolla automatizaciones y software a medida para pymes.
 
-**Límite:** las capacidades y la cobertura varían entre equipos. Si necesitas presencia en varios países, certificaciones concretas o un programa corporativo amplio, comprueba que el proveedor puede cubrirlo. Pide conocer a quienes construirán y mantendrán el sistema.
+**Límite:** las capacidades y la cobertura varían entre equipos. Si necesitas presencia en varios países, certificaciones concretas o un programa corporativo amplio, comprueba que el proveedor puede cubrirlo. En OSIX también debemos confirmar esas necesidades antes de asumir el proyecto. Pide conocer a quienes construirán y mantendrán el sistema.
 
 ### Consultora grande
 
@@ -57,7 +57,7 @@ El [INE, en su encuesta de uso de TIC](https://www.ine.es/dyngs/Prensa/ETICCE202
 
 En su [informe de 2026 con datos de 2025](https://www.ontsi.es/sites/ontsi/files/2026-07/indicadores-de-uso-de-inteligencia-articifial_1.pdf), ONTSI sitúa el uso de IA en el **19,3 % de las pymes de 10 a 249 empleados con acceso a Internet**. Son años y poblaciones distintos, por lo que estas dos cifras no son una comparación directa.
 
-El mismo informe señala que, entre las empresas de diez o más empleados que habían considerado usar IA pero no lo habían hecho, el **82,4 %** citó la falta de conocimientos especializados y el **53,8 %** problemas de protección de datos. No son porcentajes sobre todas las empresas. Ambas preocupaciones sirven para preparar preguntas sobre quién implantará el sistema y qué pasará con la información.
+El mismo informe señala que, en 2025, entre las empresas de diez o más empleados que habían considerado usar IA pero no lo habían hecho, el **82,4 %** citó la falta de conocimientos especializados y el **53,8 %** problemas de protección de datos. No son porcentajes sobre todas las empresas. Ambas preocupaciones sirven para preparar preguntas sobre quién implantará el sistema y qué pasará con la información.
 
 ## Cómo comparar propuestas sin dejarte llevar por el nombre
 
@@ -72,7 +72,7 @@ El mismo informe señala que, entre las empresas de diez o más empleados que ha
 - **Código y derechos.** Distingue los materiales que se entregan de los derechos para usarlos, modificarlos y encargarlos a otro equipo. Identifica componentes previos y licencias de terceros. Consulta la guía sobre [quién es dueño del código fuente](/guias/quien-es-dueno-codigo-fuente-software-encargo/).
 - **Datos.** Aclara qué información se utilizará, quién tendrá acceso, dónde se procesará, qué terceros intervienen y qué ocurre con los datos al terminar. Si procede, pide revisión jurídica de las obligaciones de protección de datos.
 - **Alcance y presupuesto por fases.** Especifica entregables, plazos, criterios de aceptación, costes recurrentes y cómo se aprueban cambios. El precio depende del problema y del alcance acordado.
-- **Salida y continuidad.** Pacta acceso a cuentas, documentación, exportación de datos y condiciones de traspaso. La guía para [cambiar de proveedor sin perder el proyecto](/guias/cambiar-proveedor-software-sin-perder-proyecto/) explica qué comprobar.
+- **Salida y continuidad.** Pacta quién mantiene el sistema, qué cobertura y tiempos de respuesta se acuerdan y qué coste tiene. Incluye acceso a cuentas, documentación, exportación de datos y condiciones de traspaso. La guía para [cambiar de proveedor sin perder el proyecto](/guias/cambiar-proveedor-software-sin-perder-proyecto/) explica qué comprobar.
 
 ## Preguntas frecuentes
 
