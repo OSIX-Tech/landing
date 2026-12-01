@@ -72,6 +72,8 @@ El servicio no pide cambiar de correo ni de CRM. Se coloca entre el buzón que e
 
 El resultado no es una aplicación más que hay que abrir. Es que el correo llega ya separado, con la respuesta empezada y con la operación registrada.
 
+Si los pedidos llegan también por teléfono o WhatsApp, consulta [automatización de pedidos por varios canales](/servicios/automatizacion-pedidos-multicanal/).
+
 ## La clasificación se prueba contra correos reales, no contra la teoría
 
 La parte que se suele subestimar es la lista de categorías. No se diseña en una reunión: se saca de agrupar a mano un centenar de correos del buzón. La lista que sale es más corta de lo que parece, y casi siempre incluye una categoría que nadie había previsto.
