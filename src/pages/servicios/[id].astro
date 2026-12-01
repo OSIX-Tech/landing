@@ -79,6 +79,16 @@ const words = data.title.split(' ');
     <p class="svc-description reveal">{data.description}</p>
   </section>
 
+  {
+    hasBody && service.id === 'consultoria-transformacion' && (
+      <section class="shell svc-body">
+        <div class="prose">
+          <Content />
+        </div>
+      </section>
+    )
+  }
+
   <section class:list={['shell', 'svc-grid', { 'svc-grid--solo': data.stats.length === 0 }]}>
     <div class="svc-narrative reveal">
       <div>
@@ -132,7 +142,7 @@ const words = data.title.split(' ');
   </section>
 
   {
-    hasBody && (
+    hasBody && service.id !== 'consultoria-transformacion' && (
       <section class="shell svc-body">
         <div class="prose">
           <Content />
