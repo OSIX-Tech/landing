@@ -59,6 +59,8 @@ En ICIGA, el sistema clasifica el correo comercial, incluidos pedidos, prepara p
 
 [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
 
+Para un flujo a medida que también estudie WhatsApp y teléfono, consulta [automatización de pedidos por varios canales](/servicios/automatizacion-pedidos-multicanal/).
+
 <figure>
   <img src="/brand-logo-512.png" alt="Logotipo de OSIX Tech" width="120" height="120" style="width: 120px; max-width: 100%; height: auto; margin: 0; border: 0;" />
   <figcaption>OSIX Tech</figcaption>

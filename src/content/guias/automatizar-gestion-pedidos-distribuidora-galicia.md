@@ -7,7 +7,7 @@ summary: "De la recepción por correo, portal o EDI al stock, preparación, entr
 category: "Distribución"
 section: "sectores"
 published: "2026-09-28"
-updated: "2026-10-29"
+updated: "2026-12-01"
 related:
   - "conectar-produccion-ventas-almacen-pyme-industrial"
   - "automatizar-facturas-documentos-pyme"
@@ -38,6 +38,8 @@ Para cada dato, apunta dónde se crea y qué sistema debe ser su fuente válida.
 ## Automatiza primero el canal que más trabajo repetido genera
 
 Un portal B2B, una integración EDI, un conector con el ERP o la lectura de pedidos recibidos por correo pueden reducir la reintroducción manual. No son equivalentes: el portal recoge los datos en un formato previsto; EDI intercambia mensajes estructurados entre empresas que lo han acordado; la lectura de un correo o PDF debe interpretar un documento que puede variar de un cliente a otro.
+
+OSIX también puede estudiar un flujo a medida para reunir correo, teléfono y WhatsApp. Consulta [automatización de pedidos por varios canales](/servicios/automatizacion-pedidos-multicanal/).
 
 Antes de implantar un canal, revisa una muestra de pedidos reales y anota qué campos hacen falta para registrarlos sin completar datos a mano:
 
