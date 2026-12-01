@@ -2,7 +2,7 @@
 title: "Aplicaciones y software a medida para empresas"
 shortTitle: "Desarrollo"
 tagline: "Un equipo para construir la aplicación que necesita tu empresa."
-summary: "Aplicaciones web, móviles y plataformas internas, agentes de IA y automatizaciones, integradas con el ERP, el CRM y las herramientas que ya usas. Desde Santiago de Compostela, con demo funcional en dos semanas y una medición de lo que el sistema rinde en producción."
+summary: "Aplicaciones web, móviles y plataformas internas, agentes de IA y automatizaciones, integradas con el ERP, el CRM y las herramientas que ya usas. Desde Santiago de Compostela, con plazos acordados según el alcance y medición de lo que el sistema rinde en producción."
 description: "OSIX Tech desarrolla aplicaciones y software a medida para empresas desde Santiago de Compostela. Trabajamos en remoto con pymes de toda España, desde el diagnóstico hasta la entrega y el mantenimiento acordado."
 seoTitle: "Aplicaciones y software a medida para empresas | OSIX Tech"
 order: 1
@@ -20,13 +20,12 @@ highlights:
   - "Aplicaciones web, móviles y de escritorio a medida"
   - "Agentes de IA que leen documentos y responden con fuente"
   - "Integración con ERP, CRM, correo y Drive"
-  - "Demo funcional en dos semanas y desarrollo por fases"
+  - "Demo funcional con plazo acordado y desarrollo por fases"
   - "Mantenimiento acordado por escrito antes de entregar"
 stats:
   - value: "2024"
     label: "fundada en Santiago de Compostela"
-  - value: "2 sem"
-    label: "demo funcional lista"
+
   - value: "27 s"
     label: "mediana de la foto al Excel en Roydisa"
   - value: "0,04 %"
@@ -49,7 +48,7 @@ faqs:
   - question: "¿Podéis retomar un proyecto de otro proveedor?"
     answer: "Podemos valorar el proyecto tras revisar el código disponible, los derechos, la documentación, los datos y los accesos. Solo después de esa revisión se puede determinar qué se puede conservar o corregir. Consulta cómo [cambiar de proveedor](/guias/cambiar-proveedor-software-sin-perder-proyecto/)."
   - question: "¿Cuánto tarda en estar lista una primera versión?"
-    answer: "Entregamos una demo funcional en 2 semanas. El plazo completo depende del alcance, las integraciones y las pruebas necesarias para cada proyecto."
+    answer: "El plazo de la primera demo funcional y el de la entrega completa dependen del alcance, las integraciones y las pruebas necesarias. Los acordamos para cada proyecto después del diagnóstico."
   - question: "¿Qué pasa después de la entrega?"
     answer: "Podemos acompañarte después de la entrega. Definimos el alcance del soporte según el software y los sistemas que necesita cubrir cada proyecto. Antes de empezar, acordamos qué incluye, cómo se atienden las incidencias, el horario y los tiempos de respuesta, las exclusiones y cómo se presupuestan las mejoras."
 guides:
@@ -83,7 +82,7 @@ Para comparar empresas de toda España, consulta nuestra [comparativa de proveed
 ## Cinco fases, desde el diagnóstico hasta la medición
 
 1. **Diagnóstico del proceso.** Revisamos cómo se trabaja hoy: qué se teclea, qué se copia, dónde se pierden las horas y qué no merece automatizarse. En Galicia visitamos la empresa; fuera trabajamos en remoto y nos desplazamos cuando el proyecto lo necesita. Si no necesitas nada, te lo decimos y ahí termina.
-2. **Prototipo en dos semanas.** La primera demo funcional llega en dos semanas. No es una maqueta: es una parte del flujo funcionando, para que veas cómo se comporta antes de comprometer el resto del proyecto.
+2. **Primera demo funcional.** Acordamos su alcance y plazo según el proyecto. Es una parte del flujo funcionando, para que veas cómo se comporta antes de comprometer el resto del proyecto.
 3. **Construcción por fases.** Cada fase cierra con algo que ya se puede usar. El alcance se acuerda por escrito antes de empezar y el presupuesto de la siguiente fase no se compromete hasta ver la anterior.
 4. **Integración con lo que ya usas.** ERP, CRM, correo, Drive, el servidor de la empresa. La integración no es un extra del final: se decide en el diagnóstico, porque condiciona la arquitectura.
 5. **Medición en producción.** Cada caso en producción publica la ventana medida, la fuente de las cifras y lo que esas cifras no demuestran. Si el sistema no mejora lo que decía que iba a mejorar, se ve en esa medición.
