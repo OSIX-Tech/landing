@@ -22,9 +22,9 @@ Para automatizar la atención al cliente de una pyme, empieza por las consultas 
 
 - Automatizar la atención al cliente **no es poner un chatbot y ya está**. Es un flujo: consultas repetitivas, base de conocimientos, IA que responde, pase a humano cuando toca.
 - Las herramientas tipo help desk (Zendesk, HubSpot, Intercom, Tidio) ofrecen planes y límites distintos. Compara la suscripción, el uso de IA y los canales antes de elegir.
-- El desarrollo a medida (agentes de IA conectados a tu ERP, tu CRM o tu base de datos) empieza a tener sentido **cuando las consultas tocan tus sistemas**: estado de pedidos, saldo, incidencias que requieren acciones.
+- Si una plataforma no cubre las operaciones o controles que necesitas en tu ERP, CRM o base de datos, valora una integración o un desarrollo a medida.
 - El error más caro es **automatizar el 100%**. La regla que recomiendan todas las guías serias, y la que vemos funcionar: automatiza lo repetitivo, deja lo complejo y lo emocional a las personas.
-- En una pyme pequeña, lo barato y rápido (Tidio, Zendesk, un chatbot no-code) suele bastar; el proyecto a medida se justifica cuando hay volumen, integraciones o datos sensibles.
+- Para consultas sencillas, una plataforma puede bastar. Compara sus integraciones y controles con las necesidades de tu empresa antes de encargar un proyecto.
 
 ## Lo primero: qué se puede automatizar (y qué no)
 
@@ -57,9 +57,9 @@ No son intercambiables: cada una resuelve una parte distinta del problema. Esta 
 | --- | --- | --- | --- |
 | 1. Chatbot no-code (Tidio, ManyChat, Landbot) | Depende del plan y del uso | Consultas frecuentes con árbol de botones | Se queda corto si la conversación se sale del árbol |
 | 2. Help desk con IA (Zendesk, HubSpot) | Depende del plan, los usuarios y el uso | Tickets, omnicanalidad, base de conocimientos | El coste aumenta con usuarios y complementos |
-| 3. IA conversacional especializada (Intercom, Tidio Lyro) | Por uso (outcomes o conversaciones IA) | Respuestas en lenguaje natural sobre base de conocimientos | El coste por uso puede dispararse con el volumen |
+| 3. IA conversacional especializada (Intercom, Tidio Lyro) | Intercom: por outcome; Tidio: cuota de conversaciones según plan | Respuestas en lenguaje natural sobre base de conocimientos | El coste o el plan dependen del volumen |
 | 4. Desarrollo a medida (agentes IA + CRM/ERP) | Presupuesto según alcance | Consultas que tocan tus sistemas o datos sensibles | Implantación y mantenimiento |
-| 5. Camino híbrido: herramienta + integración puntual | Suscripción + proyecto pequeño | El más sensato para volumen medio | Requiere coordinar dos mundos |
+| 5. Camino híbrido: herramienta + integración puntual | Suscripción + integración | Cuando la plataforma cubre una parte del proceso | Requiere coordinar ambos componentes |
 | 6. No automatizar (todavía) | 0 | Cuando el volumen no lo justifica | Perder tiempo y clientes sin darte cuenta |
 
 ## Las opciones, una a una
@@ -82,7 +82,7 @@ Son plataformas de tickets y soporte con opciones de IA. [Zendesk](https://www.z
 
 ### 3. IA conversacional especializada (Intercom, Tidio Lyro)
 
-[Intercom](https://www.intercom.com/pricing) cobra 0,99 $ por outcome de Fin. Un outcome puede incluir una confirmación del cliente, una consulta sin petición posterior de ayuda o un flujo completado; no equivale siempre a una resolución confirmada. Con el help desk de Intercom se añaden los costes por asiento; con un help desk existente, el proveedor indica un compromiso mensual mínimo. [Tidio](https://www.tidio.com/pricing/) ofrece Lyro con cuotas de conversaciones que dependen del plan. En ambos casos conviene probar las respuestas con la información de tu empresa.
+[Intercom](https://www.intercom.com/pricing) cobra 0,99 $ por outcome de Fin; Fin Voice cuesta 1,99 $ por outcome de voz. Un outcome puede incluir una confirmación del cliente, una consulta sin petición posterior de ayuda o un flujo completado; no equivale siempre a una resolución confirmada. Con el help desk de Intercom se añaden los costes por asiento; con un help desk existente, el proveedor indica un compromiso mensual mínimo. [Tidio](https://www.tidio.com/pricing/) ofrece planes con cuotas mensuales compartidas entre las conversaciones atendidas por Lyro y las del equipo. En ambos casos conviene probar las respuestas con la información de tu empresa.
 
 **Mejor para:** negocios que quieren respuestas en lenguaje natural (no un árbol) y tienen la base de conocimientos ordenada.
 
@@ -98,9 +98,9 @@ Cuando las consultas requieren operaciones o controles que una plataforma no cub
 
 ### 5. Camino híbrido
 
-La opción que más pymes acaban tomando: una herramienta de help desk o IA conversacional para lo estándar, y una integración a medida solo para la consulta que toca tus sistemas. Es la más sensata para volumen medio, y la que recomendamos cuando nos piden consejo sin vender nada.
+Un camino híbrido combina una herramienta de help desk o IA conversacional para lo estándar con una integración para la parte del proceso que la plataforma no cubre.
 
-**Mejor para:** casi todo el mundo con volumen medio y una o dos consultas que tocan sistemas.
+**Mejor para:** empresas cuya herramienta cubre la atención habitual pero necesita una integración concreta.
 
 **Límite:** exige conocer ambos mundos (herramienta y desarrollo), y si no lo coordinas bien, acabas con dos herramientas que no se hablan.
 
@@ -117,8 +117,8 @@ También es una opción legítima. Si tu negocio recibe pocas consultas, tu equi
 | Tu situación | Qué haríamos |
 | --- | --- |
 | Pyme pequeña, pocas consultas repetitivas | Empezar con un chatbot no-code (Tidio, ManyChat) o Zendesk Support Team. No pagues más de lo que usas. |
-| Equipo de soporte con tickets y varios canales | Zendesk Suite o HubSpot Service Hub (Professional si necesitas base de conocimientos e IA) |
-| Consultas en lenguaje natural con base de conocimientos clara | Intercom (Fin) o Tidio Lyro; paga por uso y mide el outcome |
+| Equipo de soporte con tickets y varios canales | Compara Zendesk Suite y HubSpot Service Hub. En HubSpot, comprueba el plan necesario para la base de conocimientos y las funciones de IA que quieres usar. |
+| Consultas en lenguaje natural con base de conocimientos clara | Compara Intercom Fin y Tidio Lyro, sus condiciones de cobro y sus límites de conversaciones. |
 | Consultas que tocan ERP/CRM, datos sensibles o proceso propio | Comprueba las integraciones y controles de la plataforma; si no cubren el proceso, valora un desarrollo a medida o híbrido. |
 | No sabes por dónde empezar | Haz el análisis de consultas y la base de conocimientos primero; eso te dice qué opción necesitas |
 
@@ -154,4 +154,4 @@ Pasa. Por eso un sistema bien diseñado asume el error y lo convierte en una con
 
 ## Siguiente paso
 
-Si quieres saber por dónde empezar con tu caso concreto, el análisis de tus consultas y tu base de conocimientos es el primer paso y no cuesta dinero. También puedes leer nuestro artículo sobre cuánto cuesta automatizar con IA en una pyme para afinar el presupuesto, o la guía de chatbot sin programar si tu caso son solo consultas frecuentes.
+Si quieres saber por dónde empezar, revisa tus consultas y tu base de conocimientos. También puedes leer nuestro artículo sobre cuánto cuesta automatizar con IA en una pyme para afinar el presupuesto, o la guía de chatbot sin programar si tu caso son solo consultas frecuentes.
