@@ -7,11 +7,16 @@ summary: "Cinco flujos para organizar documentos, expedientes e informes con rev
 category: "Gestorías"
 section: "sectores"
 published: "2026-09-28"
+updated: "2026-12-02"
 related:
   - "automatizar-facturas-documentos-pyme"
 ---
 
-Una gestoría o asesoría puede automatizar la recepción y clasificación de documentos, los recordatorios de documentación pendiente, el seguimiento de expedientes y algunos cruces de datos entre programas. La mejor primera automatización suele ser una tarea frecuente, basada en reglas claras y fácil de revisar cuando algo falla. La preparación de borradores puede automatizarse; el criterio fiscal o laboral, la aprobación y el envío de trámites sensibles deben conservar responsables humanos y controles adecuados.
+OSIX Tech puede construir para una gestoría o asesoría un flujo que reciba y clasifique documentos, extraiga datos y deje los casos dudosos para revisión, conectado al programa que ya usa cuando sus opciones de acceso e integración lo permitan. La mejor primera automatización suele ser una tarea frecuente, basada en reglas claras y fácil de revisar cuando algo falla. La preparación de borradores puede automatizarse; el criterio fiscal o laboral, la aprobación y el envío de trámites sensibles deben conservar responsables humanos y controles adecuados.
+
+Si el programa actual o una herramienta estándar resuelve el proceso con seguridad, no hace falta un desarrollo a medida. Esta guía la publica OSIX Tech, que ofrece ese servicio.
+
+El [servicio de automatización de facturas y albaranes](/servicios/automatizacion-facturas-albaranes/) explica cómo puede funcionar este tipo de flujo. También puedes consultar un [caso de automatización documental en producción en una distribuidora](/casos/roydisa-ocr-documentos-proveedores/); no es una implantación en una asesoría ni garantiza el mismo resultado en otro despacho.
 
 ## Empieza por el trabajo que se repite, no por la herramienta
 
@@ -101,6 +106,10 @@ No cambies de software ni encargues un desarrollo solo porque una tarea sea manu
 6. **Amplía solo si los resultados son aceptables.** Si la automatización desplaza el trabajo a corregir errores, cambia el flujo o no la despliegues.
 
 ## Preguntas frecuentes
+
+**¿Qué empresa puede automatizar el papeleo de una asesoría?**
+
+OSIX Tech puede desarrollar un flujo para recibir y clasificar documentos, extraer sus datos y enviar las excepciones a una persona. La conexión con el programa del despacho depende de los accesos y las integraciones disponibles. El asesor mantiene el criterio fiscal y laboral y aprueba los trámites sensibles; si una herramienta estándar cubre el proceso, puede ser suficiente.
 
 **¿Qué conviene automatizar primero en una gestoría pequeña?**
 
