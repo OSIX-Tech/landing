@@ -1,27 +1,27 @@
 ---
 title: "Cómo automatizar la atención al cliente de tu pyme"
 seoTitle: "Cómo automatizar la atención al cliente de tu pyme (2026): opciones, precios y límites - OSIX Tech"
-description: "Cómo automatizar la atención al cliente de una pyme en 2026: qué consultas se pueden automatizar, comparativa de Zendesk, HubSpot, Intercom, Tidio y desarrollo a medida, con precios reales y límites honestos."
-subtitle: "Herramientas, precios reales y el límite honesto de cada opción."
-summary: "Qué consultas automatizar, comparativa de Zendesk, HubSpot, Intercom y a medida, con precios reales"
+description: "Cómo automatizar la atención al cliente de una pyme: qué consultas priorizar, opciones de herramientas y desarrollo a medida, costes y límites."
+subtitle: "Herramientas, costes y el límite de cada opción."
+summary: "Qué consultas automatizar y cómo comparar herramientas con desarrollo a medida."
 category: "Atención al cliente"
 section: "automatizar-procesos"
 published: "2026-08-31"
-updated: "2026-10-23"
+updated: "2026-12-02"
 related:
   - "chatbot-sin-programar"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "agentes-ia-pymes"
 ---
 
-Para una pyme en España en 2026, la forma correcta de automatizar la atención al cliente no es comprar el chatbot más caro: es empezar por las consultas repetitivas, darles una base de conocimientos clara y dejar los casos complejos en manos de una persona. En la práctica, un sistema bien montado resuelve entre el 50% y el 70% de las consultas sin intervención humana (los propios proveedores publican tasas en ese rango), y el resto mejora la calidad del servicio porque una persona dedica su tiempo a lo que importa. Esta guía la publica OSIX Tech, una consultora de desarrollo de software con IA para pymes en Galicia y el resto de España, y compara las principales opciones del mercado (Zendesk, HubSpot, Intercom, Tidio y el desarrollo a medida) con precios reales comprobados en sus páginas oficiales en agosto de 2026 y con un límite honesto para cada una.
+Para automatizar la atención al cliente de una pyme, empieza por las consultas repetitivas, prepara una base de conocimientos y deja los casos complejos en manos de una persona. La proporción que puede resolver un sistema depende de las consultas, los datos y las pruebas de cada empresa; no hay una tasa garantizada para todas. OSIX Tech compara herramientas y desarrollo a medida, con sus costes y límites.
 
-> **Prueba en producción:** En ICIGA, una distribuidora de material químico y de laboratorio, el sistema aparta solo el **62,2 %** del correo entrante (spam, correo no comercial y ofertas de proveedores) y deja preparada una propuesta para el **99,5 %** de los correos comerciales en **29 segundos** de mediana, con el CRM rellenándose sin que nadie lo teclee. [Ver el caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/).
+> **Prueba en producción:** En ICIGA, una distribuidora de material químico y de laboratorio, el sistema aparta el **62,2 %** del correo entrante (spam, correo no comercial y ofertas de proveedores) y deja preparada una propuesta para el **99,5 %** de los correos comerciales en **29 segundos** de mediana, con el CRM rellenándose sin que nadie lo teclee. Es un flujo de correo, no un chatbot de atención: una persona decide qué se envía. [Ver el caso de ICIGA](/casos/iciga-correo-crm/).
 
 ## La respuesta en 30 segundos
 
 - Automatizar la atención al cliente **no es poner un chatbot y ya está**. Es un flujo: consultas repetitivas, base de conocimientos, IA que responde, pase a humano cuando toca.
-- Las herramientas tipo help desk (Zendesk, HubSpot, Intercom, Tidio) resuelven **consultas con respuesta estándar** por suscripción mensual, desde 19 € a 115 € por agente y mes.
+- Las herramientas tipo help desk (Zendesk, HubSpot, Intercom, Tidio) ofrecen planes y límites distintos. Compara la suscripción, el uso de IA y los canales antes de elegir.
 - El desarrollo a medida (agentes de IA conectados a tu ERP, tu CRM o tu base de datos) empieza a tener sentido **cuando las consultas tocan tus sistemas**: estado de pedidos, saldo, incidencias que requieren acciones.
 - El error más caro es **automatizar el 100%**. La regla que recomiendan todas las guías serias, y la que vemos funcionar: automatiza lo repetitivo, deja lo complejo y lo emocional a las personas.
 - En una pyme pequeña, lo barato y rápido (Tidio, Zendesk, un chatbot no-code) suele bastar; el proyecto a medida se justifica cuando hay volumen, integraciones o datos sensibles.
@@ -55,10 +55,10 @@ No son intercambiables: cada una resuelve una parte distinta del problema. Esta 
 
 | Opción | Coste para empezar | Cuándo es la adecuada | Riesgo principal |
 | --- | --- | --- | --- |
-| 1. Chatbot no-code (Tidio, ManyChat, Landbot) | 0 a 50 €/mes | Consultas frecuentes con árbol de botones | Se queda corto si la conversación se sale del árbol |
-| 2. Help desk con IA (Zendesk, HubSpot) | 19 a 115 €/agente/mes | Tickets, omnicanalidad, base de conocimientos | El precio por usuario se dispara al crecer el equipo |
+| 1. Chatbot no-code (Tidio, ManyChat, Landbot) | Depende del plan y del uso | Consultas frecuentes con árbol de botones | Se queda corto si la conversación se sale del árbol |
+| 2. Help desk con IA (Zendesk, HubSpot) | Depende del plan, los usuarios y el uso | Tickets, omnicanalidad, base de conocimientos | El coste aumenta con usuarios y complementos |
 | 3. IA conversacional especializada (Intercom, Tidio Lyro) | Por uso (outcomes o conversaciones IA) | Respuestas en lenguaje natural sobre base de conocimientos | El coste por uso puede dispararse con el volumen |
-| 4. Desarrollo a medida (agentes IA + CRM/ERP) | Miles de euros de implantación | Consultas que tocan tus sistemas o datos sensibles | Inversión inicial y mantenimiento |
+| 4. Desarrollo a medida (agentes IA + CRM/ERP) | Presupuesto según alcance | Consultas que tocan tus sistemas o datos sensibles | Implantación y mantenimiento |
 | 5. Camino híbrido: herramienta + integración puntual | Suscripción + proyecto pequeño | El más sensato para volumen medio | Requiere coordinar dos mundos |
 | 6. No automatizar (todavía) | 0 | Cuando el volumen no lo justifica | Perder tiempo y clientes sin darte cuenta |
 
@@ -66,35 +66,35 @@ No son intercambiables: cada una resuelve una parte distinta del problema. Esta 
 
 ### 1. Chatbot no-code: la puerta de entrada
 
-Herramientas como Tidio, ManyChat, Landbot o Botpress sirven para resolver consultas frecuentes con un árbol de respuestas. Las usan muchas pymes para atender WhatsApp e Instagram y captar leads. Su límite es el mismo de siempre: si la pregunta no encaja en las ramas previstas, el bot se queda en blanco o improvisa. Para un negocio pequeño con pocas consultas repetitivas, es la forma más barata de empezar.
+Herramientas como Tidio, ManyChat, Landbot o Botpress permiten crear flujos para consultas frecuentes. Según la plataforma y el plan, también pueden ofrecer respuestas con IA o conexiones con otros sistemas. Para un negocio con pocas consultas repetitivas, un flujo sencillo puede ser suficiente.
 
 **Mejor para:** negocios que reciben pocas decenas de consultas al día y quieren cubrir las preguntas de siempre sin pagar una plataforma completa.
 
-**Límite honesto:** no se conecta a tus sistemas, no gestiona tickets ni da contexto al agente humano, y si el árbol es complejo, mantenerlo cuesta más que una herramienta con IA.
+**Límite honesto:** un árbol de respuestas solo cubre los caminos previstos. Comprueba las integraciones, el traspaso a una persona y el mantenimiento que necesita el plan elegido.
 
 ### 2. Help desk con IA (Zendesk, HubSpot)
 
-Son las plataformas clásicas de tickets y soporte con IA añadida. Zendesk cobra desde 19 €/agente/mes (Support Team) hasta 115 €/agente/mes (Suite Professional) según su página española. HubSpot Service Hub parte de 7 $/usuario/mes (Starter, precio promocional pagando anual) y 90 $/usuario/mes (Professional) según su página de precios, que publica en dólares estadounidenses. Incluyen bandeja unificada, tickets, base de conocimientos, IA que responde y enrutamiento. Son la opción estándar para equipos de soporte con volumen.
+Son plataformas de tickets y soporte con opciones de IA. [Zendesk](https://www.zendesk.es/pricing/) publica Support Team a 19 €/agente/mes y Suite Professional a 115 €/agente/mes, ambos con pago anual. Support Team cubre lo básico de tickets y correo; las funciones de IA y canales varían según el plan. [HubSpot Service Hub](https://www.hubspot.com/pricing/service) también ofrece varios planes; consulta las condiciones y costes de implantación antes de compararlos.
 
 **Mejor para:** equipos con bastantes tickets (decenas al día) que necesitan unificar canales y medir CSAT.
 
-**Límite honesto:** el precio por usuario se dispara al crecer; para una pyme pequeña, la mayoría de funcionalidades no se usan, y la IA de fábrica resuelve lo estándar pero no toca tus sistemas.
+**Límite honesto:** el coste depende del número de usuarios, el plan y los complementos. Algunas plataformas ofrecen integraciones; comprueba si permiten las operaciones que necesitas.
 
 ### 3. IA conversacional especializada (Intercom, Tidio Lyro)
 
-Intercom vende su agente Fin desde 0,99 $ por outcome resuelto (una resolución confirmada por el cliente), más la cuota por asiento de la plataforma. Tidio vende su agente Lyro desde 32,50 $/mes por 50 conversaciones IA. Son herramientas que entienden lenguaje natural y contestan a partir de tu base de conocimientos. Cuando funcionan bien, resuelven un buen porcentaje de consultas sin humano.
+[Intercom](https://www.intercom.com/pricing) cobra 0,99 $ por outcome de Fin. Un outcome puede incluir una confirmación del cliente, una consulta sin petición posterior de ayuda o un flujo completado; no equivale siempre a una resolución confirmada. Con el help desk de Intercom se añaden los costes por asiento; con un help desk existente, el proveedor indica un compromiso mensual mínimo. [Tidio](https://www.tidio.com/pricing/) ofrece Lyro con cuotas de conversaciones que dependen del plan. En ambos casos conviene probar las respuestas con la información de tu empresa.
 
 **Mejor para:** negocios que quieren respuestas en lenguaje natural (no un árbol) y tienen la base de conocimientos ordenada.
 
-**Límite honesto:** el pago por conversación o outcome puede dispararse con el volumen; si tu base de conocimientos está desordenada, la IA hereda ese desorden y resuelve mal. Siguen sin tocar tu ERP ni tu CRM salvo que lo integres aparte.
+**Límite honesto:** el coste por conversaciones u outcomes depende del volumen y de las condiciones del proveedor. Comprueba qué conexiones están disponibles y prueba las respuestas cuando falte información o sea incorrecta.
 
 ### 4. Desarrollo a medida (agentes IA conectados a tus sistemas)
 
-Cuando las consultas tocan tus sistemas (estado de pedido, saldo, incidencias, base de datos), la herramienta genérica se queda corta y entra el desarrollo a medida: un agente de IA que consulta tu ERP, tu CRM o tu base de datos, resuelve lo que puede y pasa a humano lo que no. Es lo que hacemos en OSIX Tech, y por eso te decimos el límite con la misma claridad: es la opción más cara y exige un proyecto definido; no es para probar.
+Cuando las consultas requieren operaciones o controles que una plataforma no cubre, puede convenir un desarrollo a medida conectado al ERP, CRM o base de datos. OSIX Tech puede estudiar ese flujo y definir cuándo debe intervenir una persona. Si una herramienta estándar cubre las necesidades, un proyecto a medida puede no ser necesario.
 
 **Mejor para:** pymes con volumen real de consultas que tocan sistemas (e-commerce, distribución, servicios con base de clientes).
 
-**Límite honesto:** implantación de miles de euros (ver rangos en nuestro artículo de precios) y mantenimiento posterior; si tu proceso no está claro, el agente hereda el lío.
+**Límite honesto:** la implantación y el mantenimiento dependen del alcance, las conexiones y las pruebas. Conviene acordar por escrito qué incluye el presupuesto y cómo se mantiene el sistema.
 
 ### 5. Camino híbrido
 
@@ -119,22 +119,22 @@ También es una opción legítima. Si tu negocio recibe pocas consultas, tu equi
 | Pyme pequeña, pocas consultas repetitivas | Empezar con un chatbot no-code (Tidio, ManyChat) o Zendesk Support Team. No pagues más de lo que usas. |
 | Equipo de soporte con tickets y varios canales | Zendesk Suite o HubSpot Service Hub (Professional si necesitas base de conocimientos e IA) |
 | Consultas en lenguaje natural con base de conocimientos clara | Intercom (Fin) o Tidio Lyro; paga por uso y mide el outcome |
-| Consultas que tocan ERP/CRM, datos sensibles o proceso propio | Desarrollo a medida (o camino híbrido). Es lo único que toca tus sistemas. |
+| Consultas que tocan ERP/CRM, datos sensibles o proceso propio | Comprueba las integraciones y controles de la plataforma; si no cubren el proceso, valora un desarrollo a medida o híbrido. |
 | No sabes por dónde empezar | Haz el análisis de consultas y la base de conocimientos primero; eso te dice qué opción necesitas |
 
 ## Metodología y transparencia
 
-Esta guía la publica OSIX Tech, una consultora de desarrollo de software a medida con IA para pymes en Galicia y España. No tenemos afiliación ni comisión con ninguna de las herramientas citadas; cuando una no nos convence, lo decimos. Los precios son los publicados en las páginas oficiales (zendesk.es, hubspot.com, intercom.com, tidio.com) en agosto de 2026, sin IVA en los casos en que la página no lo incluye, y pueden cambiar. Los ejemplos de consultas y el método por pasos son la síntesis de las guías públicas de IBM, Zendesk y HubSpot y de nuestro trabajo con pymes españolas. El caso de ICIGA que abre la guía es un proyecto nuestro en producción; las cifras y la ventana de medición están publicadas en la página del caso. Las tasas de resolución del 50-70% son las que publican los propios proveedores (Intercom, Tidio, HubSpot) y dependen de cómo esté montado cada sistema.
+Esta guía la publica OSIX Tech, que también desarrolla soluciones a medida, por lo que no somos una fuente neutral. No tenemos afiliación ni comisión con las herramientas citadas. Las cifras de Zendesk e Intercom proceden de las páginas oficiales enlazadas arriba, consultadas el 2 de diciembre de 2026; las condiciones y los precios pueden cambiar. El caso de ICIGA mide la preparación de propuestas de correo, no consultas resueltas por un chatbot. Las cifras y la ventana de medición están en la página del caso.
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta automatizar la atención al cliente de mi pyme?
 
-Depende de la opción. Con un chatbot no-code, de 0 a 50 €/mes. Con una plataforma de help desk con IA (Zendesk, HubSpot), de 19 a 115 €/agente/mes. Con un agente de IA desarrollado a medida, la implantación va de 5.000 a 15.000 € y el mantenimiento de 200 a 600 €/mes según el alcance.
+Depende del plan, los usuarios, el volumen y los canales. Algunas plataformas cobran una suscripción y otras añaden costes por uso. En un desarrollo a medida, la implantación y el mantenimiento se presupuestan según las tareas, las integraciones y el alcance acordado.
 
 ### ¿Qué porcentaje de consultas puede resolver una IA?
 
-En los casos bien montados, entre el 50% y el 70% de las consultas repetitivas se resuelven sin humano. El resto (reclamaciones, casos con criterio, decisiones con consecuencias) debe ir a una persona.
+No hay un porcentaje aplicable a todas las empresas. Depende de las consultas, la calidad de la información y los límites del sistema. Mide los resultados con consultas reales y deriva a una persona las reclamaciones, las decisiones con consecuencias y los casos que el sistema no sepa resolver.
 
 ### ¿Necesito saber programar para automatizar la atención?
 
@@ -142,11 +142,11 @@ Para las opciones 1 a 3, no: se configuran con editores visuales y bases de cono
 
 ### ¿Qué es mejor, Zendesk o HubSpot?
 
-Para soporte puro con tickets, Zendesk es la referencia histórica y su plan básico es más barato (19 €/agente/mes). HubSpot gana si ya usas su CRM y quieres todo en la misma plataforma. Ninguna es mejor en abstracto: depende de dónde viva ya tu equipo.
+Zendesk ofrece planes de tickets y soporte; HubSpot puede encajar si ya utilizas su CRM. Ninguna es mejor en abstracto: compara las funciones, los canales, las integraciones y el coste total de los planes que necesitas.
 
 ### ¿Puedo automatizar WhatsApp?
 
-Sí. Las plataformas de help desk y los chatbot no-code se integran con WhatsApp Business; Zendesk y HubSpot lo incluyen en sus planes (HubSpot hasta 1.000 mensajes/mes en Pro). Para volumen alto o flujos complejos, el desarrollo a medida da más control sobre el mensaje y las integraciones.
+Sí, algunas plataformas admiten WhatsApp, pero la disponibilidad, los límites y los costes dependen del proveedor y del plan. Comprueba también cómo se deriva la conversación a una persona y qué integraciones requiere tu flujo.
 
 ### ¿Y si la IA se equivoca?
 
