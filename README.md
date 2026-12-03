@@ -30,6 +30,9 @@ pnpm check      # type checks and post-build checks (after build)
 
 The contact form uses EmailJS and needs `PUBLIC_EMAILJS_SERVICE_ID`,
 `PUBLIC_EMAILJS_TEMPLATE_ID` and `PUBLIC_EMAILJS_PUBLIC_KEY` at build time.
+`PUBLIC_RECAPTCHA_SITE_KEY` (invisible reCAPTCHA v2) is optional; its secret key goes in
+the EmailJS template (Settings › Enable reCAPTCHA V2 verification). Deploy the site key
+before enabling that setting, or the form stops sending.
 
 ## Layout
 
