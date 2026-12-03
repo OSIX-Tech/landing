@@ -8,7 +8,7 @@ seoTitle: "Aplicaciones y software a medida para empresas | OSIX Tech"
 order: 1
 icon: "code"
 serviceType: "Custom Software Development"
-updated: "2026-12-01"
+updated: "2026-12-03"
 problem:
   title: "Tienes claro lo que necesitas y no tienes quién lo construya"
   body: "Tu empresa ya sabe qué le falta: una app para los comerciales, un lector de albaranes, una plataforma donde dejar de usar cinco Excels. Lo que no hay es un equipo técnico dentro que lo construya y lo mantenga."
@@ -78,6 +78,8 @@ En [ICIGA](/casos/iciga-correo-crm/), el sistema dejó preparada una propuesta p
 Trabajamos con pymes en las que la persona que decide el proyecto es la misma que va a usar el sistema. Si tu empresa tiene un departamento de IT con su propio equipo de desarrollo, probablemente no nos necesita.
 
 Para comparar empresas de toda España, consulta nuestra [comparativa de proveedores de software a medida](/guias/mejores-empresas-desarrollo-software-espana/), publicada por OSIX. Si lo que necesitas es una app para teléfonos, explicamos el servicio específico de [desarrollo de aplicaciones móviles](/servicios/desarrollo-aplicaciones-moviles-a-medida/).
+
+Trabajamos en remoto desde Galicia. Consulta cómo planteamos proyectos para empresas de [Madrid](/guias/consultoria-ia-pymes-madrid/), [Cataluña](/guias/consultoria-ia-pymes-cataluna/), [Comunitat Valenciana](/guias/consultoria-ia-pymes-comunitat-valenciana/), [Andalucía](/guias/software-medida-pymes-andalucia/) y [País Vasco](/guias/consultoria-ia-pymes-pais-vasco/).
 
 ## Cinco fases, desde el diagnóstico hasta la medición
 
