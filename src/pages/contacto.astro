@@ -16,6 +16,8 @@ const serviceValue: Record<string, string> = {
   'innovacion-subvencionada': 'innovacion-subvencionada',
 };
 const products = ['APEC', 'Nessie', 'Moura', 'ACTA', 'IRIS', 'BOND'];
+// Invisible reCAPTCHA v2, verified by EmailJS. Without a key the form sends as before.
+const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY as string | undefined;
 ---
 
 <BaseLayout
@@ -64,16 +66,16 @@ const products = ['APEC', 'Nessie', 'Moura', 'ACTA', 'IRIS', 'BOND'];
       <form id="contact-form" novalidate>
         <div class="field">
           <label for="name">Nombre</label>
-          <input id="name" name="user_name" type="text" autocomplete="name" required minlength="2" />
+          <input id="name" name="user_name" type="text" autocomplete="name" required minlength="2" maxlength="100" />
         </div>
         <div class="row">
           <div class="field">
             <label for="email">Email</label>
-            <input id="email" name="user_email" type="email" autocomplete="email" required />
+            <input id="email" name="user_email" type="email" autocomplete="email" required maxlength="254" />
           </div>
           <div class="field">
             <label for="phone">Teléfono <span class="opt">(opcional)</span></label>
-            <input id="phone" name="user_phone" type="tel" autocomplete="tel" />
+            <input id="phone" name="user_phone" type="tel" autocomplete="tel" maxlength="30" />
           </div>
         </div>
         <div class="field">
@@ -92,31 +94,134 @@ const products = ['APEC', 'Nessie', 'Moura', 'ACTA', 'IRIS', 'BOND'];
         </div>
         <div class="field">
           <label for="message">Mensaje</label>
-          <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Qué proceso quieres mejorar, con qué herramientas trabajáis hoy…"></textarea>
+          <textarea id="message" name="message" rows="6" required minlength="10" maxlength="5000" placeholder="Qué proceso quieres mejorar, con qué herramientas trabajáis hoy…"></textarea>
         </div>
+        <!-- Honeypot: hidden from people, filled in by bots. -->
+        <div class="hp" aria-hidden="true">
+          <label for="website">Deja este campo vacío</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        {recaptchaSiteKey && <div class="captcha" data-sitekey={recaptchaSiteKey}></div>}
         <button type="submit" class="btn btn-dark">Enviar mensaje <Icon name="arrow" size={15} class="arrow" /></button>
         <p class="status" role="status" aria-live="polite"></p>
         <p class="consent">
           Usamos estos datos solo para responder a tu consulta. Más información en la <a href="/privacidad/">política de privacidad</a>.
         </p>
+        {
+          recaptchaSiteKey && (
+            <p class="consent">
+              Este sitio está protegido por reCAPTCHA y se aplican la{' '}
+              <a href="https://policies.google.com/privacy">política de privacidad</a> y las{' '}
+              <a href="https://policies.google.com/terms">condiciones del servicio</a> de Google.
+            </p>
+          )
+        }
       </form>
     </section>
   </div>
 </BaseLayout>
 
 <script>
-  // EmailJS is only fetched once someone starts filling the form.
+  // EmailJS and reCAPTCHA are only fetched once someone starts filling the form.
+  type RenderParams = {
+    sitekey: string;
+    size: 'invisible';
+    badge: 'inline';
+    callback: (token: string) => void;
+    'expired-callback': () => void;
+    'error-callback': () => void;
+  };
+  type Grecaptcha = {
+    render: (container: HTMLElement, params: RenderParams) => number;
+    execute: (widgetId?: number) => void;
+    reset: (widgetId?: number) => void;
+  };
+  const w = window as unknown as { grecaptcha?: Grecaptcha; osixCaptchaReady?: () => void };
+
   const form = document.getElementById('contact-form') as HTMLFormElement | null;
   const status = form?.querySelector<HTMLElement>('.status');
+  const captchaBox = form?.querySelector<HTMLElement>('.captcha');
   let client: Promise<typeof import('@emailjs/browser')> | undefined;
   const loadClient = () => (client ??= import('@emailjs/browser'));
 
-  form?.addEventListener('focusin', loadClient, { once: true });
+  // The invisible widget answers through callbacks; this is the request waiting for one.
+  let pending: { resolve: (token: string) => void; reject: (error: Error) => void } | undefined;
+
+  let captcha: Promise<number> | undefined;
+  const loadCaptcha = () =>
+    (captcha ??= new Promise<number>((resolve, reject) => {
+      const sitekey = captchaBox?.dataset.sitekey;
+      if (!captchaBox || !sitekey) return reject(new Error('captcha not configured'));
+      w.osixCaptchaReady = () =>
+        resolve(
+          w.grecaptcha!.render(captchaBox, {
+            sitekey,
+            size: 'invisible',
+            badge: 'inline',
+            callback: (token) => pending?.resolve(token),
+            'expired-callback': () => pending?.reject(new Error('captcha expired')),
+            'error-callback': () => pending?.reject(new Error('captcha error')),
+          }),
+        );
+      const script = document.createElement('script');
+      script.src = 'https://www.google.com/recaptcha/api.js?onload=osixCaptchaReady&render=explicit&hl=es';
+      script.async = true;
+      script.onerror = () => {
+        captcha = undefined;
+        script.remove();
+        reject(new Error('captcha failed to load'));
+      };
+      document.head.append(script);
+    }));
+
+  // Usually instant; if Google shows a challenge, it waits for the person to solve it.
+  const getToken = async () => {
+    const widgetId = await loadCaptcha();
+    w.grecaptcha!.reset(widgetId);
+    const token = await new Promise<string>((resolve, reject) => {
+      pending = { resolve, reject };
+      w.grecaptcha!.execute(widgetId);
+    });
+    return { widgetId, token };
+  };
+
+  form?.addEventListener(
+    'focusin',
+    () => {
+      loadClient();
+      if (captchaBox) loadCaptcha().catch(() => {});
+    },
+    { once: true },
+  );
+
   form?.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
     const data = new FormData(form);
+    const done = 'Mensaje enviado. Gracias por contarnos tu proyecto.';
+
+    // Only bots fill the hidden field: pretend it worked and send nothing.
+    if (data.get('website')) {
+      form.reset();
+      if (status) status.textContent = done;
+      return;
+    }
+
+    // The button stays enabled while verifying, so closing the challenge and
+    // pressing it again starts a new check.
+    let widgetId: number | undefined;
+    let token = '';
+    if (captchaBox) {
+      if (status) status.textContent = 'Verificando…';
+      try {
+        ({ widgetId, token } = await getToken());
+      } catch {
+        if (status) status.textContent = 'No se pudo completar la verificación. Inténtalo de nuevo o escríbenos a info@osix.tech.';
+        return;
+      }
+    }
+
     button.disabled = true;
     if (status) status.textContent = 'Enviando…';
     try {
@@ -131,14 +236,17 @@ const products = ['APEC', 'Nessie', 'Moura', 'ACTA', 'IRIS', 'BOND'];
           user_phone: data.get('user_phone'),
           message: data.get('message'),
           date: new Date().toLocaleString('es-ES', { dateStyle: 'long', timeStyle: 'short' }),
+          ...(token && { 'g-recaptcha-response': token }),
         },
         { publicKey: import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY },
       );
       form.reset();
-      if (status) status.textContent = 'Mensaje enviado. Gracias por contarnos tu proyecto.';
+      if (status) status.textContent = done;
     } catch {
       if (status) status.textContent = 'No se pudo enviar el mensaje. Escríbenos a info@osix.tech.';
     } finally {
+      // A token is valid for one request only.
+      if (widgetId !== undefined) w.grecaptcha?.reset(widgetId);
       button.disabled = false;
     }
   });
@@ -291,6 +399,23 @@ const products = ['APEC', 'Nessie', 'Moura', 'ACTA', 'IRIS', 'BOND'];
   button:disabled {
     opacity: 0.6;
     cursor: progress;
+  }
+
+  .hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  /* Google allows hiding the badge when the form shows the reCAPTCHA notice instead. */
+  .captcha {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
   }
 
   .status {
