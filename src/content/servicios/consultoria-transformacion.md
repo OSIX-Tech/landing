@@ -8,7 +8,7 @@ seoTitle: "Consultoría de IA para empresas e integración ERP y CRM | OSIX Tech
 order: 2
 icon: "compass"
 serviceType: "Digital Transformation, AI and Systems Integration Consulting"
-updated: "2026-12-01"
+updated: "2026-12-03"
 problem:
   title: "La IA está en el presupuesto y no en la operativa"
   body: "La dirección aprobó explorar inteligencia artificial, alguien probó ChatGPT y meses después ningún proceso ha cambiado. En una pyme el problema casi nunca es el modelo: es que nadie ha mirado cómo se trabaja de verdad, ni quién va a construir lo que salga del análisis."
@@ -119,5 +119,7 @@ Está desarrollado en la guía de [cómo trabajar con una consultora de IA sin p
 ## Dónde estamos y con quién trabajamos
 
 La oficina está en Santiago del Estero, 2-4, 1G, 15702 Santiago de Compostela. Trabajamos en remoto con empresas de cualquier punto de España y acordamos visitas cuando el proyecto las necesita.
+
+Para empresas fuera de Galicia explicamos cómo trabajamos en [Madrid](/guias/consultoria-ia-pymes-madrid/), [Cataluña](/guias/consultoria-ia-pymes-cataluna/), [Comunitat Valenciana](/guias/consultoria-ia-pymes-comunitat-valenciana/), [Andalucía](/guias/software-medida-pymes-andalucia/) y [País Vasco](/guias/consultoria-ia-pymes-pais-vasco/). La sede sigue estando en Santiago.
 
 Somos un equipo pequeño. Puedes hablar directamente con quienes construyen la solución. El equipo y cómo trabajamos están en [quiénes somos](/nosotros/). Si lo que necesitas es construir software, está en [desarrollo a medida](/servicios/desarrollo-a-medida/); y si el proyecto depende de una convocatoria de ayudas, en [innovación subvencionada](/servicios/innovacion-subvencionada/).
