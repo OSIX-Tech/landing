@@ -7,7 +7,7 @@ export const org = {
   name: 'OSIX Tech',
   legalName: 'OSIX Tech Development SL',
   description:
-    'Consultoría de IA y desarrollo de software a medida para pymes de Galicia y España: automatización, agentes de IA y software integrado con las herramientas que ya usa cada empresa.',
+    'Consultoría de IA y desarrollo de software a medida para pymes de toda España: automatización, agentes de IA y software integrado con las herramientas que ya usa cada empresa. Con sede en Santiago de Compostela, trabajamos en remoto en todo el país.',
   email: 'info@osix.tech',
   phone: '+34 648 935 068',
   phoneHref: 'tel:+34648935068',
@@ -29,7 +29,7 @@ export const org = {
   github: 'https://github.com/OSIX-Tech',
   knowsAbout: [
     'Inteligencia artificial',
-    'Consultoría de IA',
+    'Consultoría de IA en España',
     'Consultoría de IA en Galicia',
     'Agentes de IA',
     'Automatización de procesos',

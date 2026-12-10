@@ -47,6 +47,7 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
         }
       </h1>
       <p class="subtitle">{hero.subtitle}</p>
+      <p class="proof">{hero.proof}</p>
       <div class="actions">
         <a href="#servicios" class="btn btn-dark">Cómo te ayudamos <Icon name="arrow" size={15} class="arrow" /></a>
         <a href="/contacto/" class="btn btn-outline">Háblanos de tu proyecto <Icon name="arrow" size={15} class="arrow" /></a>
@@ -91,6 +92,7 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
         .to(stage, { scale: 1.18, opacity: 0.18, duration: 0.7, ease: 'power1.in' }, 0.05)
         .fromTo(words, { yPercent: 110, y: 0 }, { yPercent: 0, y: 0, duration: 0.3, stagger: 0.06, ease: 'power2.out' }, 0.3)
         .fromTo(hero.querySelector('.subtitle'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.6)
+        .fromTo(hero.querySelector('.proof'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.65)
         .fromTo(hero.querySelector('.actions'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.7);
     };
     // The headline is already hidden by CSS, so GSAP can wait until the page has painted.
@@ -206,6 +208,14 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
     color: var(--muted);
   }
 
+  .proof {
+    margin: 1rem auto 0;
+    max-width: 62ch;
+    font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
   .actions {
     display: flex;
     flex-wrap: wrap;
@@ -256,11 +266,12 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
     pointer-events: none;
   }
 
-  .is-scrolly .copy :is(h1, .subtitle, .actions) {
+  .is-scrolly .copy :is(h1, .subtitle, .proof, .actions) {
     pointer-events: auto;
   }
 
   .is-scrolly .subtitle,
+  .is-scrolly .proof,
   .is-scrolly .actions {
     opacity: 0;
   }
