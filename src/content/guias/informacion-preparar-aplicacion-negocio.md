@@ -19,6 +19,8 @@ Un documento así permite que varios proveedores respondan al mismo problema. Si
 
 > OSIX Tech publica esta guía y también desarrolla software a medida para pymes. No es un comparador independiente. Las preguntas se pueden aplicar a OSIX y a cualquier otro proveedor.
 
+Si tu punto de partida es una hoja de cálculo que ya no da más de sí, el caso concreto está desarrollado en [de Excel a un programa a medida](/servicios/de-excel-a-programa-a-medida/): las señales de que la hoja se quedó pequeña, la migración de datos y el brief que conviene reunir.
+
 ## El resultado debe aparecer antes que las pantallas
 
 Empieza por una frase que explique qué debería mejorar la aplicación. Añade cómo se trabaja hoy y qué cambiaría si el proyecto funciona.
