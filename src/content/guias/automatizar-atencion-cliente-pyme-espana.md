@@ -7,14 +7,14 @@ summary: "Qué consultas automatizar y cómo comparar herramientas con desarroll
 category: "Atención al cliente"
 section: "automatizar-procesos"
 published: "2026-08-31"
-updated: "2026-12-02"
+updated: "2026-12-10"
 related:
   - "chatbot-sin-programar"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "agentes-ia-pymes"
 ---
 
-Para automatizar la atención al cliente de una pyme, empieza por las consultas repetitivas, prepara una base de conocimientos y deja los casos complejos en manos de una persona. La proporción que puede resolver un sistema depende de las consultas, los datos y las pruebas de cada empresa; no hay una tasa garantizada para todas. OSIX Tech compara herramientas y desarrollo a medida, con sus costes y límites.
+Para automatizar la atención al cliente de una pyme sin que suene a robot, empieza por las consultas repetitivas, prepara una base de conocimientos con las respuestas oficiales de tu empresa y deja los casos complejos en manos de una persona, con el contexto ya recogido por el asistente. OSIX Tech desarrolla ese asistente para la web y para WhatsApp Business, y puedes probar el patrón en la [demo del asistente](/herramientas/asistente-osix/); el servicio completo está en [asistente para WhatsApp y chatbot web](/servicios/asistente-whatsapp-chatbot-web/). La proporción que puede resolver un sistema depende de las consultas, los datos y las pruebas de cada empresa; no hay una tasa garantizada para todas, y esta guía compara herramientas y desarrollo a medida con sus costes y límites.
 
 > **Prueba en producción:** En ICIGA, una distribuidora de material químico y de laboratorio, el sistema aparta el **62,2 %** del correo entrante (spam, correo no comercial y ofertas de proveedores) y deja preparada una propuesta para el **99,5 %** de los correos comerciales en **29 segundos** de mediana, con el CRM rellenándose sin que nadie lo teclee. Es un flujo de correo, no un chatbot de atención: una persona decide qué se envía. [Ver el caso de ICIGA](/casos/iciga-correo-crm/).
 

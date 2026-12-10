@@ -47,6 +47,8 @@ Si tus clientes piden por correo, WhatsApp o teléfono, OSIX Tech puede desarrol
 
 En [ICIGA](/casos/iciga-correo-crm/), OSIX ya procesa correo comercial, incluidos pedidos, prepara respuestas y registra operaciones en un CRM. La mediana desde el correo hasta la propuesta preparada fue de 29 segundos en la ventana publicada. Es una medida del flujo de correo, no de pedidos por WhatsApp o llamadas.
 
+Si además de recoger pedidos quieres que el cliente los haga por WhatsApp o por el chat de tu web, con el asistente comprobando referencias contra el catálogo antes de que lleguen a tu cola, eso es el [asistente para WhatsApp y chatbot web](/servicios/asistente-whatsapp-chatbot-web/): la recogida por conversación y la derivación a tu equipo en el mismo hilo.
+
 ## Qué entra y qué se hace con cada pedido
 
 - Correo y adjuntos: el flujo puede clasificar el mensaje y leer la información de un PDF o una imagen.
