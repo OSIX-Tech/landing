@@ -48,6 +48,8 @@ OSIX Tech puede estudiar cómo pasar documentos y ofertas de una empresa industr
 
 El caso publicado más cercano es Roydisa, una distribuidora de suministros industriales, no una fábrica: OSIX procesa fotos y PDF de documentos de proveedores y entrega los datos en Excel. En la ventana medida se trataron más de 30.000 ficheros, con 27 segundos de mediana de la foto al Excel. El resultado no mide la precisión de cada campo ni demuestra una implantación de órdenes de trabajo o controles de calidad en planta.
 
+Ese trabajo documental forma parte del servicio de [digitalización de procesos en la industria](/servicios/digitalizacion-procesos-industria/), que cubre partes de trabajo, albaranes, registros de calidad y el flujo de datos entre producción, ventas y almacén sin cambiar de ERP.
+
 [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
 
 ## OSIX Tech automatiza la tramitación de presupuestos en una empresa industrial
