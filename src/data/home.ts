@@ -64,6 +64,6 @@ export const faqs = [
   {
     question: '¿Dónde está OSIX Tech?',
     answer:
-      'Nuestra sede está en Santiago de Compostela, Galicia, y trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto. Si se acuerda soporte después de la entrega, se definen para cada proyecto el alcance, los sistemas cubiertos, el horario y los tiempos de respuesta.',
+      'Nuestra sede está en Santiago de Compostela, Galicia, y trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto. Si se acuerda soporte después de la entrega, se definen para cada proyecto el alcance, los sistemas cubiertos, el horario y los tiempos de respuesta. Detallamos cómo trabajamos en [Madrid](/guias/consultoria-ia-pymes-madrid/), [Barcelona y Cataluña](/guias/consultoria-ia-pymes-cataluna/), [Valencia y la Comunitat Valenciana](/guias/consultoria-ia-pymes-comunitat-valenciana/), [Sevilla y Andalucía](/guias/software-medida-pymes-andalucia/) y [Bilbao y el País Vasco](/guias/consultoria-ia-pymes-pais-vasco/).',
   },
 ];

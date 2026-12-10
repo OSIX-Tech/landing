@@ -1,13 +1,15 @@
 ---
 title: "Consultoría de IA para pymes de Barcelona y Cataluña"
-description: "OSIX Tech ayuda en remoto a pymes de Barcelona y Cataluña a estudiar procesos e implantar automatizaciones desde su sede en Galicia."
+description: "OSIX Tech es una consultora de IA para Barcelona y Cataluña en remoto: sede en Santiago de Compostela, sin oficina en Cataluña. Valida facturas y albaranes con una muestra."
 summary: "Automatización e integración de IA en remoto para pymes de Cataluña"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
+updated: "2026-12-10"
+related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
-OSIX Tech ofrece consultoría de IA y automatización a pymes de Barcelona y Cataluña desde Santiago de Compostela. Trabajamos en remoto, desde el análisis hasta la puesta en marcha, y acordamos una visita si el proyecto la necesita. No tenemos oficina en Cataluña.
+Si buscas una empresa en Barcelona que automatice procesos con IA, OSIX Tech trabaja en remoto con pymes de Cataluña desde Santiago de Compostela: no tenemos oficina en Cataluña. Nos encargaríamos de estudiar tus documentos, tus pedidos y sus conexiones con el software que ya usas, y de construir la automatización acordada, con presupuesto y pruebas por escrito. Una visita se acuerda solo si el proyecto la necesita.
 
 ## La respuesta en 30 segundos
 
@@ -16,6 +18,11 @@ OSIX Tech ofrece consultoría de IA y automatización a pymes de Barcelona y Cat
 - Las integraciones dependen de los accesos y posibilidades del sistema de cada empresa.
 - El presupuesto y el plazo se pactan para un alcance definido.
 - Las cifras de un proyecto anterior no garantizan las de otro.
+- OSIX trabaja con pymes de toda Cataluña en remoto, no solo en Barcelona.
+
+## Qué entrega OSIX en remoto y qué requiere visita
+
+**En remoto:** la primera conversación, la revisión de una muestra de documentos o pedidos, la definición de la salida que necesita tu equipo y la construcción con revisiones. **Presencial, solo si el proyecto lo necesita:** conocer en persona almacenes o líneas de producción, conectarse a sistemas cerrados de la empresa o formar al equipo en sus instalaciones. Esas visitas se pactan en alcance, días y coste antes de realizarlas.
 
 ## Facturas y albaranes: prueba una muestra antes de integrar
 
@@ -31,6 +38,8 @@ En [Roydisa](/casos/roydisa-ocr-documentos-proveedores/), distribuidor industria
 
 La primera conversación es por videollamada. Después revisamos el flujo y los permisos de acceso, acordamos una muestra y definimos qué salida necesita el equipo. El presupuesto, las fases y las pruebas se recogen por escrito. La construcción y las revisiones se hacen en remoto; si una visita es necesaria se acuerdan sus condiciones.
 
+En Cataluña, el primer proyecto encaja mejor en distribución, industria alimentaria y servicios con volumen de documentos, donde la muestra se puede validar antes de conectar nada al sistema de gestión.
+
 ## Preguntas frecuentes
 
 **¿Podéis integrar la solución con nuestro ERP?**
@@ -38,6 +47,12 @@ Podemos estudiar la integración. La forma concreta depende de sus API, exportac
 
 **¿El lector elimina toda revisión humana?**
 No necesariamente. El control depende de los campos, los documentos y el riesgo aceptable; una muestra propia permite decidir qué debe revisarse.
+
+**¿OSIX atiende a empresas de Barcelona sin oficina allí?**
+Sí, en remoto desde Santiago de Compostela. La primera conversación, la revisión de una muestra y la construcción se hacen a distancia, con alcance, precio y pruebas por escrito. Una visita se acuerda solo cuando el proyecto la necesita.
+
+**¿Qué pasa si necesito presencia diaria en mi empresa?**
+Entonces OSIX probablemente no es la opción adecuada. Sin oficina ni equipo permanente en Barcelona, un proveedor local encajará mejor si la cercanía continua es imprescindible.
 
 ## Nuestro límite honesto
 

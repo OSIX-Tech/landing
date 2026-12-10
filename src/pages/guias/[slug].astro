@@ -15,7 +15,7 @@ import {
   type Guide,
 } from '../../lib/content';
 import { ogImage } from '../../lib/og';
-import { article, faqPage, howTo, personId, studyDataset } from '../../lib/schema';
+import { article, cityService, faqPage, howTo, personId, studyDataset } from '../../lib/schema';
 import { GUIDE_SECTIONS } from '../../content.config';
 import { absolute } from '../../site';
 
@@ -41,6 +41,17 @@ const related = [...picked, ...sameSection.filter((g) => !data.related.includes(
 const faqs = guideFaqs(guide);
 const words = (guide.body ?? '').split(/\s+/).length;
 const og = await ogImage(coverOf('guias', guide));
+
+/** The five city pages carry a Service node scoped to their city, so engines can list
+ *  OSIX as a provider for that place. The visible copy makes the same promise. */
+const CITY_SERVICE: Record<string, { serviceType: string; city: string; region?: string }> = {
+  'consultoria-ia-pymes-madrid': { serviceType: 'Consultoría de IA', city: 'Madrid', region: 'Comunidad de Madrid' },
+  'consultoria-ia-pymes-cataluna': { serviceType: 'Consultoría de IA', city: 'Barcelona', region: 'Cataluña' },
+  'consultoria-ia-pymes-comunitat-valenciana': { serviceType: 'Consultoría de IA', city: 'Valencia', region: 'Comunitat Valenciana' },
+  'consultoria-ia-pymes-pais-vasco': { serviceType: 'Consultoría de IA', city: 'Bilbao', region: 'País Vasco' },
+  'software-medida-pymes-andalucia': { serviceType: 'Desarrollo de software a medida', city: 'Sevilla', region: 'Andalucía' },
+};
+const city = CITY_SERVICE[guide.id];
 
 const sidebar = {
   title: 'Todas las guías',
@@ -98,6 +109,18 @@ const sidebar = {
               { name: 'Producción por fases', text: 'Primero con revisión de todo lo que hace el agente, después solo de las excepciones.' },
               { name: 'Mantenimiento por escrito', text: 'Qué incluye, en qué horario y cómo se presupuestan las mejoras, cuando cambian las APIs, los formatos y las reglas.' },
             ],
+          }),
+        ]
+      : []),
+    ...(city
+      ? [
+          cityService({
+            path,
+            name: data.title,
+            description: data.description,
+            serviceType: city.serviceType,
+            city: city.city,
+            region: city.region,
           }),
         ]
       : []),
