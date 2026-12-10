@@ -7,7 +7,7 @@ summary: "Seis informes por retorno, informes de datos vs documentales y cuándo
 category: "Informes"
 section: "automatizar-procesos"
 published: "2026-09-05"
-updated: "2026-11-06"
+updated: "2026-12-10"
 related:
   - "automatizar-facturas-documentos-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
@@ -89,6 +89,8 @@ Si el informe se alimenta de documentos que te llegan con un formato más o meno
 El desarrollo a medida tiene sentido cuando el informe une las dos familias: datos de sistemas y datos que solo existen en documentos, con reglas de negocio propias, integración con el ERP, control de accesos y registro de lo que hizo el sistema y lo que revisó cada persona. Es el caso típico de un informe de producción que cruza partes extraídos con horas imputadas en el ERP, o de un informe de actividad que se monta solo con la revisión final de quien conoce al cliente. En nuestra guía de precios del mercado español recogemos que una automatización de back-office con extracción e informes se mueve en 2026 entre 5.000 y 12.000 € de implantación, más 200 a 500 € al mes de operación. Límite honesto: es la vía más cara y la más lenta de poner en marcha, y no hace falta si tu caso cabe en las dos primeras filas de la tabla.
 
 La tercera vía es la que OSIX Tech construye para pymes: automatización de informes conectada al software que ya usas, con extracción de documentos cuando hace falta y con la revisión humana donde el error duele. Y lo decimos sin rodeos: si tu informe es de datos y ya vive en un sistema, un desarrollo a medida no es la respuesta; monta un cuadro de mando y dedica el presupuesto a otra cosa.
+
+Si tu caso encaja en esa tercera vía y lo que necesitas es que alguien conecte tus fuentes y monte el panel, el servicio es [integración de sistemas y cuadros de mando](/servicios/integracion-sistemas-cuadros-de-mando/).
 
 ## Cuándo no conviene automatizar un informe
 
