@@ -15,7 +15,10 @@ import indrops from '../assets/logos/indrops.png';
 
 export const hero = {
   lines: ['Consultoría de IA', 'para pymes'],
-  subtitle: 'Automatización y software a medida en Galicia.',
+  subtitle:
+    'Automatización y software a medida para empresas de toda España. Con sede en Santiago de Compostela, trabajamos en remoto con pymes de todo el país.',
+  proof:
+    'En producción: Roydisa procesa cada documento de proveedor en 27 segundos, con más de 30.000 documentos tratados. En ICIGA, el 99,5 % de los correos comerciales tiene una propuesta lista, con una mediana de 29 segundos y más de 8.000 correos trazados.',
 };
 
 export const clients: { name: string; logo: ImageMetadata }[] = [
@@ -36,12 +39,12 @@ export const faqs = [
   {
     question: '¿Qué hace OSIX Tech?',
     answer:
-      'OSIX Tech es una consultoría de inteligencia artificial y desarrollo de software a medida con sede en Santiago de Compostela, Galicia. Construimos agentes inteligentes, automatizaciones con IA y soluciones digitales personalizadas para empresas.',
+      'OSIX Tech es una consultoría de inteligencia artificial y desarrollo de software a medida con sede en Santiago de Compostela, Galicia. Trabajamos en remoto con pymes de toda España: construimos agentes inteligentes, automatizaciones con IA y soluciones digitales personalizadas, integradas con el ERP y el CRM que cada empresa ya usa.',
   },
   {
-    question: '¿Qué servicios de IA ofrece OSIX Tech en Galicia?',
+    question: '¿Qué servicios de IA ofrece OSIX Tech en España?',
     answer:
-      'Ofrecemos consultoría de IA, desarrollo de agentes inteligentes, automatización de procesos con inteligencia artificial, consultoría de transformación digital y apoyo con ayudas públicas cuando existe una convocatoria vigente que encaja.',
+      'Ofrecemos consultoría de IA, desarrollo de agentes inteligentes, automatización de procesos con inteligencia artificial, consultoría de transformación digital y apoyo con ayudas públicas cuando existe una convocatoria vigente que encaja. Trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto.',
   },
   {
     question: '¿Cuánto cuesta una consultoría de IA?',
@@ -61,6 +64,6 @@ export const faqs = [
   {
     question: '¿Dónde está OSIX Tech?',
     answer:
-      'Nuestra sede está en Santiago de Compostela, Galicia. Trabajamos con empresas de toda Galicia y España. Si se acuerda soporte después de la entrega, se definen para cada proyecto el alcance, los sistemas cubiertos, el horario y los tiempos de respuesta.',
+      'Nuestra sede está en Santiago de Compostela, Galicia, y trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto. Si se acuerda soporte después de la entrega, se definen para cada proyecto el alcance, los sistemas cubiertos, el horario y los tiempos de respuesta.',
   },
 ];

@@ -1,10 +1,10 @@
 ---
 title: "Quiénes somos"
-description: "OSIX Tech es una empresa de desarrollo de software e inteligencia artificial de Santiago de Compostela. Conoce al equipo que construye y mantiene cada proyecto."
-updated: "2026-10-01"
+description: "OSIX Tech es una consultoría de IA y desarrollo de software a medida de Santiago de Compostela que trabaja con pymes de toda España. Conoce al equipo que construye y mantiene cada proyecto."
+updated: "2026-12-10"
 ---
 
-OSIX Tech es una empresa de desarrollo de software e inteligencia artificial fundada en 2024 en Santiago de Compostela. Trabajamos con pymes de Galicia y del resto de España en tres líneas: [desarrollo a medida](/servicios/desarrollo-a-medida/), [consultoría de transformación digital e IA](/servicios/consultoria-transformacion/) e [innovación subvencionada](/servicios/innovacion-subvencionada/) cuando existe una convocatoria vigente que encaja.
+OSIX Tech es una empresa de desarrollo de software e inteligencia artificial fundada en 2024 en Santiago de Compostela. Trabajamos con pymes de toda España, en remoto y con visitas acordadas según el proyecto, en tres líneas: [desarrollo a medida](/servicios/desarrollo-a-medida/), [consultoría de transformación digital e IA](/servicios/consultoria-transformacion/) e [innovación subvencionada](/servicios/innovacion-subvencionada/) cuando existe una convocatoria vigente que encaja.
 
 ## Cómo trabajamos
 
