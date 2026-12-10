@@ -163,8 +163,9 @@ const equipo = defineCollection({
       name: z.string(),
       role: z.string(),
       order: z.number().int(),
-      photo: image(),
-      linkedin: z.url(),
+      /** Optional while a new member has no portrait yet: pages show their initials instead. */
+      photo: image().optional(),
+      linkedin: z.url().optional(),
       github: z.url().optional(),
     }),
 });

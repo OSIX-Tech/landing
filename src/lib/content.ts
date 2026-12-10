@@ -77,6 +77,15 @@ export const getCases = async () => (await load()).cases;
 export const getServices = async () => (await load()).services;
 export const getTeam = async () => (await load()).team;
 
+/** "Álvaro Schwiedop" → "ÁS": stands in for a member's portrait until there is one. */
+export const initials = (name: string) =>
+  name
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join('')
+    .toUpperCase();
+
 export async function getGuidesBySection() {
   const guides = await getGuides();
   return (Object.keys(GUIDE_SECTIONS) as (keyof typeof GUIDE_SECTIONS)[]).map((id) => ({

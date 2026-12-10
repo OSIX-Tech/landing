@@ -9,7 +9,7 @@ import SectionHead from '../components/SectionHead.astro';
 import GuideCard from '../components/GuideCard.astro';
 import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { coverOf, getCases, getGuides, getServices, getTeam } from '../lib/content';
+import { coverOf, getCases, getGuides, getServices, getTeam, initials } from '../lib/content';
 import { faqPage, webPage } from '../lib/schema';
 import { clients, faqs } from '../data/home';
 
@@ -176,7 +176,11 @@ const description =
           team.map((m) => (
             <li>
               <a href={`/nosotros/#${m.id}`}>
-                <Image src={m.data.photo} alt="" width={320} height={320} widths={[240, 320, 480]} sizes="(max-width: 640px) 50vw, 15rem" loading="lazy" decoding="async" class="team-photo" />
+                {m.data.photo ? (
+                  <Image src={m.data.photo} alt="" width={320} height={320} widths={[240, 320, 480]} sizes="(max-width: 640px) 50vw, 15rem" loading="lazy" decoding="async" class="team-photo" />
+                ) : (
+                  <span class="team-photo team-initials" aria-hidden="true">{initials(m.data.name)}</span>
+                )}
                 <span class="team-name t-link">{m.data.name}</span>
                 <span class="team-role">{m.data.role}</span>
               </a>
@@ -544,6 +548,16 @@ const description =
     background: var(--paper);
     filter: grayscale(1);
     transition: filter var(--t) var(--ease);
+  }
+
+  .team-initials {
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 1.75rem;
+    letter-spacing: -0.02em;
+    color: var(--muted);
+    background: var(--surface);
   }
 
   .team a:hover :global(.team-photo) {
