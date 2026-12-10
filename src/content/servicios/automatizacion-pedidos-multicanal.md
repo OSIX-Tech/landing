@@ -68,6 +68,8 @@ Revisamos cómo consultar el catálogo y cómo recibir pedidos: por ejemplo, med
 
 Una herramienta estándar puede bastar si ya recoge los canales y las reglas que necesitas. El desarrollo a medida tiene más sentido cuando hay que conectar sistemas o tratar excepciones que esa herramienta no resuelve. Esta página la publica OSIX Tech, así que no somos una fuente neutral.
 
+Si en lugar de recoger pedidos por canales lo que falta es que el cliente haga seguimiento en su área privada, o que el técnico registre el trabajo en campo, el servicio que lo cubre es [portal de clientes y app para técnicos](/servicios/portal-clientes-apps-tecnicos/).
+
 ## Empieza por el canal que más trabajo genera
 
 Cuéntanos de dónde llegan los pedidos, qué información falta con frecuencia y dónde tiene que quedar registrada. Revisaremos una muestra y los accesos disponibles para definir un primer alcance por escrito, sin exigir un cambio de ERP.
