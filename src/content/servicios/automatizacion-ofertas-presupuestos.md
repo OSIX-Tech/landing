@@ -104,4 +104,6 @@ Si el segmento se sostiene durante dos o cuatro semanas, se amplía. Si la revis
 
 Cuéntanos cuántas peticiones de oferta recibes al mes, por dónde llegan y en qué sistema acaban, y te decimos si el flujo encaja con tu caso.
 
+Si tu equipo comercial necesita además que lo que entra llegue ya clasificado y registrado en el CRM, ese tramo está en [herramientas de IA a medida para equipos comerciales](/servicios/ia-equipos-comerciales/).
+
 [Cuéntanos tu proceso y te decimos si encaja](/contacto/)

@@ -73,7 +73,7 @@ El servicio no pide cambiar de correo ni de CRM. Se coloca entre el buzón que e
 
 El resultado no es una aplicación más que hay que abrir. Es que el correo llega ya separado, con la respuesta empezada y con la operación registrada.
 
-Si los pedidos llegan también por teléfono o WhatsApp, consulta [automatización de pedidos por varios canales](/servicios/automatizacion-pedidos-multicanal/).
+Si los pedidos llegan también por teléfono o WhatsApp, consulta [automatización de pedidos por varios canales](/servicios/automatizacion-pedidos-multicanal/). Y si lo que quieres es el conjunto completo para el equipo comercial (clasificar lo que entra, preparar la respuesta o la oferta y dejar la operación registrada en el CRM), está en [herramientas de IA a medida para equipos comerciales](/servicios/ia-equipos-comerciales/).
 
 ## La clasificación se prueba contra correos reales, no contra la teoría
 

@@ -99,4 +99,6 @@ No. El sistema trabaja sobre los buzones de Gmail que la empresa ya usa y constr
 
 Podemos revisar el flujo actual, separar lo que conviene automatizar de lo que debe seguir bajo control humano y proponer una primera prueba medible.
 
+Si lo que buscas es el conjunto para un equipo comercial (clasificar lo que entra, preparar la respuesta y dejar la operación registrada), está en [herramientas de IA a medida para equipos comerciales](/servicios/ia-equipos-comerciales/).
+
 [Cuéntanos tu proceso](/contacto/)
