@@ -81,6 +81,8 @@ Desarrollamos para iOS y Android, normalmente con una base de código común par
 
 Para software a medida que no es una app móvil, el servicio es [desarrollo a medida](/servicios/desarrollo-a-medida/).
 
+Si lo que necesitas es que tus clientes consulten pedidos y facturas en su área privada, o que tus técnicos registren trabajos conectados a tu programa de gestión, eso está detallado en [portal de clientes y app para técnicos](/servicios/portal-clientes-apps-tecnicos/).
+
 ## Se empieza por el problema
 
 Cuéntanos qué quieres que pase cuando alguien abra la app, quién la va a usar y con qué sistemas se tiene que conectar, y te decimos si una app es la mejor opción.
