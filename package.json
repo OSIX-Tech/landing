@@ -8,7 +8,8 @@
     "preview": "astro preview",
     "figures": "node scripts/figures.mjs",
     "check": "astro check && node scripts/check-dist.mjs",
-    "astro": "astro"
+    "astro": "astro",
+    "indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
