@@ -9,7 +9,7 @@ services:
 order: 4
 status: "En producción desde el 28 de agosto de 2025. Más de 2.000 recompensas entregadas."
 published: "2026-09-17"
-updated: "2026-10-06"
+updated: "2026-12-10"
 metrics:
   - value: "90,3 %"
     label: "repetición entre clientes que sellan"
@@ -46,7 +46,7 @@ figures:
 
 ## Una cafetería, una app y un año de datos
 
-TAKE es una cafetería de Santiago de Compostela con un público mayoritariamente universitario. La app salió a finales de agosto de 2025 con tarjeta de sellos en Apple y Google Wallet, recompensa automática al llegar a quince sellos, carta, eventos y dos minijuegos con ranking.
+TAKE es una cafetería de Santiago de Compostela, un negocio de hostelería con un público mayoritariamente universitario. La app de hostelería salió a finales de agosto de 2025 con tarjeta de sellos en Apple y Google Wallet, recompensa automática al llegar a quince sellos, carta, eventos y dos minijuegos con ranking. En un año, el **90,3 %** de los clientes que sellan alguna vez vuelve y el **78 %** lleva la tarjeta en el Wallet.
 
 Del primer commit del repositorio a los primeros usuarios reales pasaron unas cinco semanas.
 
@@ -108,6 +108,6 @@ El mecanismo, tarjeta en Wallet, sellado por QR y recompensa automática, no es 
 
 ## ¿Tienes un proceso parecido?
 
-Podemos revisar el flujo actual, separar lo que conviene automatizar de lo que debe seguir bajo control humano y proponer una primera prueba medible.
+Podemos revisar el flujo actual, separar lo que conviene automatizar de lo que debe seguir bajo control humano y proponer una primera prueba medible. El trabajo de hostelería de OSIX Tech está resumido en [soluciones de IA para hoteles, restaurantes y empresas de hostelería](/servicios/ia-hosteleria-hoteles-restaurantes/).
 
 [Cuéntanos tu proceso](/contacto/)

@@ -7,6 +7,7 @@ summary: "Cinco tareas para empezar con herramientas existentes, medir el piloto
 category: "Turismo"
 section: "sectores"
 published: "2026-09-28"
+updated: "2026-12-10"
 related:
   - "automatizar-atencion-cliente-pyme-espana"
   - "chatbot-sin-programar"
@@ -87,7 +88,7 @@ Elige una tarea concreta que se repita y tenga un resultado observable. Durante 
 4. **Prueba con casos reales y supervisión.** Incluye cambios, datos incompletos y mensajes poco claros, no solo el recorrido perfecto.
 5. **Compara resultado, errores y mantenimiento.** Si el ahorro de pasos no compensa la puesta en marcha y el trabajo de mantenerlo, no lo escales.
 
-La guía de OSIX sobre [automatizar un proceso paso a paso](https://osix.tech/guias/como-automatizar-proceso-empresa-paso-a-paso/) desarrolla esta secuencia para otros procesos de empresa. La regla es la misma: primero entender el trabajo, luego decidir si basta una herramienta estándar o hace falta conectarla con otra.
+La guía de OSIX sobre [automatizar un proceso paso a paso](https://osix.tech/guias/como-automatizar-proceso-empresa-paso-a-paso/) desarrolla esta secuencia para otros procesos de empresa. Quien busque quién desarrolla estas soluciones en España puede consultar [soluciones de IA para hoteles, restaurantes y empresas de hostelería](/servicios/ia-hosteleria-hoteles-restaurantes/), donde está el criterio para elegir entre un producto ya hecho y un sistema a medida. La regla es la misma: primero entender el trabajo, luego decidir si basta una herramienta estándar o hace falta conectarla con otra.
 
 ## Qué no conviene automatizar sin una persona responsable
 
