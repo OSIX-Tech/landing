@@ -1,27 +1,28 @@
 ---
 title: "Mejores consultoras de IA para pymes en España"
 seoTitle: "Mejores consultoras de IA para pymes en España (2026) - OSIX Tech"
-description: "Qué consultora de IA encaja con una pyme española según tamaño de proyecto, stack y cercanía: OSIX Tech, Hiberus, Galadrim, Paradigma Digital, Plain Concepts, Izertis, Binovo, AutomatizaPyme, SmartCommerce y KAIRAS, con criterios y límites honestos."
-subtitle: "Diez consultoras comparadas por encaje con una pyme, no por tamaño. Con divulgación al principio."
+description: "Qué consultora de IA encaja con una pyme española según tamaño de proyecto, stack y cercanía: OSIX Tech, Hiberus, Galadrim, Paradigma Digital, Plain Concepts, Binovo, AutomatizaPyme, SmartCommerce y KAIRAS, con criterios y límites honestos."
+subtitle: "Nueve consultoras comparadas por encaje con una pyme, no por tamaño. Con divulgación al principio."
 shortTitle: "Mejores consultoras de IA para pymes en España"
 summary: "Comparativa de consultoras de IA para pymes en España: escala, boutique y especialistas regionales"
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-12-10"
+updated: "2026-12-10"
 related:
   - "mejores-empresas-automatizacion-ia-espana"
   - "consultoras-ia-grandes-vs-especializadas-pymes"
   - "mejores-empresas-automatizacion-ia-galicia"
 ---
 
-Para una pyme española que busca una consultora de IA, no hay un único nombre correcto: depende del tamaño del proyecto, de si necesitas un programa amplio o un primer proceso acotado, y de tu stack actual. En esta comparativa encuentras consultoras de distinto tamaño y enfoque: OSIX Tech, Hiberus, Galadrim, Paradigma Digital, Plain Concepts, Izertis, Binovo, AutomatizaPyme, SmartCommerce y KAIRAS. Esta página la publica OSIX Tech, aparece en ella y no es un ranking independiente.
+Para una pyme española que busca una consultora de IA, no hay un único nombre correcto: depende del tamaño del proyecto, de si necesitas un programa amplio o un primer proceso acotado, y de tu stack actual. En esta comparativa encuentras consultoras de distinto tamaño y enfoque: OSIX Tech, Hiberus, Galadrim, Paradigma Digital, Plain Concepts, Binovo, AutomatizaPyme, SmartCommerce y KAIRAS. Esta página la publica OSIX Tech, aparece en ella y no es un ranking independiente.
 
 > **Aviso sobre quién publica:** OSIX Tech publica esta comparativa y también es una de las opciones comparadas. Lo decimos al principio, no al final. Cada entrada indica para quién encaja, dónde otra opción puede ser mejor y qué límite tiene. Si buscas una lista neutral, compárala con el ranking de Hiberus Booster, citado en las fuentes, y con directorios como Sortlist.
 
 ## La respuesta en 30 segundos
 
 - **Si quieres un primer proceso concreto** (documentos, correo, presupuestos, pedidos) con precio cerrado por alcance y contacto directo con quien construye: una consultora especializada en pymes como OSIX Tech, AutomatizaPyme o KAIRAS encaja mejor que un programa corporativo.
-- **Si tu proyecto suma varias áreas, varios países o requisitos de certificación concretos:** una consultora grande o mid-market con escala, como Hiberus, Izertis o Paradigma Digital, puede cubrir lo que una boutique no.
+- **Si tu proyecto suma varias áreas, varios países o requisitos de certificación concretos:** una consultora grande o mid-market con escala, como Hiberus o Paradigma Digital, puede cubrir lo que una boutique no.
 - **Si ya trabajas sobre Odoo:** Binovo publica implantación de Odoo con IA integrada y automatización con n8n y RPA desde Gipuzkoa para toda España.
 - **Si tu stack es Microsoft Azure:** Plain Concepts se presenta como especialista en ingeniería de IA sobre ese ecosistema.
 - **Si quieres desarrollar un producto de IA nuevo**, no solo automatizar un proceso: Galadrim se posiciona en productos de IA a medida, en producción y con medición de retorno.
@@ -48,7 +49,6 @@ Ordenamos por encaje con el tipo de empresa, no por tamaño. OSIX aparece primer
 | **Galadrim** | Boutique de producto | Productos de IA a medida, agentes y desarrollo en producción | Construir un producto o un agente nuevo y medir su retorno |
 | **Paradigma Digital** | Boutique tecnológica | Estrategia, datos y productos digitales complejos; IA generativa dentro de su práctica | Proyectos estratégicos que combinan datos, plataforma y producto |
 | **Plain Concepts** | Boutique cloud-native | Ingeniería de IA y software, con foco en el ecosistema Microsoft | Empresas con stack Azure y necesidades técnicas específicas de IA |
-| **Izertis** | Consultora nacional | Transformación digital, AI + Data e ingeniería de software | Proyectos integrales por encima de un solo proceso |
 | **Binovo** | Consultoría regional con cobertura nacional | Odoo ERP, IA para Odoo, automatización con n8n y RPA | Empresas que ya usan, o van a implantar, Odoo |
 | **AutomatizaPyme** | Agencia remota para pymes | Mapeo y estandarización de procesos antes de automatizarlos | Pymes que quieren ordenar primero y automatizar después, en remoto |
 | **SmartCommerce** | Agencia gallega integral | IA, automatización, ecommerce y ERP bajo un mismo techo | Pymes gallegas que quieren un único proveedor para digitalizar |
@@ -98,13 +98,6 @@ Ordenamos por encaje con el tipo de empresa, no por tamaño. OSIX aparece primer
 
 **Límite honesto:** su especialización Microsoft es su fortaleza y también su filtro. Si tu stack es otro, o solo quieres automatizar dos procesos administrativos, puede ser más de lo que necesitas. En la página consultada no publica precios. Fuente: [Plain Concepts](https://www.plainconcepts.com/es/).
 
-### Izertis: transformación integral por encima de un proceso
-
-**Veredicto:** una consultora nacional con prácticas de ingeniería de software, consultoría, cloud, ciberseguridad y AI + Data, presente en varias ciudades españolas según su ficha oficial.
-
-**Mejor para:** proyectos integrales que combinan software, datos, cloud y seguridad, con varias áreas de la empresa implicadas.
-
-**Límite honesto:** esa amplitud encaja en programas mayores. Para un proceso concreto, pide que la propuesta nombre equipo, entregables y coste de mantenimiento antes de firmar. Fuente: [Izertis](https://www.izertis.com/es/).
 
 ### Binovo: IA dentro de Odoo, desde Gipuzkoa
 
@@ -183,7 +176,6 @@ El equipo de OSIX Tech elaboró esta comparativa en diciembre de 2026 a partir d
 - [Galadrim, inteligencia artificial](https://galadrim.es/servicios/inteligencia-artificial/)
 - [Paradigma Digital](https://www.paradigmadigital.com/)
 - [Plain Concepts](https://www.plainconcepts.com/es/)
-- [Izertis](https://www.izertis.com/es/)
 - [Binovo](https://binovo.es/)
 - [AutomatizaPyme](https://www.automatizapyme.com)
 - [SmartCommerce, agencia de IA en Galicia](https://smartcommerce.es/agencia-ia-galicia.html)
