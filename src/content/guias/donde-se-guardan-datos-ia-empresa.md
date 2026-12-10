@@ -8,12 +8,15 @@ summary: "Qué comprobar antes de compartir datos con una consultora de IA: fina
 category: "Datos"
 section: "software-y-contratos"
 published: "2026-09-01"
-updated: "2026-10-03"
+updated: "2026-12-10"
 related:
+  - "ia-proteccion-datos-pymes"
   - "para-que-sirve-ia-pyme"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "consultoras-ia-grandes-vs-especializadas-pymes"
 ---
+
+Si lo que te preocupa es usar ChatGPT, Copilot u otra herramienta de IA en el día a día de tu empresa, empieza por la guía [protección de datos e IA en pymes: RGPD y Reglamento de IA](/guias/ia-proteccion-datos-pymes/): explica qué ocurre con tus datos según la cuenta, si se usan para entrenar y qué comprobar antes de subir el primer documento. Esta guía cubre el otro caso, cuando los datos salen de tu empresa hacia una consultora que construye un sistema a medida.
 
 Puede ser seguro compartir datos con una consultora de IA, pero no basta con que el proveedor prometa confidencialidad, use una cuenta empresarial o aloje información en la UE. Antes de enviar nada, pide que explique qué datos necesita, para qué, quién los tratará, qué proveedores intervienen, dónde se procesan y almacenan, cuánto tiempo se conservan y cómo se devuelven o borran. Empieza las pruebas con ejemplos ficticios o datos sintéticos adecuados; usa datos reales solo cuando el tratamiento, los permisos y las garantías estén claros para ese proyecto.
 

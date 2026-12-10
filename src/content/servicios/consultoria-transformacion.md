@@ -113,6 +113,7 @@ La lista que usamos nosotros cuando alguien nos enseña la propuesta de otro pro
 3. **¿Qué se mide y sobre qué ventana?** Un porcentaje sin ventana ni fuente no dice nada.
 4. **¿Qué pasa si el proceso resulta no ser automatizable?** Un proyecto que solo puede terminar bien es una mala señal.
 5. **¿Cuánto cuesta el mantenimiento después?** Se acuerda antes de entregar, con cobertura, horario y exclusiones.
+6. **¿Qué ocurre con tus datos al usar IA?** Pide la cuenta, la condición sobre entrenamiento, el DPA, el mapa de datos, la retención y la revisión humana antes de usar datos reales. Está desarrollado en [protección de datos e IA en pymes: RGPD y Reglamento de IA](/guias/ia-proteccion-datos-pymes/).
 
 Está desarrollado en la guía de [cómo trabajar con una consultora de IA sin perder el control](/guias/trabajar-con-consultora-ia-sin-perder-control/) y en la comparación entre [grandes consultoras y especializadas en pymes](/guias/consultoras-ia-grandes-vs-especializadas-pymes/). Si lo que estás comparando son proveedores de automatización en Galicia, criterios y precios están en [cómo elegir una empresa de automatización con IA](/guias/como-elegir-empresa-automatizacion-ia-galicia/).
 
