@@ -168,6 +168,9 @@ export function howTo(opts: {
       text: s.text,
       url: `${url}#howto-${i + 1}`,
     })),
+  };
+}
+
 /** A Service node for a city page: the same provider as the site-wide Organization, but
  *  scoped to one city or region, so the page reads as a provider entry for that place
  *  instead of a generic guide. `areaServed` mirrors what the visible copy promises. */
