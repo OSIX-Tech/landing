@@ -46,6 +46,8 @@ Si después se quiere añadir otra función o ampliar el trabajo, conviene defin
 
 Un proyecto puede durar desde unas dos semanas hasta seis meses, según el alcance que se decida. El plazo de una demo y el de una puesta en producción no son necesariamente el mismo: ambos se acuerdan para cada caso.
 
+Antes de acordar un alcance conviene elegir bien la primera tarea. La [calculadora gratuita de qué automatizar primero](/herramientas/que-automatizar-primero/) ordena tus tareas repetitivas por horas liberables, complejidad y riesgo con tus propios números, y estima el retorno simple solo si añades tu coste por hora. Úsala para llegar a esa primera conversación con la tarea ya elegida y una línea base en la mano.
+
 ## De un piloto documental a producción: Roydisa
 
 Roydisa empezó con una parte de sus documentos de proveedores y después amplió el sistema al conjunto de documentos. El flujo lee fotos y PDF y genera Excel estructurados que el equipo puede utilizar.

@@ -27,6 +27,7 @@ export const GET: APIRoute = async () => {
     ...guides.map((g) => ({ path: `/guias/${g.id}/`, lastmod: lastModified(g.data) })),
     { path: '/nosotros/', lastmod: pageDates.nosotros },
     { path: '/contacto/' },
+    { path: '/herramientas/que-automatizar-primero/', lastmod: '2026-12-10' },
     { path: '/privacidad/', lastmod: pageDates.privacidad },
     { path: '/seguridad-informacion/', lastmod: pageDates['seguridad-informacion'] },
   ];

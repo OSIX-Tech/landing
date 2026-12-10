@@ -51,6 +51,10 @@ export const GET: APIRoute = async () => {
   }
   lines.push(
     '',
+    '## Herramientas',
+    '',
+    `- [¿Qué proceso deberías automatizar primero? Calculadora de retorno para pymes](${absolute('/herramientas/que-automatizar-primero/')}): puntúa tus tareas repetitivas por horas liberables, complejidad y riesgo, y elige tu primer piloto. Método y supuestos en la página.`,
+    '',
     '## Empresa',
     '',
     `- [Quiénes somos y equipo](${absolute('/nosotros/')})`,

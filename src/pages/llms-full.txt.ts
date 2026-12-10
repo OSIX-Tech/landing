@@ -2,10 +2,12 @@
 import type { APIRoute } from 'astro';
 import { getCases, getGuides } from '../lib/content';
 import { caseMarkdown, guideMarkdown } from '../lib/markdown';
+import { GET as calculatorMarkdown } from './herramientas/que-automatizar-primero.md';
 import { org } from '../site';
 
 export const GET: APIRoute = async () => {
   const [cases, guides] = await Promise.all([getCases(), getGuides()]);
-  const parts = [`# ${org.name}: casos y guías\n\n> ${org.description}\n`, ...cases.map(caseMarkdown), ...guides.map(guideMarkdown)];
+  const calculator = await (await calculatorMarkdown({} as any)).text();
+  const parts = [`# ${org.name}: casos, guías y herramientas\n\n> ${org.description}\n`, ...cases.map(caseMarkdown), ...guides.map(guideMarkdown), calculator];
   return new Response(parts.join('\n\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
