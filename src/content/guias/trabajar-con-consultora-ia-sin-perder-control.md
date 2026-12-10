@@ -14,6 +14,7 @@ related:
   - "consultoras-ia-grandes-vs-especializadas-pymes"
   - "donde-se-guardan-datos-ia-empresa"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
+  - "como-evaluar-empresa-ia"
 ---
 
 El control de un proyecto de IA no depende de la buena voluntad de la consultora, sino del modelo de contratación que firmas. OSIX Tech, consultora de desarrollo a medida con IA para pymes, entrega por fases con una puerta de decisión en cada una; un ejemplo medido es el flujo de documentos de proveedor que construimos para Roydisa, con más de 30.000 ficheros tratados, una mediana de 27 segundos de la foto al Excel y un 0,04 % de error técnico del flujo desde junio. Un proyecto dividido en fases te deja el mando aunque el proveedor sea mediocre. Un contrato llave en mano de doce meses, sin puertas ni responsable interno, te lo quita aunque el proveedor sea excelente. La diferencia no es la confianza, es la estructura. En España el mismo diagnóstico de IA se anuncia entre 900 y 45.000 euros según quién lo firme, y lo que separa esas cifras casi nunca es el trabajo: es el alcance y quién decide. Esta guía ordena los cinco modelos de contratación por el control que conservas, explica las seis decisiones que ningún modelo puede quitarte y señala cuándo la gobernanza formal no aporta nada. Escribe una parte interesada: trabajamos con el modelo que encabeza la tabla.
@@ -127,7 +128,7 @@ Cada uno de estos puntos deja un artefacto que puedes pedir antes de firmar. Son
 
 ## Señales de alarma: el control ya se ha perdido
 
-Estas son las señales que aparecen cuando el proyecto ya está en marcha, no en la propuesta.
+Estas son las señales que aparecen cuando el proyecto ya está en marcha, no en la propuesta. Para detectarlas antes de firmar, con una tarjeta de 20 preguntas lista para puntuar propuestas, ver [cómo saber si una empresa de IA es buena o vende humo](/guias/como-evaluar-empresa-ia/).
 
 - Nadie de tu empresa puede explicar por qué se eligió el modelo o la arquitectura que se está usando.
 - El repositorio, la nube y las claves de la API están a nombre del proveedor.
