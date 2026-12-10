@@ -7,12 +7,13 @@ summary: "Define qué sistema es dueño de cada dato, elige el flujo y prueba un
 category: "Integración de sistemas"
 section: "automatizar-procesos"
 published: "2026-10-10"
-updated: "2026-10-30"
+updated: "2026-12-10"
 related:
   - "integrar-ia-software-pyme-espana"
   - "conectar-produccion-ventas-almacen-pyme-industrial"
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "automatizar-gestion-pedidos-distribuidora-galicia"
+  - "automatizar-informes-pyme"
 ---
 
 Para integrar un ERP y un CRM, define primero qué sistema es responsable de cada dato, qué cambios deben compartirse y cuánto puede tardar cada actualización. Después elige entre una función nativa, una API, una plataforma de integración o un desarrollo propio, y prueba un flujo acotado con controles para duplicados, errores y revisión humana.
@@ -122,6 +123,8 @@ Un caso público de OSIX muestra un alcance concreto, no una receta universal: p
 [Caso de ICIGA: correo a CRM](https://osix.tech/casos/iciga-correo-crm/)
 
 Si lo que necesitas es que alguien conecte la IA al ERP y al CRM que ya tienes, los flujos que OSIX tiene en producción y los sistemas con los que están hechos están en [integración de IA con tu ERP y CRM](/servicios/consultoria-transformacion/#integrar-ia-en-tu-erp-y-crm).
+
+Si lo que buscas ahora es que alguien conecte tus sistemas y monte el panel con los números de la empresa, el servicio que lo construye es [integración de sistemas y cuadros de mando](/servicios/integracion-sistemas-cuadros-de-mando/): el ERP se queda como sistema de registro y la conexión se monta alrededor de lo que ya usas.
 
 ## Prueba un flujo pequeño antes de sincronizar procesos críticos
 

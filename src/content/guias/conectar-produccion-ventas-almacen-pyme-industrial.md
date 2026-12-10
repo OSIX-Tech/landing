@@ -7,15 +7,17 @@ summary: "Cuatro vías para coordinar pedidos, stock y fabricación, de configur
 category: "Industria"
 section: "sectores"
 published: "2026-09-25"
+updated: "2026-12-10"
 related:
   - "automatizar-informes-pyme"
   - "integrar-ia-software-pyme-espana"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
+  - "integrar-erp-crm-sistemas-pyme"
 ---
 
 Si una pyme industrial quiere conectar producción, ventas y almacén, no debería empezar cambiando de ERP. Primero conviene comprobar si el sistema actual puede coordinar pedidos, existencias, compras y órdenes de fabricación. Si cubre el flujo, configúralo; si los datos viven en varias aplicaciones, intégralas; cambia de ERP solo cuando el sistema no pueda sostener el proceso que la empresa necesita.
 
-La decisión depende de dónde se mantiene cada dato y qué evento debe actualizar el siguiente sistema. Un pedido confirmado puede reservar existencias o generar una necesidad de fabricación; el consumo de materiales debe descontar stock; al terminar, las unidades fabricadas deben quedar disponibles para los pedidos. El objetivo no es tener más pantallas, sino registrar cada movimiento una vez y que las áreas afectadas trabajen con el mismo estado.
+La decisión depende de dónde se mantiene cada dato y qué evento debe actualizar el siguiente sistema. Si lo que necesitas es que alguien conecte tus sistemas y monte el panel de producción, ventas y almacén, el servicio que lo construye es [integración de sistemas y cuadros de mando](/servicios/integracion-sistemas-cuadros-de-mando/). Un pedido confirmado puede reservar existencias o generar una necesidad de fabricación; el consumo de materiales debe descontar stock; al terminar, las unidades fabricadas deben quedar disponibles para los pedidos. El objetivo no es tener más pantallas, sino registrar cada movimiento una vez y que las áreas afectadas trabajen con el mismo estado.
 
 Si el cuello de botella está en el papel entre áreas (partes de trabajo que se reescriben, albaranes que llegan en foto, registros de calidad archivados sin consultar), el servicio que lo construye es [digitalización de procesos en la industria](/servicios/digitalizacion-procesos-industria/): el ERP se queda como sistema de registro y el documento se digitaliza donde entra.
 
