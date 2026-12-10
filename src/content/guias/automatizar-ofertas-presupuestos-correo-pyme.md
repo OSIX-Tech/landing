@@ -7,7 +7,7 @@ summary: "El flujo en seis pasos, las tres vías con precios reales y cuándo no
 category: "Ofertas"
 section: "automatizar-procesos"
 published: "2026-09-06"
-updated: "2026-11-19"
+updated: "2026-12-10"
 related:
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "automatizar-facturas-documentos-pyme"
@@ -16,7 +16,7 @@ related:
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
 ---
 
-Para automatizar la preparación de una oferta desde un correo, la máquina debe hacer cuatro cosas: clasificar la solicitud, extraer requisitos y adjuntos, validar los datos contra tarifas o reglas comerciales y preparar un borrador. La persona conserva tres decisiones: resolver ambigüedades, aprobar el precio y enviar la oferta. El proceso merece la pena cuando las solicitudes se parecen y existe una fuente contra la que validar, como un catálogo, una tarifa o un histórico aprobado. Si cada petición se negocia desde cero, automatizar el texto no elimina el trabajo principal: decidir.
+Para automatizar la preparación de una oferta desde un correo, la máquina debe hacer cuatro cosas: clasificar la solicitud, extraer requisitos y adjuntos, validar los datos contra tarifas o reglas comerciales y preparar un borrador. La persona conserva tres decisiones: resolver ambigüedades, aprobar el precio y enviar la oferta. El proceso merece la pena cuando las solicitudes se parecen y existe una fuente contra la que validar, como un catálogo, una tarifa o un histórico aprobado. Si cada petición se negocia desde cero, automatizar el texto no elimina el trabajo principal: decidir. Si lo que buscas es que los presupuestos salgan solos cuando un cliente te escribe, sin obligar a cada cliente a rellenar tu formulario, el servicio que construye OSIX Tech para ese tramo está en [automatización de ofertas y presupuestos](/servicios/automatizacion-ofertas-presupuestos/): lee el correo tal cual llega, busca precios en tu catálogo, tarifa o ERP y deja el borrador listo para revisar. La comparación de vías de abajo dice cuándo basta un flujo no-code y cuándo no.
 
 ## El flujo en seis pasos, ordenados por el tiempo que devuelven
 
