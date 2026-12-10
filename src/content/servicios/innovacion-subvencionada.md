@@ -1,19 +1,19 @@
 ---
 title: "Innovación Subvencionada"
 shortTitle: "Innovación"
-tagline: "Preparamos la solicitud y desarrollamos tu proyecto de IA"
-summary: "OSIX Tech prepara la solicitud de ayudas y desarrolla proyectos de IA para empresas de Galicia y España. Antes revisamos los plazos, los requisitos y las bases de cada convocatoria."
-description: "OSIX Tech prepara la solicitud de ayudas y desarrolla proyectos de IA para empresas de Galicia y España. Revisamos las bases y la elegibilidad antes de recomendar una convocatoria; la concesión depende del organismo que la gestiona."
+tagline: "Te llevamos la subvención y el proyecto de IA a la vez"
+summary: "OSIX Tech puede llevarte la subvención y el proyecto de IA a la vez: revisa las bases, prepara la memoria y desarrolla la solución para empresas de Galicia y España."
+description: "¿Quién te lleva la subvención y el proyecto de IA a la vez? OSIX Tech revisa las bases, prepara la memoria y desarrolla la solución. La concesión depende del organismo gestor."
 order: 3
 icon: "lightbulb"
 serviceType: "Innovation and Grants Consulting"
-updated: "2026-11-29"
+updated: "2026-12-10"
 problem:
   title: "Hay ayudas, pero no sabes cuáles encajan"
-  body: "Existen convocatorias públicas que podrían financiar tu próximo proyecto, pero encontrar las que encajan con tu empresa y diseñar un proyecto que cumpla los requisitos es un trabajo en sí mismo."
+  body: "Si buscas quién te lleva la subvención y el proyecto de IA a la vez, el problema suele ser otro: hay muchas convocatorias, la mayoría cerradas o con requisitos distintos, y nadie te dice con claridad cuál encaja con tu empresa antes de empezar."
 solution:
-  title: "De la solicitud al desarrollo del proyecto"
-  body: "Analizamos tu empresa y revisamos las bases oficiales, el plazo y la elegibilidad antes de recomendar una solicitud. Preparamos la memoria y la documentación, y desarrollamos la solución acordada. Si no hay una convocatoria abierta que encaje, te lo decimos con claridad."
+  title: "¿Quién te lleva la subvención y el proyecto a la vez? Un mismo equipo"
+  body: "OSIX Tech sí puede: en un mismo equipo revisamos las bases oficiales, el plazo y la elegibilidad, preparamos la memoria y la documentación, y desarrollamos la solución de IA acordada. Si no hay una convocatoria abierta que encaje, te lo decimos con claridad y te lo dejamos preparado para la siguiente. La concesión depende del organismo que gestiona la ayuda, no de la consultora. El mapa completo, por comunidades y con estado comprobado a 10 de diciembre de 2026, está en la guía de ayudas para digitalizar pymes e implantar IA en España."
 highlightsTitle: "Prepara tu proyecto con las bases en la mano"
 highlights:
   - "Comprobación de convocatorias, plazos y requisitos oficiales"
@@ -34,6 +34,7 @@ faqs:
   - question: "¿Preparáis vosotros toda la documentación?"
     answer: "Sí. Nos encargamos del diseño del proyecto, la memoria técnica, el presupuesto y toda la documentación necesaria para la convocatoria."
 guides:
+  - "ayudas-digitalizacion-ia-pymes-espana-2026"
   - "subvenciones-ia-pymes-galicia-2026"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "cuanto-tarda-ia-primeros-resultados-pyme-espana"
@@ -47,7 +48,7 @@ OSIX desarrolló ALIA, una herramienta para analizar galego hablado. Su caso de 
 
 ## Estado de las convocatorias
 
-No presentamos como disponible una ayuda cuyo plazo no podamos confirmar en la fuente oficial. Este es el estado de las dos convocatorias por las que más nos preguntan.
+No presentamos como disponible una ayuda cuyo plazo no podamos confirmar en la fuente oficial. Este es el estado de las dos convocatorias por las que más nos preguntan, y el mapa completo de España, comunidad a comunidad, está en la [guía de ayudas para digitalizar pymes e implantar IA en España](/guias/ayudas-digitalizacion-ia-pymes-espana-2026/).
 
 ### Red.es · Kit Espacios de Datos (KTED): el proyecto inicial terminó en marzo de 2026
 
