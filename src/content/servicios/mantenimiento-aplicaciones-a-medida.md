@@ -80,7 +80,7 @@ Acordamos quién hace las copias, con qué frecuencia y cuándo se comprueba que
 
 ## Aplicaciones que no hemos desarrollado nosotros
 
-Si tu aplicación la construyó otro proveedor, podemos valorar mantenerla. Antes de comprometer un acuerdo revisamos el código, la documentación, los accesos, las dependencias y cómo se despliega. Si su estado no permite mantenerla con un coste razonable, lo decimos antes de firmar. Cómo hacer el traspaso sin perder código, accesos ni datos está en [cómo cambiar de proveedor de software sin perder el proyecto](/guias/cambiar-proveedor-software-sin-perder-proyecto/).
+Si tu aplicación la construyó otro proveedor que dejó de responder, el primer paso es el [rescate de software abandonado](/servicios/rescate-software-abandonado/): asegurar accesos y copias, y auditar el estado antes de acordar un mantenimiento. Si la aplicación ya está bajo control, podemos valorar mantenerla. Antes de comprometer un acuerdo revisamos el código, la documentación, los accesos, las dependencias y cómo se despliega. Si su estado no permite mantenerla con un coste razonable, lo decimos antes de firmar. Cómo hacer el traspaso sin perder código, accesos ni datos está en [cómo cambiar de proveedor de software sin perder el proyecto](/guias/cambiar-proveedor-software-sin-perder-proyecto/).
 
 ## Cuándo no somos la opción
 

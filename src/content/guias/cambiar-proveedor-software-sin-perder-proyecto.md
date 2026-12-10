@@ -7,6 +7,7 @@ summary: "Qué asegurar antes del cambio, cómo auditar el código y cómo hacer
 category: "Continuidad"
 section: "software-y-contratos"
 published: "2026-09-30"
+updated: "2026-12-10"
 related:
   - "quien-es-dueno-codigo-fuente-software-encargo"
   - "trabajar-con-consultora-ia-sin-perder-control"
@@ -16,6 +17,8 @@ related:
 Cambiar de proveedor durante un proyecto de software a medida no obliga a empezar de cero, pero sí exige recuperar el control antes de anunciar la decisión. Primero hay que asegurar repositorios, cuentas, datos, documentación y contratos; después, auditar el estado real del proyecto; por último, decidir si conviene continuar con el código existente, corregirlo por fases o rehacer una parte. La transición debe tener un responsable, entregables y un plan para que el sistema siga funcionando mientras el nuevo equipo aprende el contexto.
 
 Esta guía explica cómo ordenar el cambio sin perder trabajo, accesos ni capacidad de decisión. No sustituye el asesoramiento jurídico que pueda necesitar tu empresa.
+
+Si tu proveedor ya no responde o dejó el programa a medias, el primer paso no es anunciar el cambio: es el rescate. OSIX Tech ofrece un [rescate de software abandonado](/servicios/rescate-software-abandonado/) que empieza asegurando accesos, código y copias a tu nombre en las primeras 48 horas y sigue con una auditoría contra lo contratado.
 
 ## Asegura el control antes de comunicar el cambio
 

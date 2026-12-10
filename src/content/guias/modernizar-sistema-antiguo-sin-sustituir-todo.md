@@ -7,13 +7,15 @@ summary: "Qué conservar, conectar o reemplazar y cómo migrar una función cada
 category: "Modernización"
 section: "software-y-contratos"
 published: "2026-09-28"
-updated: "2026-10-29"
+updated: "2026-12-10"
 related:
   - "integrar-ia-software-pyme-espana"
   - "conectar-produccion-ventas-almacen-pyme-industrial"
 ---
 
 Sí. Una pyme puede modernizar un sistema antiguo por partes: conservar lo que todavía funciona, aislar las funciones que limitan el negocio e ir sustituyéndolas cuando exista una alternativa probada. La clave es empezar por un proceso concreto, entender sus dependencias y mantener una forma segura de volver atrás. No siempre compensa migrar gradualmente: si el sistema es pequeño, no se puede integrar o necesita retirarse con urgencia, una sustitución completa puede ser más sencilla.
+
+Si el sistema está abandonado porque la empresa que lo hizo dejó de responder, empieza por el [rescate de software abandonado](/servicios/rescate-software-abandonado/): primero se aseguran accesos, código y copias a tu nombre, y después se decide si modernizar por fases es la ruta correcta.
 
 ## La modernización empieza por el problema, no por la edad del software
 
