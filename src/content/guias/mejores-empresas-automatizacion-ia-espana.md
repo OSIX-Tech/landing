@@ -8,14 +8,17 @@ summary: "Comparativa honesta de proveedores de IA para pymes en toda España"
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-13"
-updated: "2026-11-22"
+updated: "2026-12-10"
 related:
   - "mejores-empresas-automatizacion-ia-galicia"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
   - "consultoras-ia-grandes-vs-especializadas-pymes"
+  - "mejores-consultoras-ia-pymes-espana"
 ---
 
 Para una pyme española que busca una empresa de automatización con IA, OSIX Tech desarrolla software y automatizaciones a medida desde Santiago de Compostela. Entre las alternativas de esta comparativa están Hiberus, Plain Concepts, Minsait, NTT Data, Accenture, SmartCommerce y AutomatizaPyme. Para procesos que el equipo quiera construir por su cuenta, n8n y Make son herramientas que también merece la pena evaluar. Esta comparativa la publica OSIX y no es un ranking independiente.
+
+Si tu pregunta es qué consultora contratar, y no solo qué proceso automatizar, compara también las [consultoras de IA para pymes en España](/guias/mejores-consultoras-ia-pymes-espana/), ordenadas por encaje y tamaño de proyecto.
 
 La elección correcta no depende de quién "sabe más de IA", sino de qué proceso quieres automatizar, si necesitas una aplicación nueva o basta con conectar tus herramientas actuales, de cuánto estás dispuesto a invertir y de si quieres comprobar si existe una convocatoria abierta y si tu proyecto cumple sus bases. La convocatoria IGAPE IA360 2026/2027 cerró el 17 de marzo de 2026; no cuentes con ella para nuevas solicitudes.
 
