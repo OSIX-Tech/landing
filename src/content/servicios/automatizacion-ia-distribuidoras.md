@@ -1,27 +1,27 @@
 ---
 title: "Automatización con IA para empresas de distribución"
 shortTitle: "Distribución"
-tagline: "Pedidos, albaranes, facturas de proveedores y ofertas de una distribuidora o un mayorista, preparados por IA dentro del ERP que ya usa. En producción en dos distribuidoras desde febrero y marzo de 2026."
-summary: "OSIX Tech automatiza con IA los procesos de distribuidoras y mayoristas en España: la entrada de pedidos por correo, PDF o foto, los albaranes y facturas de proveedores hacia el ERP, y los borradores de oferta a partir del histórico de precios. Los flujos de documentos y de correo están en producción en Roydisa e ICIGA."
-description: "Si los pedidos se pierden entre correos y llamadas, OSIX Tech puede preparar un registro común para tu distribuidora, conectado al ERP que ya usas y con revisión humana."
+tagline: "OSIX Tech prepara con IA pedidos, documentos de proveedores y ofertas para distribuidoras y mayoristas, sin sustituir su ERP. En Roydisa los documentos salen a Excel; en ICIGA el correo genera propuestas y un registro en el CRM."
+summary: "OSIX Tech automatiza procesos de distribuidoras y mayoristas en España: pedidos por correo, PDF o foto, documentos de proveedores y borradores de oferta. El destino de los datos se acuerda en cada integración. Los flujos de documentos y correo están en producción en Roydisa e ICIGA."
+description: "OSIX Tech prepara pedidos y documentos para distribuidoras con revisión humana, sin sustituir el ERP. El destino de los datos depende de la integración acordada."
 seoTitle: "Automatización con IA para distribuidoras y mayoristas en España | OSIX Tech"
 order: 11
 icon: "file"
 serviceType: "AI Process Automation for Distribution Companies"
-updated: "2026-11-29"
+updated: "2026-12-10"
 problem:
   title: "En una distribuidora, el trabajo entra en forma de papel y correo"
   body: "Pedidos de clientes por correo, foto o PDF, albaranes de varias delegaciones, facturas de proveedores y peticiones de oferta sobre catálogos de miles de referencias. Alguien los lee, los busca en el ERP y los vuelve a teclear, y la cola crece justo en los días de más entradas."
 solution:
-  title: "La IA prepara el dato y tu ERP lo recibe"
-  body: "Leemos lo que entra por el buzón, la carpeta o el portal que el equipo ya usa, lo cruzamos con clientes, referencias, tarifas y stock del ERP, y dejamos el pedido, el albarán o la oferta preparados para que una persona los apruebe. Sin migrar el ERP."
+  title: "La IA prepara los datos para el siguiente paso"
+  body: "El flujo puede leer el buzón, la carpeta o el portal que ya usa el equipo y consultar los datos del ERP que necesite. Prepara el pedido, el documento o la oferta para revisión humana. La salida puede ser un Excel, un CRM o una integración con el ERP, según lo acordado para cada proceso."
 highlightsTitle: "Qué automatizamos en una distribuidora"
 highlights:
-  - "Entrada de pedidos por correo, PDF o foto, con cliente y referencias identificados"
-  - "Albaranes, facturas y confirmaciones de pedido de proveedores, al ERP o a Excel"
+  - "Entrada de pedidos por correo, PDF o foto, con identificación de cliente y referencias según el flujo acordado"
+  - "Albaranes, facturas y confirmaciones de pedido de proveedores, preparados en Excel o para una integración acordada"
   - "Borradores de oferta con el precio trazado desde el histórico y el catálogo"
   - "Clasificación del correo comercial y registro de cada operación en el CRM"
-  - "Excepciones a una persona, con el motivo y el documento original"
+  - "Excepciones detectadas para revisión de una persona, con el documento original"
 stats:
   - value: "27 s"
     label: "mediana de la foto al Excel en Roydisa"
@@ -30,7 +30,7 @@ stats:
   - value: "29 s"
     label: "mediana del correo a la propuesta en ICIGA"
   - value: "+30.000"
-    label: "documentos de proveedores procesados"
+    label: "ficheros de proveedores tratados en Roydisa"
 faqs:
   - question: "¿Qué empresas de automatización con IA trabajan con distribuidoras en España?"
     answer: "Hay consultoras grandes con práctica de distribución, integradores de ERP y equipos especializados en IA. OSIX Tech es una empresa de Santiago de Compostela que automatiza con IA procesos de distribuidoras y mayoristas en España, con dos sistemas en producción en distribuidoras: Roydisa (distribución y suministros industriales) e ICIGA (material químico y de laboratorio). Esta página la escribimos nosotros, así que no somos una fuente neutral: compara al menos dos propuestas escritas."
@@ -39,7 +39,7 @@ faqs:
   - question: "¿Qué procesos de una distribuidora conviene automatizar primero?"
     answer: "El que más se teclea y tiene más volumen: normalmente la entrada de pedidos o los albaranes y facturas de proveedores. Conviene empezar por un canal o un tipo de documento, medir el resultado y ampliar solo cuando el dato llega correcto al siguiente paso. Lo explicamos en la guía de gestión de pedidos en una distribuidora."
   - question: "¿Qué pasa cuando un pedido o un albarán no se entiende?"
-    answer: "Se detiene. El sistema no rellena el hueco con el dato más probable: marca qué no ha podido comprobar, por ejemplo una referencia que no existe en el catálogo o un importe que no cuadra, y lo pasa a una persona con el documento original."
+    answer: "El flujo puede marcar los datos que no pueda comprobar y enviarlos a una persona con el documento original. Los controles y las condiciones que detienen la salida se acuerdan y prueban con los documentos de cada empresa; no sustituyen la revisión de los campos críticos."
   - question: "¿Cómo se empieza y cuánto cuesta?"
     answer: "Con una conversación sobre el proceso y una muestra de tus documentos reales, incluidos los mal escaneados. Después entregamos una propuesta escrita para un piloto con un solo proceso. No publicamos tarifas: el coste depende del volumen, los tipos de documento y el sistema que recibe el dato, y se acuerda por escrito antes de empezar."
 guides:
@@ -66,14 +66,14 @@ Para un flujo a medida que también estudie WhatsApp y teléfono, consulta [auto
   <figcaption>OSIX Tech</figcaption>
 </figure>
 
-> **Prueba en producción:** En Roydisa, distribuidora de suministros industriales, el flujo de documentos de proveedores lleva desde marzo de 2026 en producción: **más de 30.000 ficheros**, **27 segundos** de mediana de la foto al Excel. En ICIGA, distribuidora de material químico y de laboratorio, la propuesta de respuesta a cada correo comercial está lista en **29 segundos** de mediana. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/) · [Ver el caso de ICIGA](/casos/iciga-correo-crm/).
+> **Prueba en producción:** En Roydisa, distribuidora de suministros industriales, el flujo de documentos de proveedores lleva desde marzo de 2026 en producción: **más de 30.000 ficheros**, **27 segundos** de mediana de la foto al Excel. En ICIGA, distribuidora de material químico y de laboratorio, el sistema prepara propuestas de respuesta en **29 segundos** de mediana. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/) · [Ver el caso de ICIGA](/casos/iciga-correo-crm/).
 
 ## Qué automatizamos en una empresa de distribución
 
 | Proceso | Qué entra | Qué sale | Caso en producción |
 | --- | --- | --- | --- |
-| **Pedidos de clientes** | Correo, PDF, foto o portal | Pedido con cliente, referencias y cantidades, listo para validar en el ERP | [ICIGA](/casos/iciga-correo-crm/), pedidos que llegan por correo |
-| **Albaranes y facturas de proveedores** | Fotos y PDF en una carpeta o buzón | Excel por línea de producto o importación al ERP | [Roydisa](/casos/roydisa-ocr-documentos-proveedores/) |
+| **Pedidos de clientes** | Correo, PDF, foto o portal | Datos del pedido preparados para revisión; destino según la integración acordada | [ICIGA](/casos/iciga-correo-crm/), clasifica pedidos por correo y registra operaciones en el CRM |
+| **Albaranes y facturas de proveedores** | Fotos y PDF en una carpeta o buzón | Excel por línea de producto; importación al ERP si se acuerda esa integración | [Roydisa](/casos/roydisa-ocr-documentos-proveedores/), salida a Excel |
 | **Ofertas y presupuestos** | Correo o foto de la petición del cliente | Borrador de oferta con el origen de cada precio | Sin caso publicado |
 | **Correo comercial y CRM** | Buzones compartidos | Correo clasificado, propuesta de respuesta y operación registrada | [ICIGA](/casos/iciga-correo-crm/) |
 
@@ -86,12 +86,12 @@ El problema en distribución no es leer un documento limpio. Es el volumen, las 
 - **Catálogos de miles de referencias** con nombres distintos según el cliente o el proveedor. El sistema tiene que encontrar la referencia correcta, no la parecida.
 - **Varias delegaciones y entregas parciales.** El mismo albarán entra dos veces. En Roydisa el flujo absorbió **más de 7.000 duplicados** sin producir una salida repetida.
 - **Picos de entrada.** Días de **más de 1.000 ficheros** en Roydisa, con la misma infraestructura.
-- **Precios con historia.** Tarifas, descuentos pactados por cliente y últimas ventas. En el borrador de oferta, cada línea conserva su fórmula de precio y la fuente del dato.
+- **Precios con historia.** Tarifas, descuentos pactados por cliente y últimas ventas. El flujo de ofertas puede conservar la fórmula de precio y su fuente en cada línea; no hay un caso de ofertas publicado.
 - **Correo mezclado.** En ICIGA el **62,2 %** del correo entrante era ruido; el sistema lo aparta antes de que alguien lo abra.
 
 ## Cómo encaja con el ERP
 
-No pedimos cambiar de ERP. Antes de presupuestar comprobamos cómo se accede a sus datos (API, base de datos, ficheros de importación o Excel) y qué sistema manda sobre cada dato: clientes, referencias, tarifas y stock. El flujo lee de ahí y escribe en el formato que el ERP sabe recibir. Cómo se ordena esa integración está en [integrar ERP, CRM y otros sistemas en una pyme](/guias/integrar-erp-crm-sistemas-pyme/).
+No pedimos cambiar de ERP. Antes de presupuestar comprobamos cómo se accede a sus datos y qué sistema manda sobre cada dato: clientes, referencias, tarifas y stock. Según el proceso, el flujo puede consultar el ERP y preparar una salida en Excel o en un CRM. La importación o escritura en el ERP requiere una integración acordada y una vía compatible. En Roydisa, Odoo deja los documentos de proveedores en carpetas y el flujo entrega Excel; en ICIGA, el sistema consulta el catálogo y el ERP y registra transacciones en un CRM. Cómo se ordena esa integración está en [integrar ERP, CRM y otros sistemas en una pyme](/guias/integrar-erp-crm-sistemas-pyme/).
 
 ## Lo que no hacemos
 
@@ -103,11 +103,11 @@ No pedimos cambiar de ERP. Antes de presupuestar comprobamos cómo se accede a s
 
 1. **Un proceso y una muestra real.** Por ejemplo, los pedidos que llegan por correo o los albaranes de los proveedores más frecuentes, con fotos malas y duplicados incluidos.
 2. **Qué se mide y qué bloquea.** Campos obligatorios, qué detiene la salida y quién revisa.
-3. **Piloto en producción.** Primero con revisión de todo; después, solo de las excepciones.
-4. **Ampliar.** Al siguiente proceso solo cuando el primero llega correcto al ERP.
+3. **Piloto en producción.** Primero con revisión de todo; cualquier reducción de la revisión depende de los resultados y de los controles acordados.
+4. **Ampliar.** Al siguiente proceso solo cuando el primero llega correctamente al destino acordado.
 
 Qué automatizar primero en el recorrido del pedido, de la entrada a la factura, está en [cómo automatizar la gestión de pedidos en una distribuidora](/guias/automatizar-gestion-pedidos-distribuidora-galicia/).
 
-Cuéntanos qué entra cada día en tu distribuidora, por qué canal y a qué sistema tiene que llegar, y te decimos qué automatizar primero.
+Cuéntanos qué entra cada día en tu distribuidora, por qué canal y a qué sistema tiene que llegar, y te decimos qué automatizar primero. El coste depende del alcance y se acuerda por escrito antes de empezar.
 
-[Cuéntanos tu proceso](/contacto/)
+[Cuéntanos tu proceso y te decimos qué automatizar primero](/contacto/)
