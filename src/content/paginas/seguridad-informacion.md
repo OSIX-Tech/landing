@@ -240,6 +240,12 @@ Niveles de documentación:
 Esta política fue aprobada por la Dirección General de OSIX Tech el **15 de mayo de 2025** y entra en vigor de forma inmediata. Cualquier modificación futura será igualmente aprobada y comunicada.
 
 ---
+
+## Protección de datos cuando usas IA en tu empresa
+
+Esta política describe los controles de OSIX Tech. Si vas a usar ChatGPT, Copilot u otra IA con datos de tu empresa, la guía práctica [protección de datos e IA en pymes, con el RGPD y el Reglamento de IA](/guias/ia-proteccion-datos-pymes/) reúne qué ocurre con tus datos según la cuenta, qué exige el RGPD y qué comprobar antes de empezar, con una checklist descargable.
+
+---
 <div align="center">
 © 2026 OSIX Tech Development SL | All rights reserved
 </div>
