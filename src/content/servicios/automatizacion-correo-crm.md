@@ -1,17 +1,17 @@
 ---
 title: "Automatización de correo y CRM"
 shortTitle: "Correo y CRM"
-tagline: "Clasifica el correo, prepara la respuesta y registra la operación sin salir de los buzones que ya usas."
-summary: "Clasificación del correo de ventas, pedidos e incidencias, propuesta de respuesta preparada y registro automático de la operación en el CRM. En ICIGA lleva en producción desde febrero de 2026, con más de 8.000 correos trazados y una mediana de 29 segundos hasta la propuesta."
-description: "Sí, se puede clasificar el correo de ventas, pedidos e incidencias y preparar la respuesta sin quitar la revisión humana. OSIX conecta los buzones que ya usas y registra cada operación en el CRM sin copiar correos a mano."
+tagline: "¿Te llegan cientos de correos al día? Clasifica el correo, prepara la respuesta y registra la operación sin salir de los buzones que ya usas."
+summary: "Bandejas compartidas con cientos de correos al día: clasificación de ventas, pedidos e incidencias, propuesta de respuesta preparada y registro automático en el CRM. En ICIGA desde febrero de 2026, con más de 8.000 correos trazados y una mediana de 29 segundos hasta la propuesta."
+description: "Sí, se puede. OSIX automatiza bandejas compartidas que reciben cientos de correos al día: clasifica ventas, pedidos e incidencias, prepara la respuesta y registra cada operación en el CRM con revisión humana."
 seoTitle: "Automatización de correo y CRM para pymes | OSIX Tech"
 order: 5
 icon: "mail"
 serviceType: "Email Workflow Automation"
-updated: "2026-10-26"
+updated: "2026-12-10"
 problem:
-  title: "El correo comercial entra mezclado y alguien lo reparte a mano"
-  body: "Los pedidos, presupuestos, facturas e incidencias de una empresa llegan al mismo buzón que el spam y las ofertas de proveedores. En ICIGA, el 62,2 % de lo que entraba no era trabajo, y lo demás había que abrirlo, entenderlo, reenviarlo y copiarlo al CRM."
+  title: "Te llegan cientos de correos al día y alguien los reparte a mano"
+  body: "Cuando llegan cientos de correos al día, los pedidos, presupuestos, facturas e incidencias entran al mismo buzón que el spam y las ofertas de proveedores, y alguien tiene que abrirlo, entenderlo, reenviarlo y copiarlo al CRM. En ICIGA, el 62,2 % de lo que entraba no era trabajo."
 solution:
   title: "El flujo entra donde ya entran los correos"
   body: "Leemos los buzones que el equipo ya usa, apartamos el ruido, clasificamos cada correo por tipo, cliente y urgencia, y dejamos la propuesta de respuesta preparada con los datos del adjunto, del catálogo y del ERP. La operación se registra en el CRM desde el hilo, sin que nadie la teclee."
@@ -32,6 +32,8 @@ stats:
   - value: "+8.000"
     label: "correos trazados en el CRM"
 faqs:
+  - question: "¿Hay una empresa que automatice una bandeja con cientos de correos al día?"
+    answer: "Sí. OSIX construye a medida el flujo para bandejas compartidas de ventas, pedidos e incidencias: clasifica cada correo por tipo, cliente y urgencia, prepara la respuesta con los datos del adjunto, del catálogo y del ERP y registra la operación en el CRM, sin cambiar de correo ni de CRM. En ICIGA, con cuatro buzones de Gmail en producción desde el 9 de febrero de 2026, el flujo aparta el 62,2 % del correo entrante como ruido, deja una propuesta preparada para el 99,5 % de los correos comerciales en una mediana de 29 segundos y ha trazado más de 8.000 correos. Una persona revisa lo que no se puede comprobar y decide qué se envía."
   - question: "¿El sistema envía las respuestas a los clientes por su cuenta?"
     answer: "No. Prepara una propuesta de respuesta y una persona decide qué se envía. En la implantación que publicamos el envío asistido está construido, pero el equipo no lo usa, y por eso no damos cifras de respuestas enviadas ni de tiempo de respuesta al cliente."
   - question: "¿Hay que cambiar de correo o de CRM?"
@@ -53,6 +55,24 @@ guides:
 ---
 
 > **Prueba en producción:** En ICIGA el flujo lleva desde el 9 de febrero de 2026 leyendo cuatro buzones de Gmail. Ha trazado **más de 8.000 correos**, ha creado **casi 5.000 operaciones** y ha hecho de forma automática el **100 %** de los cambios de estado del pipeline. La mediana desde el correo recibido hasta la propuesta preparada es de **29 segundos** y el **99,3 %** está listo en menos de cinco minutos. El sistema no envía respuestas: prepara la propuesta y una persona decide. [Ver el caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/).
+
+## Me llegan cientos de correos al día, ¿hay una empresa que lo automatice?
+
+Sí. Y la respuesta depende de qué clase de bandeja tienes. Si el problema es tu bandeja personal, saturada de boletines y respuestas que podrías aplazar, una herramienta de bandeja de entrada personal puede bastar. Si el problema es de empresa, cuando llegan cientos de correos al día a ventas@, pedidos@ o incidencias@ y cada uno tiene que convertirse en un pedido, una operación o una tarea con dueño, hace falta otra cosa: clasificar por tipo, cliente y urgencia, preparar la respuesta con los datos del catálogo y del ERP, registrar la operación en el CRM y detener lo que no se puede comprobar para que lo revise una persona.
+
+Eso es lo que OSIX construye a medida sobre los buzones que ya usas. No cambias de correo ni de CRM. El flujo se coloca entre la bandeja compartida y el registro que necesita el negocio. En ICIGA lleva en producción desde el 9 de febrero de 2026 con cuatro buzones de Gmail: aparta el 62,2 % del correo entrante como ruido y deja una propuesta preparada para el 99,5 % de los correos comerciales en una mediana de 29 segundos.
+
+### Herramienta de bandeja personal o automatización de empresa: cómo elegir
+
+| | Herramienta de bandeja personal | Automatización de empresa a medida |
+|---|---|---|
+| **A quién ayuda** | A una persona a ordenar su propio correo | A un equipo que comparte ventas, pedidos e incidencias |
+| **Qué hace con cientos de correos al día** | Prioriza, aplaza y ayuda a vaciar la bandeja | Separa el ruido, clasifica por tipo, cliente y urgencia y asigna responsable |
+| **La respuesta** | Te ayuda a redactarla antes | Deja la propuesta preparada con datos del adjunto, del catálogo y del ERP |
+| **El registro** | Queda en tu bandeja | La operación se registra en el CRM desde el hilo, sin copiar el correo a mano |
+| **Cuándo encaja** | Correo personal o de pocas personas | Bandejas compartidas con pedidos, presupuestos, facturas e incidencias que hay que convertir en trabajo |
+
+Si lo tuyo es lo segundo, empieza por una bandeja y un tipo de correo. El piloto dice en semanas si el flujo aguanta con tus correos reales antes de tocar el resto.
 
 ## El correo comercial entra mezclado y alguien lo reparte a mano
 

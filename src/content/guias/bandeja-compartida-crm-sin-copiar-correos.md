@@ -5,7 +5,7 @@ subtitle: "Cómo clasificar correos, crear registros trazables, asignar responsa
 summary: "Clasificación, registros trazables, responsables, excepciones y revisión humana"
 category: "Correo y CRM"
 section: "automatizar-procesos"
-updated: "2026-10-06"
+updated: "2026-12-10"
 published: "2026-10-01"
 related:
   - "automatizar-ofertas-presupuestos-correo-pyme"
@@ -81,6 +81,8 @@ No midas solo cuántos correos procesa el sistema. Una clasificación rápida qu
 En un sistema de correo y CRM desarrollado por OSIX para una empresa distribuidora, cuatro buzones de Gmail alimentan la clasificación y el registro de operaciones. La ficha pública del [caso de correo a CRM](https://osix.tech/casos/iciga-correo-crm/) recoge **más de 8.000 correos trazados**, **casi 5.000 transacciones creadas** y el **100 %** de los cambios de estado del pipeline hechos de forma automática en el periodo medido. Desde el correo recibido hasta una propuesta preparada, la mediana fue de **29 segundos**; el **99,3 %** de las propuestas quedó listo en menos de cinco minutos.
 
 Esos resultados describen esa implantación y su periodo de medición, no una garantía para otra empresa. El sistema prepara propuestas, pero no las envía automáticamente. La página del caso tampoco publica horas ahorradas ni una tasa de precisión de clasificación, así que esta guía no atribuye esos resultados.
+
+Si en tu empresa llegan cientos de correos al día a una bandeja compartida y buscas una empresa que lo automatice, el servicio completo, con la comparación entre una herramienta de bandeja personal y la automatización de empresa, está en [automatización de correo y CRM para cientos de correos al día](/servicios/automatizacion-correo-crm/).
 
 ## Preguntas frecuentes
 

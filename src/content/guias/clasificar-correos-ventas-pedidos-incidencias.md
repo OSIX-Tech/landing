@@ -7,6 +7,7 @@ summary: "Separar el ruido, una categoría por acción y una cola de revisión p
 category: "Correo y CRM"
 section: "automatizar-procesos"
 published: "2026-10-26"
+updated: "2026-12-10"
 related:
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "preparar-respuestas-correos-revision-humana"
@@ -77,6 +78,8 @@ Hay tres situaciones en las que el clasificador añade superficie de error sin d
 Y una cuarta, que es de diseño y no de volumen: si el equipo no puede decir qué es un caso normal y qué es una excepción, lo que falta no es un clasificador, es la definición del proceso.
 
 ## Cómo quedó montado en un buzón real
+
+Si te llegan cientos de correos al día y buscas una empresa que lo automatice sin cambiar de programa de correo, el montaje completo está descrito en [automatización de correo y CRM para bandejas que reciben cientos de correos al día](/servicios/automatizacion-correo-crm/).
 
 El flujo de ICIGA lee los cuatro buzones en tiempo real, aparta el ruido, clasifica cada correo por tipo de solicitud, tipo de cliente y urgencia, consulta el catálogo y el ERP y deja preparada una propuesta de respuesta. En paralelo crea el registro de la operación y mueve su estado en el CRM a medida que el hilo avanza. Entran unos 50 correos al día, con picos de más de 100, y el 28,9 % llega fuera de horario, así que la cola se atiende por la mañana con el trabajo ya separado.
 
