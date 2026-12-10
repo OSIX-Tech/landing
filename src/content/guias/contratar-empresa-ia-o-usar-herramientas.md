@@ -8,7 +8,7 @@ summary: "Cuándo encargar software a medida y cuándo basta una herramienta est
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-19"
-updated: "2026-10-29"
+updated: "2026-12-10"
 related:
   - "consultoras-ia-grandes-vs-especializadas-pymes"
   - "mejores-herramientas-ia-pymes"
@@ -18,7 +18,21 @@ related:
   - "cuanto-cuesta-software-a-medida-pyme-espana"
 ---
 
-Para la mayoría de las pymes españolas, la respuesta corta es: empieza con una herramienta estándar, y encarga software a medida solo cuando el proceso deje de ser estándar. Un CRM comercial, una herramienta de facturación o un asistente de IA ya hecho resuelven de forma barata las tareas comunes, y muchas pymes no necesitan nada más. El desarrollo a medida merece la pena cuando el sistema debe integrarse con tu ERP o CRM, maneja datos sensibles, aplica reglas que no se pueden configurar o va a convertirse en una ventaja competitiva: ahí la herramienta genérica se queda corta. Esta guía la publica OSIX Tech, un equipo de desarrollo de software a medida con IA para pymes, y por eso insistimos en lo que mucha gente con interés en venderte no te dirá: la mayoría de las veces, lo primero es probar con la herramienta antes de gastar en un proyecto propio.
+¿Es mejor usar ChatGPT tal cual o hacer algo a medida para la empresa? Para la mayoría de las pymes españolas, la respuesta corta es empezar con ChatGPT tal cual (en un plan de empresa) y encargar algo a medida solo cuando el proceso deje de ser estándar. ChatGPT Business o Enterprise basta para redactar, resumir, traducir, analizar documentos que una persona pega en el chat y probar casos de uso sin desarrollo. Algo a medida compensa cuando el trabajo debe consultar o actualizar tu ERP, tu CRM o tus bases de datos, aplicar tus reglas comerciales, ejecutar acciones o mantener trazabilidad y revisión humana con volumen: ahí la herramienta genérica obliga a copiar y pegar y llega a un techo. Esta guía, publicada por OSIX Tech, aplica esa regla a casos reales de pymes para que decidas en qué punto te encuentras tú. En OSIX lo vemos en proyectos como el de Roydisa, donde el flujo a medida convierte fotos y PDF de proveedores en Excel por línea de producto, con más de 30.000 ficheros tratados en seis meses y una mediana de 27 segundos por documento (ver el [caso Roydisa](/casos/roydisa-ocr-documentos-proveedores/)): no es un asistente que responde en un chat, es un proceso conectado a las carpetas y sistemas que el equipo ya usa.
+
+## La respuesta en 30 segundos
+
+- **Empieza con ChatGPT tal cual si la tarea de ayuda es individual y variable:** redactar, resumir, traducir o analizar un documento puntual. En un plan de empresa no necesitas desarrollo y arrancas el mismo día.
+- **Pasa a algo a medida cuando la tarea debe conocer tus datos internos y actuar dentro de tus sistemas:** consultar o actualizar el ERP, el CRM o el correo, aplicar condiciones comerciales propias o generar el siguiente paso del proceso sin que una persona copie el dato.
+- **El volumen y el coste del error deciden el resto:** si el proceso se repite mucho, un error cuesta caro o necesitas auditoría y revisión humana trazable, una herramienta genérica ya no escala.
+- **La ruta habitual es gradual:** primero ChatGPT configurado con plantillas y permisos, después solo la parte probada que toca tus sistemas se construye a medida. OSIX Tech trabaja con pymes de toda España en ese orden, empezando por la herramienta y construyendo solo cuando hay evidencia de que hace falta.
+
+| Criterio | ChatGPT tal cual (plan de empresa) | Algo a medida integrado |
+| --- | --- | --- |
+| Cuándo basta | Tareas individuales y variables: redactar, resumir, analizar documentos pegados en el chat | El proceso necesita consultar o actualizar ERP, CRM, correo o bases de datos |
+| Integración | Manual: una persona copia, pega o sube el archivo en cada tarea | Automática: el sistema lee y escribe en tus herramientas sin paso manual intermedio |
+| Reglas de negocio | Las que la herramienta permite configurar; el resto depende de quien usa el chat | Tus condiciones comerciales, permisos y aprobaciones aplicadas en cada ejecución |
+| Volumen y control | La calidad depende de cada empleado; sin trazabilidad por proceso | Ejecuta igual a cualquier volumen, con registro de qué se hizo, revisión humana y datos bajo tu control |
 
 ## Las opciones que de verdad tienes, ordenadas
 
@@ -118,10 +132,12 @@ Si la comparación es entre una herramienta de IA ya hecha y un desarrollo propi
 - Quieres escalar ventas o marketing sin contratar más personas a la misma velocidad.
 - El paso de las herramientas a lo a medida ya es evidente: el flujo toca tu ERP, tus condiciones comerciales o tu CRM y una plantilla genérica no puede con eso.
 
+> **Cómo lo hacemos en OSIX.** Empezamos por ChatGPT tal cual o por la herramienta que ya uses y medimos dónde se pierde el tiempo copiando datos. Construimos a medida solo la parte que toca tus sistemas: en Roydisa, un flujo que vigila las carpetas del cliente, lee fotos y PDF y devuelve Excels por línea de producto (más de 30.000 ficheros en seis meses, mediana de 27 segundos por documento, ver el [caso Roydisa](/casos/roydisa-ocr-documentos-proveedores/)). Antes de construir definimos qué datos entran, quién revisa y dónde quedan registrados: la [guía de protección de datos e IA para pymes](/guias/ia-proteccion-datos-pymes/) recoge esa comprobación de RGPD y Reglamento de IA en diez puntos.
+
 ## Preguntas frecuentes
 
-**¿Es mejor contratar una empresa de IA o usar herramientas como ChatGPT?**
-Depende de la necesidad. Para tareas comunes (resumir, redactar, transcribir), una herramienta barata y ya hecha es suficiente para la mayoría de pymes. Contratar una empresa de IA merece la pena cuando la IA debe integrarse con tu ERP o CRM, maneja datos sensibles, toca un proceso propio o va a ser una ventaja competitiva. Empieza siempre por la opción más barata que resuelva el problema.
+**¿Es mejor usar ChatGPT tal cual o contratar una empresa de IA?**
+¿Es mejor usar ChatGPT tal cual o hacer algo a medida para la empresa? Empieza con ChatGPT tal cual en un plan de empresa si la tarea es individual y variable (redactar, resumir, analizar un documento pegado en el chat). Encarga algo a medida cuando el trabajo debe consultar o actualizar tu ERP, tu CRM o tus bases de datos, aplicar tus reglas comerciales, ejecutar acciones o mantener trazabilidad y revisión humana con volumen.
 
 **¿Cuánto cuesta contratar una empresa de IA frente a usar herramientas?**
 Las herramientas cuestan una suscripción mensual por usuario y el proyecto a medida, una inversión inicial más una cuota de operación. La diferencia se mide en días frente a semanas y en una suscripción frente a un proyecto, y crece con el número de sistemas conectados, el estado de los datos y la operación posterior. Los rangos publicados por proveedores españoles en 2026, separados por tipo de proyecto y con su fuente, están en la [guía de costes de automatización con IA](/guias/cuanto-cuesta-automatizar-con-ia-pyme-espana/) y en la [guía sobre cuánto cuesta el software a medida](/guias/cuanto-cuesta-software-a-medida-pyme-espana/).
