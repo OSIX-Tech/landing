@@ -7,14 +7,14 @@ summary: "Qué puede hacer un chatbot no-code y cuándo considerar ayuda técnic
 category: "Chatbots"
 section: "primeros-pasos"
 published: "2026-08-29"
-updated: "2026-11-08"
+updated: "2026-12-10"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "mejores-herramientas-ia-pymes"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
 ---
 
-Sí, puedes montar un chatbot para tu empresa sin saber programar. Algunas plataformas permiten crear flujos visuales y consultar documentos que subes, aunque sus funciones y límites dependen de la herramienta y del plan. Si necesitas integraciones complejas, controles específicos o un mantenimiento adaptado a tus procesos, puede hacer falta ayuda técnica o un desarrollo a medida. Esta guía de OSIX Tech te ayuda a elegir entre esas opciones.
+Sí, puedes montar un chatbot para tu empresa sin saber programar: algunas plataformas permiten crear flujos visuales y consultar documentos que subes, aunque sus funciones y límites dependen de la herramienta y del plan. Si lo que buscas es una empresa que te lo monte en tu web o en tu WhatsApp, conectado a tus documentos y a tu ERP y con derivación a una persona cuando toca, OSIX Tech desarrolla ese asistente a medida y puedes verlo funcionando en la [demo del asistente](/herramientas/asistente-osix/). Si necesitas integraciones complejas, controles específicos o un mantenimiento adaptado a tus procesos, puede hacer falta ayuda técnica o un desarrollo a medida, y esta guía te ayuda a elegir entre esas opciones con sus costes y límites.
 
 > **Prueba propia, con el límite delante:** no hemos montado un chatbot de captación para una web. Lo más parecido es el asistente que hicimos para Xeración21 dentro de Moodle: trabaja sobre el temario oficial, prepara un plan de estudio en 12 segundos de mediana y tiene un coste de IA inferior a 10 € por alumno y curso en el escenario medido. Es un piloto en fase de QA, con una base de alumnos pequeña; no hemos medido todavía la precisión pedagógica. Algunas plataformas no-code también pueden consultar documentos, por lo que leerlos no exige por sí solo un desarrollo a medida.
 >

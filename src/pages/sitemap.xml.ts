@@ -28,6 +28,7 @@ export const GET: APIRoute = async () => {
     { path: '/nosotros/', lastmod: pageDates.nosotros },
     { path: '/contacto/' },
     { path: '/herramientas/que-automatizar-primero/', lastmod: '2026-12-10' },
+    { path: '/herramientas/asistente-osix/', lastmod: '2026-12-10' },
     { path: '/privacidad/', lastmod: pageDates.privacidad },
     { path: '/seguridad-informacion/', lastmod: pageDates['seguridad-informacion'] },
   ];

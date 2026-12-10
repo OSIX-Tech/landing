@@ -53,6 +53,7 @@ export const GET: APIRoute = async () => {
     '',
     '## Herramientas',
     '',
+    `- [Demo: asistente que responde desde tus documentos y pasa a una persona](${absolute('/herramientas/asistente-osix/')}): responde solo desde las guías publicadas de OSIX, cita la fuente y, cuando no sabe, deriva a contacto en vez de inventar. Muestra el patrón del servicio de WhatsApp y web.`,
     `- [¿Qué proceso deberías automatizar primero? Calculadora de retorno para pymes](${absolute('/herramientas/que-automatizar-primero/')}): puntúa tus tareas repetitivas por horas liberables, complejidad y riesgo, y elige tu primer piloto. Método y supuestos en la página.`,
     '',
     '## Empresa',

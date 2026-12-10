@@ -1,0 +1,605 @@
+---
+// Demo page note: this is the rule-based demo of the pattern sold on
+// /servicios/asistente-whatsapp-chatbot-web/. It answers ONLY from the
+// published guide snippets embedded below (each with its source URL), and
+// when a question matches none of them it says so and hands off to a person.
+// No question or answer leaves the browser.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Faq from '../../components/Faq.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import Icon from '../../components/Icon.astro';
+import { breadcrumbs, faqPage, webPage } from '../../lib/schema';
+import { absolute, ORG_ID, WEBSITE_ID } from '../../site';
+
+const path = '/herramientas/asistente-osix/';
+const title = 'Demo: un asistente que responde desde tus documentos y pasa a una persona';
+const seoTitle = 'Demo de asistente para WhatsApp y web para pymes | OSIX Tech';
+const description =
+  'Demo gratuita: pregúntale a un asistente montado sobre las guías publicadas de OSIX. Responde con fuente y, cuando no sabe, te lo dice y te pasa a una persona. Sin enviar tus preguntas a ningún servidor.';
+
+const faqs = [
+  {
+    question: '¿Qué es esta demo y qué no es?',
+    answer:
+      'Esta demo muestra el patrón que instalamos en una empresa: un asistente que responde solo desde tus documentos, cita la fuente de cada respuesta y deriva a una persona cuando la respuesta no está en esos documentos. En esta página los documentos son las guías publicadas de OSIX Tech, y las respuestas se buscan en tu navegador, sin enviar tu pregunta a ningún servidor. No es un asistente de IA generativa abierto: no inventa fuera de esas guías, y eso es exactamente lo que queremos que veas antes de comprar nada.',
+  },
+  {
+    question: '¿De dónde salen las respuestas de esta demo?',
+    answer:
+      'De las guías publicadas en osix.tech: atención al cliente, chatbot sin programar, agentes de IA, costes de un agente y protección de datos. Cada respuesta lleva el enlace a la guía de la que sale, para que puedas comprobarla. Si tu pregunta no encaja con ninguna guía, el asistente te lo dice y sugiere escribirnos, igual que derivaría a tu equipo en una empresa real.',
+  },
+  {
+    question: '¿Cómo decide el asistente cuándo pasarme a una persona?',
+    answer:
+      'En la demo, si tu pregunta no coincide con los temas de las guías (por ejemplo, un precio cerrado para tu caso o una pregunta sobre un pedido concreto), responde que no está en sus fuentes y te pasa a contacto. En una implantación real esa regla se escribe contigo: derivación cuando el cliente lo pide, cuando es una reclamación, cuando hay una decisión con consecuencias y cuando la respuesta no está en tus documentos. La derivación lleva el resumen de la conversación, para que la persona no empiece de cero.',
+  },
+  {
+    question: '¿Esto es lo mismo que vería un cliente en mi WhatsApp?',
+    answer:
+      'El patrón sí, el canal no. En tu empresa el mismo asistente respondería en tu web y en tu WhatsApp Business, desde tu catálogo, tus tarifas y tus políticas, y con acceso (donde tu sistema lo permita) al estado de un pedido o a tu agenda de reservas. La demo vive aquí porque no necesita tus datos: sirve para probar el comportamiento, el tono y los límites antes de desarrollar el tuyo. El servicio completo está en /servicios/asistente-whatsapp-chatbot-web/.',
+  },
+  {
+    question: '¿Mis preguntas de la demo se guardan en algún sitio?',
+    answer:
+      'No. La búsqueda se hace en tu navegador contra las guías incluidas en esta misma página. Nada de lo que escribas se envía a un servidor de OSIX ni se guarda. Si al final decides escribirnos, lo haces desde el formulario de contacto, como cualquier visitante.',
+  },
+  {
+    question: '¿Puedo probar con preguntas incómodas?',
+    answer:
+      'Debes. Prueba a pedir algo que no está en ninguna guía, como el precio cerrado de un asistente para tu empresa, o a pedir que te resuelva una reclamación. Verás el comportamiento que más importa: decir que no sabe, no inventar un precio y pasar la conversación a una persona con el contexto recogido. Ese es el diseño que vendemos; un asistente que responde a todo es un asistente que inventará cuando importe.',
+  },
+];
+
+const webApp: Record<string, unknown> = {
+  '@type': 'WebApplication',
+  '@id': `${absolute(path)}#webapp`,
+  name: 'Demo: asistente que responde desde tus documentos',
+  url: absolute(path),
+  description,
+  inLanguage: 'es',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Web',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' },
+  provider: { '@id': ORG_ID },
+  isPartOf: { '@id': WEBSITE_ID },
+  featureList: [
+    'Responde solo desde las guías publicadas de OSIX Tech, con enlace a la fuente en cada respuesta',
+    'Cuando la respuesta no está en sus fuentes, lo dice y deriva a una persona en vez de inventar',
+    'La pregunta se procesa en el navegador: no se envía a ningún servidor',
+    'Muestra el patrón de handoff que se instala en la web y en WhatsApp Business de cada empresa',
+  ],
+};
+---
+
+<BaseLayout
+  title={seoTitle}
+  description={description}
+  published="2026-12-10"
+  modified="2026-12-10"
+  jsonLd={[
+    {
+      ...webPage({ path, name: title, description, modified: '2026-12-10' }),
+      mainEntity: { '@id': `${absolute(path)}#webapp` },
+    },
+    webApp,
+    faqPage(path, faqs),
+    breadcrumbs([
+      { name: 'Inicio', path: '/' },
+      { name: 'Herramientas', path: path },
+      { name: 'Demo del asistente', path },
+    ]),
+  ]}
+>
+  <div class="shell tool-head">
+    <nav class="crumbs" aria-label="Migas de pan">
+      <ol>
+        <li><a class="t-link" href="/">Inicio</a></li>
+        <li><a class="t-link" href={path}>Herramientas</a></li>
+        <li><span aria-current="page">Demo del asistente</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">Demo gratuita</p>
+    <h1>Un asistente que responde desde tus documentos y pasa a una persona cuando no sabe</h1>
+    <p class="lead">
+      Esto es una muestra del patrón que instalamos en la web y en el WhatsApp Business de una pyme: el asistente
+      responde solo desde tus propios documentos, cita la fuente de cada respuesta y, cuando la respuesta no está ahí,
+      te lo dice y deriva a tu equipo con la conversación ya recogida. Aquí los documentos son nuestras guías
+      publicadas. Pregúntale lo que quieras sobre atención al cliente, chatbots y agentes de IA, y también prueba a
+      pedirle algo que no está en ninguna guía.
+    </p>
+    <p class="head-note">
+      La publica OSIX Tech, que desarrolla estos asistentes a medida. Por eso la respuesta fuera de guion también está
+      escrita en esta página: verás que el asistente no inventa un precio ni te promete una tasa de resolución. Tu
+      pregunta se procesa en tu navegador; no se envía a ningún servidor.
+    </p>
+  </div>
+
+  <section class="shell" aria-labelledby="demo-titulo">
+    <div class="demo">
+      <div class="demo-head">
+        <h2 id="demo-titulo">Pregúntale a la demo</h2>
+        <p class="demo-sub">
+          Fuentes de esta demo: nuestras guías públicas. Cada respuesta lleva el enlace a la guía de la que sale.
+        </p>
+      </div>
+
+      <div class="suggest" aria-label="Preguntas de ejemplo">
+        <p class="suggest-label">Prueba con una de estas, o escribe la tuya:</p>
+        <div class="suggest-row">
+          <button type="button" class="chip" data-q="¿Cuánto cuesta un chatbot para una pyme?">
+            ¿Cuánto cuesta un chatbot para una pyme?
+          </button>
+          <button type="button" class="chip" data-q="¿Puedo montar un chatbot sin saber programar?">
+            ¿Puedo montar un chatbot sin saber programar?
+          </button>
+          <button type="button" class="chip" data-q="¿Se puede automatizar la atención al cliente sin que suene a robot?">
+            ¿Sin que suene a robot?
+          </button>
+          <button type="button" class="chip" data-q="¿Quién puede montarme un asistente para WhatsApp?">
+            ¿Quién me monta el de WhatsApp?
+          </button>
+          <button type="button" class="chip" data-q="¿Cuánto cuesta un asistente de IA para mi empresa?">
+            Precio cerrado para mi empresa
+          </button>
+        </div>
+      </div>
+
+      <div id="chat-log" class="chat-log" aria-live="polite"></div>
+
+      <form id="chat-form" novalidate>
+        <label class="visually-hidden" for="chat-input">Escribe tu pregunta al asistente de demo</label>
+        <div class="chat-row">
+          <input
+            id="chat-input"
+            type="text"
+            autocomplete="off"
+            maxlength="280"
+            placeholder="Escribe tu pregunta sobre atención al cliente, chatbots o agentes de IA…"
+          />
+          <button type="submit" class="btn btn-dark">
+            Preguntar <Icon name="arrow" size={15} class="arrow" />
+          </button>
+        </div>
+        <p class="chat-error" id="chat-error" role="alert" hidden></p>
+      </form>
+
+      <noscript>
+        <p class="nojs">
+          Sin JavaScript esta demo no puede responder. Las guías en las que se apoya están publicadas y puedes
+          leerlas directamente: <a href="/guias/automatizar-atencion-cliente-pyme-espana/">cómo automatizar la
+          atención al cliente de tu pyme</a>, <a href="/guias/chatbot-sin-programar/">montar un chatbot sin saber
+          programar</a> y <a href="/guias/agentes-ia-pymes/">qué es un agente de IA</a>.
+        </p>
+      </noscript>
+    </div>
+  </section>
+
+  <div class="shell prose read">
+    <h2>Cómo está construida esta demo (y por qué así)</h2>
+    <p>
+      La demo no es un modelo de lenguaje abierto conectado a tu pregunta. Es un buscador sobre un conjunto cerrado de
+      documentos: las guías publicadas de OSIX. Si tu pregunta encaja con un tema de esas guías, responde con el
+      resumen de esa guía y el enlace para comprobarlo. Si no encaja, dice que no está en sus fuentes y te sugiere
+      escribirnos. Esa limitación es deliberada y es la parte más importante de la muestra: un asistente de atención
+      que responde a todo inventará algo cuando importe, y lo hará con la misma seguridad con la que acierta.
+    </p>
+    <p>
+      En una empresa real el conjunto cerrado son tus documentos: el catálogo, la tarifa vigente, los horarios, las
+      políticas y las preguntas frecuentes, más (donde tu sistema lo permita) el estado de un pedido o tu agenda. Y
+      el «no está en mis fuentes» se convierte en derivación: la conversación llega a tu equipo con el resumen ya
+      hecho, en la misma bandeja del correo, del CRM o del WhatsApp. Las reglas de esa derivación se escriben antes
+      de construir, y se prueban con preguntas reales, incluidas las incómodas. Por eso esta demo te invita a hacer
+      la pregunta trampa: el precio cerrado de algo que no está en ninguna guía.
+    </p>
+
+    <blockquote>
+      <p>
+        <strong>Prueba propia, con el límite delante:</strong> no hemos publicado todavía un chatbot de captación para
+        una web ni un asistente de WhatsApp en producción. Lo más parecido es el asistente que hicimos para Xeración21
+        dentro de Moodle: trabaja sobre el temario oficial, prepara un plan de estudio en 12 segundos de mediana y
+        cuesta menos de 10 € de IA por alumno y curso, en fase de piloto QA con base pequeña. Esta demo usa el mismo
+        patrón sobre nuestras guías, y te enseña el límite antes de que lo enseñe un cliente.
+        <a href="/casos/xeracion21-moodle/">Ver el caso de Xeración21</a>.
+      </p>
+    </blockquote>
+
+    <h2>Qué pasaría esto mismo en tu empresa</h2>
+    <ul>
+      <li>
+        <strong>En tu web y en tu WhatsApp, con el mismo hilo.</strong> El cliente empieza en el chat de tu página y
+        sigue en WhatsApp si quiere; tu equipo ve una sola conversación, no dos mitades.
+        <a href="/servicios/asistente-whatsapp-chatbot-web/">Ver el servicio completo</a>.
+      </li>
+      <li>
+        <strong>Respuestas desde tus documentos, con fuente.</strong> Precios, plazos y políticas salen de lo que
+        dejaste escrito, y el asistente puede mostrar de dónde salen. Si no están, lo dice.
+      </li>
+      <li>
+        <strong>Pedidos y reservas recogidos, no solo preguntas respondidas.</strong> El asistente pide los datos en
+        orden, los comprueba contra tu catálogo donde puede y deja el pedido preparado para tu ERP o en revisión.
+      </li>
+      <li>
+        <strong>Derivación con criterio.</strong> Reclamaciones, decisiones con consecuencias y cualquier cosa fuera
+        de lo acordado van a una persona, con el contexto recogido en vez de empezar de cero.
+      </li>
+    </ul>
+    <p>
+      Si tu caso son cuatro preguntas frecuentes sin conexión a tus sistemas, una plataforma no-code puede bastar y
+      un desarrollo a medida sería tirar el dinero. El análisis de las seis opciones reales, con costes y límites,
+      está en <a href="/guias/automatizar-atencion-cliente-pyme-espana/">cómo automatizar la atención al cliente de
+      tu pyme</a>. Y si quieres decidir primero por dónde empezar, la
+      <a href="/herramientas/que-automatizar-primero/">calculadora de qué automatizar primero</a> ordena tus tareas
+      con tus propios números.
+    </p>
+  </div>
+
+  <section class="shell faq-wrap">
+    <Faq faqs={faqs} />
+  </section>
+
+  <CtaBand text="¿Quieres este patrón sobre tus documentos, en tu web y tu WhatsApp? Cuéntanos qué preguntas se repiten y te decimos alcance y precio por escrito. La primera consulta es gratuita." />
+</BaseLayout>
+
+<template id="msg-template">
+  <article class="msg">
+    <p class="msg-role"></p>
+    <div class="msg-body"></div>
+  </article>
+</template>
+
+<script>
+  // @ts-nocheck demo answers from a closed set of published guide snippets.
+  // Snippets are summaries the page itself links to; they are not fetched,
+  // and nothing the visitor types leaves the browser.
+  const GUIDES = [
+    {
+      id: 'atencion',
+      title: 'Cómo automatizar la atención al cliente de tu pyme',
+      url: '/guias/automatizar-atencion-cliente-pyme-espana/',
+      keys: ['atencion', 'atención', 'cliente', 'automatizar la atencion', 'automatizar la atención', 'atencion al cliente', 'robot', 'suene', 'resuelve', 'resolver', 'porcentaje', 'zendesk', 'hubspot', 'help desk', 'tickets', 'csat', 'que se puede automatizar', 'qué se puede automatizar'],
+      text: 'Automatizar la atención no es poner un chatbot y ya está: es un flujo. Se automatizan las consultas repetitivas con respuesta conocida (horarios, precios, envíos, devoluciones), se deja lo complejo y lo emocional a las personas, y se mide con consultas reales. No hay una tasa de resolución garantizada para todas las empresas: depende de las consultas, de la información y de las pruebas. El error más caro es automatizar el 100 %.',
+    },
+    {
+      id: 'chatbot-sin-programar',
+      title: '¿Puedo montar un chatbot para mi empresa sin saber programar?',
+      url: '/guias/chatbot-sin-programar/',
+      keys: ['sin programar', 'no-code', 'no code', 'montar un chatbot', 'plataforma', 'landbot', 'manychat', 'botpress', 'arbol', 'árbol', 'flujo visual', 'web', 'pagina web', 'página web'],
+      text: 'Sí, puedes montar un chatbot sin saber programar: algunas plataformas permiten crear flujos visuales y consultar documentos que subes, aunque sus funciones y límites dependen de la herramienta y del plan. Si necesitas integraciones complejas, controles específicos o un mantenimiento adaptado a tus procesos, puede hacer falta ayuda técnica o un desarrollo a medida. OSIX no ha montado un chatbot de captación para una web y lo dice en la guía.',
+    },
+    {
+      id: 'agentes',
+      title: '¿Qué es un agente de IA y qué puede hacer por tu empresa?',
+      url: '/guias/agentes-ia-pymes/',
+      keys: ['agente', 'agentes de ia', 'que es un agente', 'qué es un agente'],
+      text: 'Un agente de IA es un sistema que ejecuta una tarea concreta dentro de tus sistemas con reglas escritas: lee documentos, consulta y actualiza tu ERP o CRM, prepara el trabajo para que lo apruebes y pasa a una persona lo que no encaja, con el motivo. La diferencia con un chatbot de preguntas es que termina una tarea, no solo responde.',
+    },
+    {
+      id: 'coste-agente',
+      title: 'Cuánto cuesta un agente de IA para una pyme en España',
+      url: '/guias/cuanto-cuesta-agente-ia-pyme-espana/',
+      keys: ['cuesta un agente', 'precio de un agente', 'cuanto cuesta', 'cuánto cuesta', 'presupuesto', 'caro', 'barato', 'inversion', 'inversión'],
+      text: 'El coste de un agente de IA depende del alcance: las tareas, los sistemas que conecta, los datos y las pruebas. OSIX no publica un precio de partida: el presupuesto del alcance acordado se entrega por escrito antes de empezar. Sin ese alcance no hay un precio honesto que dar, ni para un chatbot ni para un agente.',
+    },
+    {
+      id: 'whatsapp',
+      title: 'Asistente para WhatsApp y chatbot web para atender clientes',
+      url: '/servicios/asistente-whatsapp-chatbot-web/',
+      keys: ['whatsapp', 'quien puede', 'quién puede', 'quien me', 'quién me', 'pedido', 'pedidos', 'reserva', 'reservas', 'encargo', 'encargos'],
+      text: 'OSIX desarrolla asistentes para WhatsApp Business y para la web que responden desde los documentos de la empresa, recogen pedidos y reservas y derivan a una persona con el contexto recogido. El número de WhatsApp se crea en la WhatsApp Business Platform de Meta. El handoff no es un fallo: es la regla acordada para reclamaciones, decisiones con consecuencias y cualquier cosa que no esté en tus documentos.',
+    },
+    {
+      id: 'datos',
+      title: 'Dónde se guardan los datos si uso IA en tu empresa',
+      url: '/guias/donde-se-guardan-datos-ia-empresa/',
+      keys: ['datos', 'privacidad', 'gdpr', 'rgpd', 'proteccion', 'protección', 'seguridad', 'encargado', 'servidor', 'donde se guardan', 'dónde se guardan'],
+      text: 'Un asistente que habla con clientes trata datos personales desde el primer mensaje. Antes de publicar hay que revisar permisos, tratamiento y conservación, y, cuando un proveedor actúa como encargado del tratamiento, regularlo por contrato. Un asistente bien diseñado recoge solo los datos que necesita para responder o derivar.',
+    },
+  ];
+
+  const HANDOFF =
+    'Esto no está en las guías que uso como fuentes, así que no te lo voy a inventar. En una empresa real, aquí la conversación pasaría a una persona del equipo con tu pregunta y el contexto ya recogido, en la misma bandeja. Si quieres una respuesta para tu caso, escríbenos: la primera consulta es gratuita y te decimos alcance y precio por escrito, sin precio de partida inventado.';
+  const CONTACT_URL = '/contacto/';
+  const GREETING =
+    'Hola. Soy la demo del asistente de OSIX. Respondo solo desde nuestras guías publicadas y cito la fuente de cada respuesta. Si tu pregunta no está en esas guías, te lo digo y te paso a una persona en vez de inventar. Prueba, por ejemplo, a pedirme un precio cerrado para tu empresa.';
+
+  const log = document.getElementById('chat-log');
+  const form = document.getElementById('chat-form');
+  const input = document.getElementById('chat-input');
+  const errorBox = document.getElementById('chat-error');
+  const template = document.getElementById('msg-template');
+
+  function normalize(s) {
+    return String(s || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[€¿?¡!.,;:()"]/g, ' ');
+  }
+
+  function escapeHtml(s) {
+    return String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function addMessage(role, html) {
+    const node = template.content.cloneNode(true);
+    const msg = node.querySelector('.msg');
+    msg.classList.add(role === 'Tú' ? 'msg-user' : 'msg-bot');
+    node.querySelector('.msg-role').textContent = role;
+    node.querySelector('.msg-body').innerHTML = html;
+    log.appendChild(node);
+    const scroller = document.querySelector('.demo');
+    if (scroller) scroller.scrollTop = scroller.scrollHeight;
+    return msg;
+  }
+
+  function answer(question) {
+    const q = normalize(question);
+    let best = null;
+    let bestScore = 0;
+    GUIDES.forEach(function (g) {
+      let score = 0;
+      g.keys.forEach(function (k) {
+        const nk = normalize(k);
+        if (nk && q.includes(nk)) score += nk.includes(' ') ? 3 : 1;
+      });
+      if (g.id === 'coste-agente' && !/\b(cuanto|cuesta|coste|precio|presupuesto|euros)\b/.test(q)) score = 0;
+      if (score > bestScore) {
+        bestScore = score;
+        best = g;
+      }
+    });
+    if (!best || bestScore < 3) {
+      return { handoff: true, html: escapeHtml(HANDOFF) + ' <a href="' + CONTACT_URL + '">Escribir a OSIX</a>' };
+    }
+    return {
+      handoff: false,
+      html:
+        escapeHtml(best.text) +
+        ' <a href="' +
+        best.url +
+        '">Leer la guía: ' +
+        escapeHtml(best.title) +
+        '</a>',
+    };
+  }
+
+  function ask(raw) {
+    const question = String(raw || '').trim();
+    if (!question) {
+      errorBox.hidden = false;
+      errorBox.textContent = 'Escribe una pregunta para la demo.';
+      return;
+    }
+    errorBox.hidden = true;
+    addMessage('Tú', escapeHtml(question));
+    const res = answer(question);
+    const botHtml =
+      (res.handoff ? '<strong>Paso a una persona:</strong> ' : '') + res.html + (res.handoff ? '' : ' Si tu caso concreto no está en esta guía, dímelo y te paso a contacto igual que haría el asistente en una empresa real con su equipo.');
+    addMessage('Asistente de demo', botHtml);
+    input.value = '';
+    input.focus();
+  }
+
+  document.querySelectorAll('.chip').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      ask(chip.getAttribute('data-q'));
+    });
+  });
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    ask(input.value);
+  });
+
+  addMessage('Asistente de demo', escapeHtml(GREETING));
+</script>
+
+<style>
+  .tool-head {
+    padding-block: clamp(2.5rem, 7vw, 5.5rem) 2rem;
+  }
+
+  .crumbs {
+    font-size: 0.8125rem;
+    color: var(--muted);
+  }
+
+  .crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  h1 {
+    margin-top: 1.75rem;
+    max-width: 22ch;
+    font-size: clamp(2.25rem, 6vw, 4.25rem);
+    letter-spacing: -0.05em;
+    line-height: 1.02;
+  }
+
+  .lead {
+    margin-top: 1.5rem;
+    max-width: 62ch;
+    font-size: clamp(1.125rem, 2vw, 1.375rem);
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .head-note {
+    margin-top: 1rem;
+    max-width: 62ch;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .demo {
+    border: 1px solid var(--line);
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+    max-width: 52rem;
+  }
+
+  .demo-head h2 {
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .demo-sub {
+    margin-top: 0.5rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .suggest {
+    margin-top: 1.5rem;
+  }
+
+  .suggest-label {
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+  }
+
+  .suggest-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .chip {
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    cursor: pointer;
+    transition: color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+  }
+
+  .chip:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .chat-log {
+    margin-top: 1.75rem;
+    display: grid;
+    gap: 1rem;
+    max-height: 30rem;
+    overflow-y: auto;
+    padding-right: 0.25rem;
+  }
+
+  .msg {
+    max-width: 88%;
+  }
+
+  .msg-user {
+    justify-self: end;
+    text-align: right;
+  }
+
+  .msg-role {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.3rem;
+  }
+
+  .msg-body {
+    border: 1px solid var(--line);
+    padding: 0.9rem 1.1rem;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .msg-user .msg-body {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+
+  .msg-body a {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  #chat-form {
+    margin-top: 1.5rem;
+  }
+
+  .chat-row {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .chat-row input {
+    flex: 1 1 16rem;
+    font: inherit;
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .chat-error {
+    margin-top: 0.75rem;
+    font-weight: 600;
+  }
+
+  .nojs {
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .read {
+    max-width: 46rem;
+    padding-bottom: 1rem;
+  }
+
+  .faq-wrap {
+    max-width: 46rem;
+    padding-block: 1rem 3.5rem;
+  }
+
+  @media (max-width: 720px) {
+    .chat-row .btn {
+      width: 100%;
+    }
+
+    .msg {
+      max-width: 100%;
+    }
+  }
+
+  @media print {
+    .site-header,
+    .site-footer,
+    .demo,
+    .suggest {
+      display: none !important;
+    }
+  }
+</style>
