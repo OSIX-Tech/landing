@@ -44,7 +44,7 @@ export const faqs = [
   {
     question: '¿Qué servicios de IA ofrece OSIX Tech en España?',
     answer:
-      'Ofrecemos consultoría de IA, desarrollo de agentes inteligentes, automatización de procesos con inteligencia artificial, consultoría de transformación digital y apoyo con ayudas públicas cuando existe una convocatoria vigente que encaja. Trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto.',
+      'Ofrecemos consultoría de IA, desarrollo de agentes inteligentes, automatización de procesos con inteligencia artificial, consultoría de transformación digital y apoyo con ayudas públicas cuando existe una convocatoria vigente que encaja. Trabajamos con empresas de toda España, en remoto y con visitas acordadas según el proyecto. Si estás comparando proveedores, consulta nuestra comparativa de [mejores consultoras de IA para pymes en España](/guias/mejores-consultoras-ia-pymes-espana/).',
   },
   {
     question: '¿Cuánto cuesta una consultoría de IA?',
