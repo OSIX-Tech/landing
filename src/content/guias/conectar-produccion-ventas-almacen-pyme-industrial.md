@@ -17,6 +17,8 @@ Si una pyme industrial quiere conectar producción, ventas y almacén, no deber�
 
 La decisión depende de dónde se mantiene cada dato y qué evento debe actualizar el siguiente sistema. Un pedido confirmado puede reservar existencias o generar una necesidad de fabricación; el consumo de materiales debe descontar stock; al terminar, las unidades fabricadas deben quedar disponibles para los pedidos. El objetivo no es tener más pantallas, sino registrar cada movimiento una vez y que las áreas afectadas trabajen con el mismo estado.
 
+Si el cuello de botella está en el papel entre áreas (partes de trabajo que se reescriben, albaranes que llegan en foto, registros de calidad archivados sin consultar), el servicio que lo construye es [digitalización de procesos en la industria](/servicios/digitalizacion-procesos-industria/): el ERP se queda como sistema de registro y el documento se digitaliza donde entra.
+
 ## Las cuatro vías, ordenadas por el cambio que exigen
 
 | Vía | Cuándo encaja | Qué resuelve | Riesgo principal |
