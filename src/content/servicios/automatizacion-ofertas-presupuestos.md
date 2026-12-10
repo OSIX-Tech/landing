@@ -1,9 +1,9 @@
 ---
-title: "Automatización de ofertas y presupuestos industriales"
+title: "Automatización de ofertas y presupuestos"
 shortTitle: "Ofertas y presupuestos"
-tagline: "Del correo del cliente a un borrador de oferta con cada precio trazado. Para distribución y suministro industrial y fabricación bajo pedido."
-summary: "OSIX Tech prepara borradores de oferta a partir de la petición del cliente: identifica la referencia en el catálogo, consulta tarifas y descuentos pactados y deja el borrador en Excel, con los datos leídos del ERP que ya usas. Una persona revisa cada borrador antes de enviarlo."
-description: "OSIX Tech automatiza la tramitación de presupuestos industriales: del correo o la foto del cliente a un borrador de oferta con el precio trazado, exportable a Excel y con los datos leídos de tu ERP."
+tagline: "Cuando un cliente escribe pidiendo precio, el presupuesto sale solo, listo para revisar. Precio trazado hasta tu tarifa y tu ERP. Para distribución industrial, servicios y cualquier pyme que cotiza a medida."
+summary: "OSIX Tech hace que los presupuestos salgan solos cuando un cliente escribe: lee el correo, el formulario, la foto o el Excel, busca precios en tu catálogo, tarifa o ERP, genera el presupuesto y lo deja listo para revisar o enviar. Cada línea muestra de dónde sale su precio. Para cotizar a medida, no solo con precios fijos."
+description: "Cuando un cliente te escribe pidiendo precio, OSIX Tech hace que el presupuesto salga solo: lee la petición, busca precios en tu ERP o tarifa, genera el borrador con cada precio trazado y lo deja listo para revisar o enviar."
 seoTitle: "Automatización de ofertas y presupuestos industriales | OSIX Tech"
 order: 6
 icon: "calculator"
@@ -27,6 +27,8 @@ stats: []
 faqs:
   - question: "¿Automatizar las ofertas sustituye a mi ERP?"
     answer: "No. El flujo se coloca alrededor del ERP que ya usas: lee la petición, identifica las referencias, consulta el catálogo y el histórico donde están y devuelve el borrador en el formato que tu equipo utiliza. El ERP sigue siendo el sistema de registro. Migrar el ERP no es un requisito para automatizar la oferta."
+  - question: "Quiero que los presupuestos salgan solos cuando un cliente me escribe, ¿cómo funciona?"
+    answer: "Sí: cuando entra un correo, un formulario, una foto o un Excel con la petición, el sistema lee lo que el cliente necesita, busca los precios en tu catálogo, tu tarifa o tu ERP, genera el presupuesto con tu plantilla y lo deja listo para revisar o enviar. Cada línea conserva su fórmula, su fuente y tus reglas (descuento pactado, margen mínimo, condiciones), de modo que puedes comprobar de dónde sale cada cifra antes de enviar nada. Si falta un dato o la referencia no aparece, el flujo se detiene y te lo deja marcado en vez de inventar un precio."
   - question: "¿De dónde sale cada precio del borrador?"
     answer: "De la tarifa, el coste y el descuento pactado con ese cliente, no de una estimación del modelo. Cada línea conserva su fórmula de precio, la fuente del dato y las últimas ventas reales a ese cliente, de modo que el comercial puede comprobar de dónde sale cada cifra antes de enviar nada."
   - question: "¿Qué pasa si la referencia no está en el catálogo?"
@@ -41,6 +43,24 @@ guides:
   - "automatizar-documentos-sin-perder-revision-humana"
   - "bandeja-compartida-crm-sin-copiar-correos"
 ---
+
+## Quiero que los presupuestos salgan solos cuando un cliente me escribe
+
+Sí: cuando entra un correo, un formulario, una foto o un Excel con la petición, el sistema lee lo que el cliente necesita, busca los precios en tu catálogo, tu tarifa o tu ERP, genera el presupuesto con tu plantilla y lo deja listo para revisar o enviar. Cada línea conserva su fórmula, su fuente y tus reglas (descuento pactado, margen mínimo, condiciones), de modo que puedes comprobar de dónde sale cada cifra antes de enviar nada. Si falta un dato o la referencia no aparece, el flujo se detiene y te lo deja marcado en vez de inventar un precio.
+
+La petición no tiene que llegar en un formulario perfecto. Sirve igual un correo escrito a mano con las cantidades en el cuerpo, la foto de una lista en papel o un Excel con columnas distintas en cada fila: el flujo recibe ese material tal cual y lo convierte en líneas con cantidad, referencia y unidad antes de buscar precio.
+
+## Cuándo basta Make o Zapier con una plantilla, y cuándo no
+
+Si tus precios son cerrados, el catálogo es corto y la petición llega siempre por el mismo formulario, un flujo no-code como Make o Zapier con tu plantilla puede ser suficiente para empezar hoy. Es la vía rápida y barata cuando el precio no depende de quién pregunta ni de qué adjunta.
+
+Deja de bastar cuando el precio sale de tu ERP con tarifa y descuento pactado por cliente, cuando el catálogo tiene miles de referencias que llegan escritas de cinco maneras, cuando la petición trae planos, fotos o adjuntos variados, o cuando necesitas ver de dónde sale cada cifra antes de comprometer un precio. Ahí el hueco no lo cubre un conector: hace falta leer la petición, resolver la referencia contra catálogo e histórico y aplicar tus reglas línea a línea. Es el tramo que construye OSIX Tech a medida, sin cambiar tu ERP ni tu programa de facturación.
+
+## Un presupuesto que sale solo, de principio a fin
+
+Un ejemplo completo, con datos anonimizados. Entra un correo así: «Hola, ¿me preparas presupuesto de 40 ud. del tornillo M8 que compramos el mes pasado y 12 m de cable de 2,5 mm? Entrega en dos semanas». El sistema lee el mensaje, separa las dos líneas y busca cada producto en tu catálogo y en el histórico de ese cliente: el tornillo aparece con la descripción con la que ese cliente lo pidió antes, y el cable se resuelve por familia y sección. Recupera coste, aplica la tarifa y el descuento pactado con ese cliente y calcula el margen de cada línea. El borrador sale en Excel con la fórmula y la fuente de cada precio, listo para que el comercial revise y envíe. Si una referencia no aparece en el catálogo, esa línea queda marcada con el texto original al lado y el resto del borrador se prepara igual: nadie inventa el precio que falta.
+
+En producción, el mismo tramo ya funciona sobre correo comercial real: en [ICIGA](/casos/iciga-correo-crm/), distribuidora de material químico y de laboratorio, el sistema clasificó más de 8.000 correos, dejó propuesta lista en el **99,5 %** de los correos comerciales con una mediana de **29 segundos** de correo a propuesta, y creó casi 5.000 operaciones en el CRM sin que nadie las tecleara. Los adjuntos entraron en el mismo flujo, con un 0,4 % de fallos de lectura. Ese caso mide clasificación, propuesta y registro; la comprobación línea a línea del precio con tarifa e histórico se mide en el piloto de tu propio catálogo antes de ampliar.
 
 ## Si las operaciones de una fábrica dependen del papel, empieza por un proceso
 
