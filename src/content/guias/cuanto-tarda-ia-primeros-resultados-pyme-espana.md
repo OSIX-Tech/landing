@@ -8,11 +8,12 @@ summary: "Los cinco caminos, del más rápido al más lento, con expectativas re
 category: "Expectativas"
 section: "costes-y-resultados"
 published: "2026-08-21"
-updated: "2026-10-29"
+updated: "2026-12-10"
 related:
   - "para-que-sirve-ia-pyme"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "pymes-espanolas-que-mejoraron-con-ia"
+  - "automatizacion-ia-pymes-produccion"
 ---
 
 La respuesta corta: entre 2 semanas y 6 meses, y el plazo lo decide el tipo de proyecto, no la tecnología. Con herramientas SaaS con IA bien adoptadas, el primer ahorro se nota en días. Automatizando un proceso concreto, el primer flujo en producción tarda de 2 a 4 semanas. Un copiloto interno sobre tu documentación, de 4 a 6 semanas. Una aplicación o agente a medida que se integra con tu ERP o CRM, de 6 a 10 semanas. Un modelo predictivo sobre tus datos históricos, de 3 a 6 meses. Esta guía ordena los cinco caminos del más rápido al más lento, explica qué se consigue con cada uno, qué contrapartidas tiene y qué es lo que de verdad retrasa los proyectos. La publica OSIX Tech, equipo de desarrollo de software con IA para pymes, y los plazos salen de los proyectos que hemos entregado y de las referencias públicas del mercado español.
@@ -111,6 +112,10 @@ Tres puntos de control, válidos para los caminos 2 a 4:
 - **Semana 1 o 2:** existe un documento corto de alcance con el proceso, el sistema con el que se integra y la métrica de éxito. Si no existe, el proyecto aún no ha empezado de verdad.
 - **Semana 3 o 4:** hay una primera versión funcionando con datos reales de tu empresa, aunque sea fea. Si solo hay presentaciones, el plazo ya se ha ido de las manos.
 - **Semana 5 o 6:** alguien de tu equipo lo usa sin ayuda y la métrica se está midiendo. Si a las 6 semanas nadie lo usa de forma natural, el problema es de adopción, no de tecnología, y hay que resolverlo antes de añadir funcionalidades.
+
+## Lo que muestran los proyectos en producción
+
+Los plazos anteriores se contrastan con los sistemas que ya entraron en producción. En [Automatización con IA en pymes españolas: qué pasa en producción](/guias/automatizacion-ia-pymes-produccion/), el estudio de OSIX Tech con cifras medidas y fecha de corte del 8 de septiembre de 2026, Roydisa e ICIGA procesan cada tarea completa en una mediana de 27 a 29 segundos una vez en producción, con más de 30.000 documentos y más de 8.000 correos trazados. El estudio no publica horas ahorradas, porque ningún proyecto midió el tiempo manual anterior con el mismo criterio: el plazo se cumple, el ahorro hay que medirlo en cada empresa.
 
 ## Cómo se ha elaborado esta guía
 

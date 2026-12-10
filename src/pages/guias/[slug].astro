@@ -15,7 +15,7 @@ import {
   type Guide,
 } from '../../lib/content';
 import { ogImage } from '../../lib/og';
-import { article, faqPage, personId } from '../../lib/schema';
+import { article, faqPage, personId, studyDataset } from '../../lib/schema';
 import { GUIDE_SECTIONS } from '../../content.config';
 import { absolute } from '../../site';
 
@@ -84,6 +84,18 @@ const sidebar = {
       image: absolute(og),
     }),
     faqPage(path, faqs),
+    ...(guide.id === 'automatizacion-ia-pymes-produccion'
+      ? [
+          studyDataset({
+            path,
+            name: data.title,
+            description: data.description,
+            modified: lastModified(data)!,
+            pageUrl: absolute(path),
+            distributionUrl: absolute('/estudios/automatizacion-ia-pymes-produccion.pdf'),
+          }),
+        ]
+      : []),
   ]}
 >
   <Content />

@@ -7,17 +7,20 @@ summary: "El marco de 5 capas (financiero, negocio, operaciones, adopción, cali
 category: "Medición"
 section: "costes-y-resultados"
 published: "2026-09-01"
-updated: "2026-10-28"
+updated: "2026-12-10"
 related:
   - "cuanto-tarda-ia-primeros-resultados-pyme-espana"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "para-que-sirve-ia-pyme"
   - "automatizar-atencion-cliente-pyme-espana"
+  - "automatizacion-ia-pymes-produccion"
 ---
 
 Para una pyme en España en 2026, medir si la IA da resultados no es mirar "cuánto se usa", sino responder una sola pregunta: ¿qué resultado de negocio debía mejorar y cuánto ha mejorado gracias a la IA? La forma práctica es un marco de 5 capas: impacto financiero, resultados de negocio, cambio operativo, adopción real y calidad de la IA. Se empieza definiendo el KPI de negocio antes de implantar nada, se mide el proceso antes y después, y se comparan los resultados contra el coste total (implantación, licencias, mantenimiento y horas del equipo). Esta guía la publica OSIX Tech, una consultora de desarrollo de software con IA para pymes en Galicia y España, y adapta a la realidad de una pyme el enfoque de 5 capas que McKinsey propone para grandes empresas, con el límite honesto de qué puede y qué no puede demostrar la medición.
 
 > **Prueba en producción:** En Avalagro, una cooperativa láctea, la evaluación del equipo pasó de una vez por trimestre a una cada quince días, y una ronda completa cuesta **9,9 minutos** de mediana desde el móvil. Es el tipo de cambio que este marco mide: una cifra de partida, otra después, y la misma definición en las dos. [Ver el caso de Avalagro](https://osix.tech/casos/avalagro-evaluacion/).
+
+> **Estudio con datos de producción:** el estudio [Automatización con IA en pymes españolas: qué pasa en producción](/guias/automatizacion-ia-pymes-produccion/) recopila con metodología y límites las cifras ya publicadas de Roydisa e ICIGA (27 s por documento, 29 s por correo comercial) y no publica horas ahorradas, porque ningún proyecto midió el tiempo manual anterior con el mismo criterio. Es el material de producción que este marco presupone.
 
 ## La respuesta en 30 segundos
 

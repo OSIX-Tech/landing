@@ -33,7 +33,7 @@ const metric = z.object({
 });
 
 /** A chart rendered by scripts/figures.mjs from these numbers, referenced in the body as
- *  ![alt](../../assets/figures/casos/<slug>/<id>.png). */
+ *  ![alt](../../assets/figures/<collection>/<slug>/<id>.png). */
 const figure = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, 'El id de la figura es el nombre del fichero: minúsculas, números y guiones.'),
   type: z.literal('bars'),
@@ -83,6 +83,8 @@ const guias = defineCollection({
       faqs: z.array(faq).optional(),
       /** Own social-preview image (16:9). Without it the build generates one; guides show no cover on the page. */
       cover: image().optional(),
+      /** Charts rendered by scripts/figures.mjs, referenced from the body the same way cases do. */
+      figures: z.array(figure).default([]),
       draft: z.boolean().default(false),
     }),
 });

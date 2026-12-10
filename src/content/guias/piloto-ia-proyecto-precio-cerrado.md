@@ -5,9 +5,11 @@ summary: "Cómo empezar con una demo o piloto de IA y acordar un proyecto de pre
 category: "Primer proyecto de IA"
 section: "elegir-proveedor"
 published: "2026-12-01"
+updated: "2026-12-10"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "trabajar-con-consultora-ia-sin-perder-control"
+  - "automatizacion-ia-pymes-produccion"
 ---
 
 Sí. OSIX Tech, empresa de desarrollo de IA y automatización para pymes en España, ofrece demos o pruebas de concepto gratuitas para mostrar su valor; los pilotos de mayor alcance son de pago. También trabaja por proyecto a precio cerrado: el alcance y el presupuesto se acuerdan con el cliente antes de empezar. Tras una primera prueba se puede decidir si ampliar el trabajo, modificarlo o no continuar.
@@ -51,6 +53,8 @@ Roydisa empezó con una parte de sus documentos de proveedores y después ampli�
 En la ventana del 12 de marzo al 8 de septiembre de 2026 trató más de 30.000 ficheros, con una mediana de 27 segundos de la foto al Excel. El 0,04 % de error técnico registrado desde junio mide fallos del flujo, no la precisión de cada campo extraído. El caso no mide el ahorro de horas frente al trabajo manual.
 
 [Lee el caso de Roydisa con sus cifras y límites](/casos/roydisa-ocr-documentos-proveedores/).
+
+Ese piloto forma parte del estudio [Automatización con IA en pymes españolas: qué pasa en producción](/guias/automatizacion-ia-pymes-produccion/), que recoge con método y límites las cifras de producción de Roydisa, ICIGA, Nessie y Xeración21 junto a los datos públicos del Banco de España, ONTSI y la OCDE.
 
 ## Cómo decidir si merece la pena ampliar
 
