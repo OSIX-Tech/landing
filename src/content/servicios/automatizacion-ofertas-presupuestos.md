@@ -8,7 +8,7 @@ seoTitle: "Automatización de ofertas y presupuestos industriales | OSIX Tech"
 order: 6
 icon: "calculator"
 serviceType: "Quote and Proposal Automation"
-updated: "2026-11-29"
+updated: "2026-12-10"
 problem:
   title: "La petición llega por correo y la oferta se monta a mano"
   body: "El cliente escribe, manda una foto de su lista o adjunta un Excel, y alguien tiene que leerla, buscar cada referencia en el catálogo, comprobar la tarifa y el descuento pactado y montar el documento. Con años de presupuestos guardados en el ERP, la información existe, pero nadie puede consultarla al ritmo de una conversación."
@@ -105,5 +105,7 @@ Si el segmento se sostiene durante dos o cuatro semanas, se amplía. Si la revis
 Cuéntanos cuántas peticiones de oferta recibes al mes, por dónde llegan y en qué sistema acaban, y te decimos si el flujo encaja con tu caso.
 
 Si tu equipo comercial necesita además que lo que entra llegue ya clasificado y registrado en el CRM, ese tramo está en [herramientas de IA a medida para equipos comerciales](/servicios/ia-equipos-comerciales/).
+
+Cuando la petición de oferta viene de un plano o de un expediente técnico, con cantidades que hay que extraer del dibujo y precios de tu base de costes, el tramo específico está en [automatización de revisión de documentos técnicos y presupuestos desde planos para ingenierías](/servicios/automatizacion-documentos-tecnicos-ingenieria/).
 
 [Cuéntanos tu proceso y te decimos si encaja](/contacto/)

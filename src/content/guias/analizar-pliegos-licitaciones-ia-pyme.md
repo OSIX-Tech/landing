@@ -7,7 +7,7 @@ summary: "Qué extraer del pliego, qué debe decidir una persona y cómo elegir 
 category: "Licitaciones"
 section: "automatizar-procesos"
 published: "2026-09-07"
-updated: "2026-09-22"
+updated: "2026-12-10"
 related:
   - "automatizar-facturas-documentos-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
@@ -157,6 +157,8 @@ Un sistema sencillo puede organizar el trabajo en siete estados:
 El control clave es que una extracción incompleta no avance como si estuviera completa. Si faltan páginas escaneadas, tablas ilegibles o anexos, el expediente debe quedar marcado para revisión.
 
 ## Cuándo basta una hoja de cálculo y cuándo hace falta integrar sistemas
+
+Cuando el expediente es un proyecto de ingeniería con planos, especificaciones y versiones que se contradicen, el tramo documental tiene su propia página: [automatización de revisión de documentos técnicos y presupuestos desde planos para ingenierías](/servicios/automatizacion-documentos-tecnicos-ingenieria/). Allí está el criterio de comprobación contra normas, el control de versiones y el cálculo con la base de costes propia de cada ingeniería.
 
 No todas las empresas necesitan una plataforma a medida desde el primer día.
 

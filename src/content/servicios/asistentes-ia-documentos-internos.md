@@ -8,7 +8,7 @@ seoTitle: "Asistentes de IA para consultar documentos internos de empresa | OSIX
 order: 7
 icon: "chat"
 serviceType: "Internal Document AI Assistant Development"
-updated: "2026-11-07"
+updated: "2026-12-10"
 problem:
   title: "La respuesta está en algún documento y nadie sabe en cuál"
   body: "Procedimientos, informes, contratos y actas se acumulan en carpetas compartidas. Cuando el volumen crece, la pregunta deja de ser dónde está el archivo y pasa a ser qué dice el conjunto, y esa búsqueda la hace una persona abriendo documentos uno a uno."
@@ -79,4 +79,4 @@ La cita es lo que convierte la respuesta en algo comprobable: quien pregunta pue
 
 Cuéntanos dónde están tus documentos, cuántos son y qué pregunta tu equipo cada semana, y te decimos si un asistente a medida encaja o si te basta una herramienta que ya existe.
 
-Si lo que necesitas es leer documentos de proveedores y pasar sus datos a otro sistema, el servicio es [automatización de facturas y albaranes](/servicios/automatizacion-facturas-albaranes/).
+Si lo que necesitas es leer documentos de proveedores y pasar sus datos a otro sistema, el servicio es [automatización de facturas y albaranes](/servicios/automatizacion-facturas-albaranes/). Si son documentos técnicos de ingeniería, con comprobaciones contra normas, control de versiones y cantidades para presupuestar desde planos, el servicio específico es [automatización de revisión de documentos técnicos y presupuestos desde planos para ingenierías](/servicios/automatizacion-documentos-tecnicos-ingenieria/).
