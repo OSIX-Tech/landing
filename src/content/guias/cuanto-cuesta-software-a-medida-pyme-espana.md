@@ -132,6 +132,9 @@ Compara lo que no está en el importe: quién ejecuta el proyecto, qué pruebas 
 **¿Publica OSIX Tech sus precios?**
 En OSIX Tech no aplicamos un precio de partida fijo: el precio depende del problema de cada cliente, el alcance, las integraciones y las pruebas necesarias. Antes de empezar, acordamos por escrito el precio para el trabajo definido.
 
+**¿Cuánto cuesta salir de Excel y pasar a un programa a medida?**
+Depende del alcance: migrar una sola hoja muy usada no es lo mismo que reconstruir seis libros enlazados con permisos por rol y conexión con tu ERP. OSIX Tech acuerda el precio cerrado tras el diagnóstico, sin precio de partida publicado. El recorrido completo está en [de Excel a un programa a medida](/servicios/de-excel-a-programa-a-medida/).
+
 ## Nuestro límite honesto
 
 OSIX Tech desarrolla software a medida para pymes, así que esta guía no es neutral. Por eso no ordenamos empresas por precio y citamos la fuente de cada rango. Son estimaciones publicadas por otras empresas en 2026 para alcances distintos, no una encuesta independiente ni precios de OSIX, y no sustituyen una oferta sobre tu proyecto. Una herramienta estándar puede ser mejor opción si cubre el proceso y sus integraciones sin desarrollo adicional. Si una oferta cerrada no explica sus supuestos sobre datos y excepciones, pide que los detalle.

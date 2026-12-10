@@ -11,7 +11,7 @@ serviceType: "Custom Software Development"
 updated: "2026-12-03"
 problem:
   title: "Tienes claro lo que necesitas y no tienes quién lo construya"
-  body: "Tu empresa ya sabe qué le falta: una app para los comerciales, un lector de albaranes, una plataforma donde dejar de usar cinco Excels. Lo que no hay es un equipo técnico dentro que lo construya y lo mantenga."
+  body: "Tu empresa ya sabe qué le falta: una app para los comerciales, un lector de albaranes, una plataforma donde dejar de usar cinco Excels. Si tu caso concreto es una hoja de cálculo que ya no da más de sí, lo tratamos aparte en [de Excel a un programa a medida](/servicios/de-excel-a-programa-a-medida/). Lo que no hay es un equipo técnico dentro que lo construya y lo mantenga."
 solution:
   title: "Un equipo de Santiago que diseña, programa y despliega"
   body: "El equipo que analiza el proceso es el que programa y el que lo pone en producción. Siete personas en Santiago de Compostela, con visita a la empresa antes de presupuestar cuando el proyecto está en Galicia."
