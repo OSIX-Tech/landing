@@ -147,6 +147,30 @@ export function webPage(opts: { path: string; name: string; description: string;
   };
 }
 
+/** HowTo markup for guides whose body walks through numbered steps. The step names and
+ *  texts mirror the visible ordered list, so the markup never says more than the page. */
+export function howTo(opts: {
+  path: string;
+  name: string;
+  description: string;
+  steps: { name: string; text: string }[];
+}): JsonLd {
+  const url = absolute(opts.path);
+  return {
+    '@type': 'HowTo',
+    '@id': `${url}#howto`,
+    name: opts.name,
+    description: opts.description,
+    step: opts.steps.map((s, i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name: s.name,
+      text: s.text,
+      url: `${url}#howto-${i + 1}`,
+    })),
+  };
+}
+
 /** The Dataset that describes the study behind a page. Only emit it where the page itself
  *  carries the dataset (the study guide): every variable here is shown on the page, and
  *  `includedInDataCatalog` stays unset until a real catalog exists. */

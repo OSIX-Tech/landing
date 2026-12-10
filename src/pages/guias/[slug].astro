@@ -15,7 +15,7 @@ import {
   type Guide,
 } from '../../lib/content';
 import { ogImage } from '../../lib/og';
-import { article, faqPage, personId, studyDataset } from '../../lib/schema';
+import { article, faqPage, howTo, personId, studyDataset } from '../../lib/schema';
 import { GUIDE_SECTIONS } from '../../content.config';
 import { absolute } from '../../site';
 
@@ -84,6 +84,23 @@ const sidebar = {
       image: absolute(og),
     }),
     faqPage(path, faqs),
+    ...(guide.id === 'como-tener-agente-ia-empresa'
+      ? [
+          howTo({
+            path,
+            name: 'Cómo tener un agente de IA trabajando en tu empresa',
+            description:
+              'El camino realista para una pyme en 2026: herramienta ya hecha, flujo no-code y agente a medida, con fases de implantación y checklist.',
+            steps: [
+              { name: 'Revisión del proceso', text: 'Vemos la tarea con quien la hace hoy y reunimos casos reales, incluidos los raros, para sacar las categorías y las excepciones.' },
+              { name: 'Demo funcional', text: 'Una primera versión trabajando sobre tus casos reales en unas dos semanas, antes de tocar el resto de la operación.' },
+              { name: 'Pruebas acordadas', text: 'Qué casos debe resolver, qué errores son aceptables, quién revisa y qué se mide, por escrito antes de trabajar solo.' },
+              { name: 'Producción por fases', text: 'Primero con revisión de todo lo que hace el agente, después solo de las excepciones.' },
+              { name: 'Mantenimiento por escrito', text: 'Qué incluye, en qué horario y cómo se presupuestan las mejoras, cuando cambian las APIs, los formatos y las reglas.' },
+            ],
+          }),
+        ]
+      : []),
     ...(guide.id === 'automatizacion-ia-pymes-produccion'
       ? [
           studyDataset({

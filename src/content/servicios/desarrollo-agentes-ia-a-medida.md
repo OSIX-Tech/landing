@@ -42,6 +42,8 @@ faqs:
     answer: "No publicamos tarifas, porque el precio depende de la tarea, los sistemas que se conectan, los datos y las pruebas. Después de revisar el proceso entregamos una propuesta escrita que separa la construcción, el consumo de modelos, la infraestructura y el mantenimiento. La consulta inicial es gratuita."
 guides:
   - "agentes-ia-pymes"
+  - "chatbot-vs-agente-ia"
+  - "como-tener-agente-ia-empresa"
   - "cuanto-cuesta-agente-ia-pyme-espana"
   - "contratar-empresa-ia-o-usar-herramientas"
   - "automatizar-documentos-sin-perder-revision-humana"

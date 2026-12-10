@@ -45,6 +45,7 @@ faqs:
   - question: "¿Qué cuesta y cuánto tarda en montarse?"
     answer: "Depende de cuántos buzones haya, de cuántos tipos de correo se quieran cubrir y de qué sistemas haya que consultar. No publicamos un precio de partida. Trabajamos por fases: primero un buzón y un tipo de correo en un piloto medible, y solo después el resto."
 guides:
+  - "agente-ia-correo-empresa"
   - "clasificar-correos-ventas-pedidos-incidencias"
   - "preparar-respuestas-correos-revision-humana"
   - "bandeja-compartida-crm-sin-copiar-correos"
