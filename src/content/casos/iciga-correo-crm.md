@@ -27,6 +27,7 @@ metrics:
     note: "casi 5.000 operaciones en siete meses"
 metricsNote: "El sistema aparta el ruido, que es el 62,2 % del correo, y deja preparada una propuesta para el 99,5 % de los correos comerciales en 29 segundos de mediana. Mientras tanto registra cada operación en el CRM sin que nadie la teclee."
 relatedGuides:
+  - "agente-ia-correo-empresa"
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "clasificar-correos-ventas-pedidos-incidencias"
   - "preparar-respuestas-correos-revision-humana"

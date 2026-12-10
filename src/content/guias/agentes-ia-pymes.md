@@ -7,14 +7,17 @@ summary: "Qué hacen, qué no hacen, y cuándo merece la pena montar uno"
 category: "Agentes de IA"
 section: "primeros-pasos"
 published: "2026-08-29"
-updated: "2026-11-08"
+updated: "2026-12-10"
 related:
+  - "chatbot-vs-agente-ia"
+  - "agente-ia-correo-empresa"
+  - "como-tener-agente-ia-empresa"
   - "para-que-sirve-ia-pyme"
   - "que-es-automatizacion-inteligente-pymes-espana"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
 ---
 
-Un agente de IA es un programa que no se limita a responder: recibe una tarea, decide los pasos, usa herramientas (buscar, consultar, escribir, avisar) y actúa hasta completarla o pedir ayuda. Un chatbot responde a lo que le preguntas; un agente hace algo por ti. En 2026 los agentes de IA ya trabajan en pymes de verdad: clasifican correos, atienden consultas, actualizan el CRM, preparan propuestas y avisan cuando hace falta una persona. Esta guía la publica OSIX Tech, una consultora de desarrollo de software con IA para pymes en Galicia y España, y está pensada para entender qué son, qué pueden hacer por un negocio pequeño y cuándo de verdad merece la pena montar uno.
+Un agente de IA es un programa que no se limita a responder: recibe una tarea, decide los pasos, usa herramientas (buscar, consultar, escribir, avisar) y actúa hasta completarla o pedir ayuda. Un chatbot responde a lo que le preguntas; un agente hace algo por ti. Esta guía es el mapa general: qué puede hacer un agente por una pyme española, qué no puede hacer y cuándo merece la pena montarlo. Si tu pregunta es más concreta, tiene su propia página: [qué diferencia hay entre un chatbot y un agente de IA](/guias/chatbot-vs-agente-ia/), [si un agente puede llevar el correo de tu empresa](/guias/agente-ia-correo-empresa/) y [cómo tener un agente trabajando en tu empresa](/guias/como-tener-agente-ia-empresa/). Esta guía la publica OSIX Tech, una consultora de desarrollo de software con IA para pymes en Galicia y España.
 
 ## La respuesta en 30 segundos
 
@@ -82,7 +85,7 @@ Conviene decirlo claro, porque es donde se pierde dinero:
 | Automatización clásica (RPA / integraciones) | Ejecuta una secuencia fija | Mover datos entre sistemas | Procesos estables y conocidos |
 | Agente de IA | Recibe un objetivo, decide pasos y usa herramientas | Clasificar correos y registrar leads | Procesos con variación y varias fuentes |
 
-El salto del agente no está en "hablar mejor", está en que **actúa con herramientas**. Un chatbot te dice el horario; un agente actualiza tu CRM con el lead y agenda la llamada.
+El salto del agente no está en "hablar mejor", está en que **actúa con herramientas**. Un chatbot te dice el horario; un agente actualiza tu CRM con el lead y agenda la llamada. La comparación completa, campo a campo y con el criterio para elegir, está en [qué diferencia hay entre un chatbot y un agente de IA](/guias/chatbot-vs-agente-ia/).
 
 ## Qué empresa puede desarrollar un agente de IA para una pyme
 
