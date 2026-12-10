@@ -195,11 +195,11 @@ for (const collection of ['guias', 'casos']) {
       rendered += await emit(out, 'cover', { category: data.category, title: data.shortTitle ?? data.title }, () => guideCover(slug, data));
     } else {
       rendered += await emit(out, 'cover', { metrics: data.metrics, status: data.status, category: data.category }, () => caseCover(data));
-      for (const spec of data.figures ?? []) {
-        if (spec.type !== 'bars') throw new Error(`${file}: figura "${spec.id}" de tipo desconocido "${spec.type}"`);
-        wanted.add(path.join(collection, slug, spec.id));
-        rendered += await emit(out, spec.id, spec, () => bars(spec));
-      }
+    }
+    for (const spec of data.figures ?? []) {
+      if (spec.type !== 'bars') throw new Error(`${file}: figura "${spec.id}" de tipo desconocido "${spec.type}"`);
+      wanted.add(path.join(collection, slug, spec.id));
+      rendered += await emit(out, spec.id, spec, () => bars(spec));
     }
   }
 }

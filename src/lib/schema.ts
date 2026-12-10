@@ -146,3 +146,47 @@ export function webPage(opts: { path: string; name: string; description: string;
     ...(opts.modified ? { dateModified: opts.modified } : {}),
   };
 }
+
+/** The Dataset that describes the study behind a page. Only emit it where the page itself
+ *  carries the dataset (the study guide): every variable here is shown on the page, and
+ *  `includedInDataCatalog` stays unset until a real catalog exists. */
+export function studyDataset(opts: {
+  path: string;
+  name: string;
+  description: string;
+  modified: string;
+  pageUrl: string;
+  distributionUrl: string;
+}): JsonLd {
+  const url = absolute(opts.path);
+  return {
+    '@type': 'Dataset',
+    '@id': `${url}#dataset`,
+    name: opts.name,
+    description: opts.description,
+    url,
+    inLanguage: 'es',
+    creator: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    dateModified: opts.modified,
+    temporalCoverage: '2026-02-09/2026-09-08',
+    spatialCoverage: { '@type': 'Country', name: 'España' },
+    variableMeasured: [
+      'Tiempo por documento desde la foto al Excel (mediana, segundos)',
+      'Tiempo por correo comercial hasta la propuesta lista (mediana, segundos)',
+      'Volumen de ficheros y correos procesados',
+      'Error técnico del flujo y fallos de lectura de adjuntos',
+      'Coste de IA por alumno y curso',
+      'Adopción de IA en empresas españolas según EBAE, ONTSI y OCDE',
+    ],
+    measurementTechnique: 'Agregados de producción, logs y metadatos de los sistemas, revisados en solo lectura y sin datos personales',
+    isPartOf: { '@id': `${opts.pageUrl}#article` },
+    distribution: {
+      '@type': 'DataDownload',
+      encodingFormat: 'application/pdf',
+      contentUrl: opts.distributionUrl,
+    },
+  };
+}

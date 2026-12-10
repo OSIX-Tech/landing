@@ -61,6 +61,13 @@ function validate(guides: Guide[], cases: Case[], services: Service[]) {
       }
     }
   }
+  for (const g of guides) {
+    for (const id of referencedFigures(g.body ?? '')) {
+      if (!g.data.figures.some((f) => f.id === id)) {
+        problems.push(`src/content/guias/${g.id}.md: el cuerpo enlaza la figura "${id}" pero no está definida en "figures".`);
+      }
+    }
+  }
   for (const s of services) check(`src/content/servicios/${s.id}.md (guides)`, s.data.guides);
   if (problems.length) throw new Error(`Contenido inválido:\n- ${problems.join('\n- ')}`);
 }
@@ -111,8 +118,8 @@ export function coverOf(collection: 'guias' | 'casos', entry: Guide | Case): Ima
   return cover;
 }
 
-/** Figure ids referenced from a body as ![alt](../../assets/figures/casos/<slug>/<id>.png). */
-export const FIGURE_IMAGE = /!\[([^\]]*)\]\((?:\.\.\/)+assets\/figures\/casos\/[^/]+\/([a-z0-9-]+)\.png\)/g;
+/** Figure ids referenced from a body as ![alt](../../assets/figures/<collection>/<slug>/<id>.png). */
+export const FIGURE_IMAGE = /!\[([^\]]*)\]\((?:\.\.\/)+assets\/figures\/(?:casos|guias)\/[^/]+\/([a-z0-9-]+)\.png\)/g;
 export const referencedFigures = (body: string) => [...body.matchAll(FIGURE_IMAGE)].map((m) => m[2]);
 
 // ---------- FAQ ----------
