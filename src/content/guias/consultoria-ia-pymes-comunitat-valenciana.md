@@ -1,13 +1,15 @@
 ---
 title: "Consultoría de IA para pymes de Valencia y la Comunitat Valenciana"
-description: "OSIX Tech construye automatizaciones e integra software para pymes de Valencia y la Comunitat Valenciana, en remoto desde Galicia."
+description: "OSIX Tech es una consultora de IA para Valencia en remoto: sede en Santiago de Compostela, sin oficina en Valencia. Automatiza pedidos y albaranes para pymes valencianas."
 summary: "IA y automatización en remoto para empresas de la Comunitat Valenciana"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
+updated: "2026-12-10"
+related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
-OSIX Tech ayuda a pymes de Valencia y la Comunitat Valenciana a estudiar procesos y construir automatizaciones con IA. La empresa tiene sede en Santiago de Compostela: trabaja en remoto y acuerda visitas cuando el proyecto las necesita. No tiene oficina en Valencia.
+Si buscas empresas de IA en Valencia para un negocio pequeño, OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Valencia. Nos encargaríamos de revisar cómo entran tus pedidos y tus albaranes, qué se va al ERP y qué queda pendiente de revisión, y de construir la automatización acordada con plazo y presupuesto por escrito. Una visita se acuerda solo cuando el proyecto la necesita.
 
 ## La respuesta en 30 segundos
 
@@ -16,6 +18,11 @@ OSIX Tech ayuda a pymes de Valencia y la Comunitat Valenciana a estudiar proceso
 - La primera conversación es gratuita y se realiza por videollamada.
 - Plazo, presupuesto, visitas y soporte se acuerdan según el proyecto.
 - Una muestra de tu negocio sirve para comprobar si la idea funciona en tu contexto.
+- OSIX trabaja con pymes de toda la Comunitat Valenciana en remoto, no solo en Valencia capital.
+
+## Qué entrega OSIX en remoto y qué requiere visita
+
+**En remoto:** la primera conversación, la revisión de pedidos y albaranes con una muestra, la definición de duplicados y excepciones y la construcción con revisiones. **Presencial, solo si el proyecto lo necesita:** conocer en persona almacenes o líneas de producción, conectarse a sistemas cerrados de la empresa o formar al equipo en sus instalaciones. Esas visitas se pactan en alcance, días y coste antes de realizarlas.
 
 ## Pedidos, albaranes y duplicados: define qué pasa cuando falta un dato
 
@@ -31,6 +38,8 @@ El [caso Roydisa](/casos/roydisa-ocr-documentos-proveedores/) muestra un flujo c
 
 En la primera llamada revisamos qué entra, dónde debe terminar y quién conoce las excepciones. El diagnóstico aclara qué datos pueden compartirse y si el software actual permite integraciones. Si tiene sentido continuar, acordamos por escrito alcance, pruebas, plazo y precio. Se trabaja en remoto; una visita se acuerda cuando haga falta.
 
+En la Comunitat Valenciana, un primer proyecto encaja mejor en distribución, cerámica y servicios con pedidos por correo y albaranes en PDF, donde una muestra permite comprobar referencias, duplicados y excepciones antes de enviar datos al ERP.
+
 ## Preguntas frecuentes
 
 **¿Puede funcionar con el software que ya usamos?**
@@ -38,6 +47,12 @@ Depende de las opciones y permisos del programa. Revisamos primero su API, expor
 
 **¿Cuánto tarda un proyecto?**
 Depende del alcance y de las pruebas e integraciones necesarias. El plazo se acuerda después de revisar el proceso.
+
+**¿OSIX atiende a pymes de Valencia sin oficina allí?**
+Sí, en remoto desde Santiago de Compostela. La primera conversación, la revisión de una muestra de pedidos o albaranes y la construcción se hacen a distancia. Una visita se acuerda solo cuando el proyecto la necesita.
+
+**¿Qué pasa si necesito a alguien en mis instalaciones cada semana?**
+Entonces OSIX probablemente no es la opción adecuada. Sin oficina ni presencia diaria en Valencia, un equipo cercano encajará mejor cuando el trabajo exija visitas continuas.
 
 ## Nuestro límite honesto
 

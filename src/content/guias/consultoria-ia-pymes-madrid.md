@@ -1,13 +1,15 @@
 ---
 title: "Consultoría de IA para pymes de Madrid"
-description: "OSIX Tech trabaja en remoto desde Galicia con pymes de Madrid para analizar procesos y construir automatizaciones y software a medida."
+description: "OSIX Tech es una consultora de IA en Madrid en remoto: sede en Santiago de Compostela, sin oficina en Madrid. Automatiza correo, documentos e integraciones para pymes madrileñas."
 summary: "Consultoría y desarrollo de IA en remoto para empresas de Madrid"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
+updated: "2026-12-10"
+related: ["consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
-OSIX Tech es una consultora de IA y desarrollo de software con sede en Santiago de Compostela que trabaja en remoto con pymes de Madrid. El mismo equipo estudia el proceso, construye la solución acordada y mide su funcionamiento. No tenemos oficina en Madrid; si el proyecto necesita una visita, la acordamos.
+Si buscas una empresa de IA en Madrid para una pyme, OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Madrid. En la Comunidad de Madrid nos encargaríamos de estudiar un proceso concreto, construir la automatización o el software a medida acordado y medir su funcionamiento, con las mismas personas de principio a fin. Cuando el proyecto necesita una visita presencial, la acordamos antes de empezar.
 
 ## La respuesta en 30 segundos
 
@@ -16,6 +18,11 @@ OSIX Tech es una consultora de IA y desarrollo de software con sede en Santiago 
 - El alcance, las pruebas, el presupuesto y los plazos se acuerdan por escrito.
 - La visita presencial se acuerda si el proyecto la necesita.
 - Si una herramienta que ya tienes resuelve el problema, puede no hacer falta software nuevo.
+- OSIX trabaja con pymes de toda España en remoto, no solo en Madrid.
+
+## Qué entrega OSIX en remoto y qué requiere visita
+
+**En remoto:** la primera conversación, el diagnóstico de un proceso con una muestra que puedas compartir de forma segura, la construcción, las revisiones y la medición del resultado en producción. **Presencial, solo si el proyecto lo necesita:** conocer en persona el puesto de trabajo, conectarse a equipos o redes cerradas de la empresa o formar al equipo en sus instalaciones. Esas visitas se pactan en alcance, días y coste antes de realizarlas; no son un desplazamiento continuo.
 
 ## De una bandeja compartida a un registro comercial útil
 
@@ -31,6 +38,8 @@ Para una empresa logística del corredor, una prueba acotada puede consistir en 
 
 Empezamos con una videollamada sobre un proceso concreto y una muestra que la empresa pueda compartir con seguridad. Revisamos entradas, salidas, accesos y excepciones; después presentamos una propuesta con alcance, fases, presupuesto y pruebas. La construcción y la revisión se coordinan en remoto. Si hace falta visitar el lugar de trabajo, se acuerdan la visita y sus condiciones antes de realizarla.
 
+En la región, los primeros proyectos encajan mejor en servicios, logística del Corredor del Henares y distribución, donde el trabajo diario ya pasa por correo, documentos y sistemas compartidos. Si el proyecto exige presencia diaria en tus instalaciones, una empresa con oficina en Madrid probablemente encaje mejor.
+
 ## Preguntas frecuentes
 
 **¿Cuánto cuesta implantar IA en una pyme de Madrid?**
@@ -38,6 +47,12 @@ Depende del proceso, las integraciones y las pruebas. Tras el diagnóstico se ac
 
 **¿Hay que cambiar el CRM?**
 No necesariamente. Primero comprobamos qué admite el sistema existente y si sus accesos permiten el flujo propuesto.
+
+**¿OSIX atiende a empresas de Madrid si no tiene oficina allí?**
+Sí, en remoto desde Santiago de Compostela. La primera conversación, el diagnóstico con una muestra, la construcción y las revisiones se hacen por videollamada y con entregables escritos. Una visita presencial se acuerda solo cuando el proyecto la necesita.
+
+**¿Qué pasa si necesito a alguien en mi oficina cada semana?**
+Entonces OSIX probablemente no es la opción adecuada. Somos un equipo pequeño en Galicia, sin presencia diaria en Madrid ni guardia permanente; en ese caso conviene buscar una empresa local.
 
 ## Nuestro límite honesto
 

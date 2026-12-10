@@ -1,13 +1,15 @@
 ---
 title: "Software a medida para pymes de Sevilla y Andalucía"
-description: "OSIX Tech desarrolla software a medida para pymes de Sevilla y Andalucía desde Galicia, en remoto y con visitas acordadas."
+description: "OSIX Tech desarrolla software a medida para pymes de Sevilla y Andalucía en remoto: sede en Santiago de Compostela, sin oficina en Sevilla. Presupuesto y plazo por escrito."
 summary: "Desarrollo de software a medida en remoto para empresas de Andalucía"
 category: "Software a medida"
 section: "elegir-proveedor"
 published: "2026-12-03"
+updated: "2026-12-10"
+related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco"]
 ---
 
-OSIX Tech desarrolla software a medida y automatizaciones para pymes de Sevilla y Andalucía desde Santiago de Compostela. El equipo trabaja en remoto, desde el diagnóstico hasta la entrega, y acuerda visitas si el proyecto las necesita. No tiene oficina en Sevilla.
+Si buscas una empresa de software a medida en Sevilla, OSIX Tech trabaja en remoto con pymes de Andalucía desde Santiago de Compostela: no tenemos oficina en Sevilla. Nos encargaríamos de definir contigo el trabajo que la aplicación debe sustituir, construir una primera versión acotada y acordar por escrito fases, precio, plazo, propiedad del código y mantenimiento. Una visita se acuerda solo si el proyecto la necesita.
 
 ## La respuesta en 30 segundos
 
@@ -16,6 +18,11 @@ OSIX Tech desarrolla software a medida y automatizaciones para pymes de Sevilla 
 - Accesos, integraciones, pruebas y mantenimiento se acuerdan para cada encargo.
 - La consulta inicial por videollamada es gratuita.
 - La propiedad del código y las cuentas deben quedar claras en el contrato.
+- OSIX trabaja con pymes de toda Andalucía en remoto, no solo en Sevilla.
+
+## Qué entrega OSIX en remoto y qué requiere visita
+
+**En remoto:** la primera conversación, la definición de pantallas, permisos y exportaciones con la persona que conoce el proceso, la construcción, las revisiones y la entrega con documentación. **Presencial, solo si el proyecto lo necesita:** observar el trabajo en tus instalaciones, conectarse a un programa antiguo sin accesos remotos o formar al equipo en persona. Esas visitas se pactan en alcance, días y coste antes de realizarlas.
 
 ## Antes de encargar una aplicación, describe el trabajo que debe sustituir
 
@@ -31,6 +38,8 @@ Como muestra del tipo de sistemas que construye OSIX, el [caso ICIGA](/casos/ici
 
 Empezamos por videollamada y revisamos con la persona que conoce el proceso las pantallas, los datos y los accesos que realmente hacen falta. La propuesta fija las fases, pruebas, precio y plazo. La revisión del desarrollo es remota; si hace falta una visita, se pacta. Antes de contratar, aclara quién mantiene el sistema y cómo recibirás código, cuentas y documentación.
 
+En Andalucía, una primera versión encaja mejor cuando sustituye trabajo manual concreto, por ejemplo coordinar registros en hojas de cálculo o recibir documentos y señalar qué falta por revisar, antes de ampliar el alcance a toda la empresa.
+
 ## Preguntas frecuentes
 
 **¿Necesito un equipo técnico en mi empresa?**
@@ -38,6 +47,12 @@ No necesariamente. Hace falta alguien que conozca el proceso y pueda revisar lo 
 
 **¿Podéis integrar la aplicación con un programa antiguo?**
 Podemos estudiar su acceso y sus posibilidades. La viabilidad depende del programa, los permisos y la documentación disponible.
+
+**¿OSIX desarrolla software para pymes de Sevilla sin oficina allí?**
+Sí, en remoto desde Santiago de Compostela. La definición, la construcción, las revisiones y la entrega se hacen a distancia, con fases, precio, plazo y propiedad del código por escrito. Una visita se acuerda solo cuando el proyecto la necesita.
+
+**¿Qué pasa si necesito personal presencial a diario?**
+Entonces OSIX probablemente no es la opción adecuada. Somos un equipo pequeño en Galicia, sin personal presencial diario en Sevilla ni guardia garantizada.
 
 ## Nuestro límite honesto
 

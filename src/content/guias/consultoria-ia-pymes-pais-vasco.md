@@ -1,13 +1,15 @@
 ---
 title: "Consultoría de IA para pymes de Bilbao y País Vasco"
-description: "OSIX Tech estudia procesos industriales y construye automatizaciones para pymes de Bilbao y País Vasco, en remoto desde Galicia."
+description: "OSIX Tech es una consultora de IA para Bilbao y el País Vasco en remoto: sede en Santiago de Compostela, sin oficina en Bilbao. Documentos industriales y flujos comerciales."
 summary: "Consultoría de IA y software remoto para pymes del País Vasco"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
+updated: "2026-12-10"
+related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "software-medida-pymes-andalucia"]
 ---
 
-OSIX Tech ofrece consultoría de IA y software a medida a pymes de Bilbao y País Vasco desde Santiago de Compostela. Analizamos el proceso y construimos la solución acordada en remoto. Si el proyecto requiere una visita, se pacta; no tenemos oficina en Bilbao.
+Si buscas empresas de IA en Bilbao que hagan proyectos para pymes, OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Bilbao. Nos encargaríamos de estudiar tu documentación de proveedores y tus flujos comerciales, separar lectura, validación y entrega, y construir la solución acordada con alcance y pruebas por escrito. Una visita a planta se acuerda solo cuando el proyecto la necesita.
 
 ## La respuesta en 30 segundos
 
@@ -16,6 +18,11 @@ OSIX Tech ofrece consultoría de IA y software a medida a pymes de Bilbao y Paí
 - La primera conversación por videollamada es gratuita.
 - El equipo acuerda el alcance, el precio y las pruebas por escrito.
 - Los resultados de otro cliente no predicen la precisión de tus documentos.
+- OSIX trabaja con pymes de todo el País Vasco en remoto, no solo en Bilbao.
+
+## Qué entrega OSIX en remoto y qué requiere visita
+
+**En remoto:** la primera conversación, la revisión de una muestra de documentos que puedas compartir con seguridad, la definición de campos y comprobaciones contra catálogo y la construcción con revisiones. **Presencial, solo si el proyecto lo necesita:** conocer una instalación, conectarse a una red cerrada de planta o formar al equipo en sus instalaciones. Esas visitas se pactan en alcance, días y coste antes de realizarlas; no sustituyen a un equipo de planta.
 
 ## Documentos industriales: separa lectura, validación y entrega
 
@@ -31,6 +38,8 @@ En [Roydisa](/casos/roydisa-ocr-documentos-proveedores/), distribuidor industria
 
 La primera reunión es por videollamada. Revisamos una muestra que pueda compartirse con seguridad, los pasos manuales y las opciones de conexión. Una propuesta describe las fases, el presupuesto, las pruebas y el soporte acordado. El trabajo se coordina en remoto; si es preciso conocer una instalación, acordamos la visita y sus condiciones.
 
+En el País Vasco, un primer proyecto encaja mejor en fabricación de componentes y distribución industrial, donde compras y almacén ya trabajan con documentos de proveedores y referencias que conviene validar antes de entregarlas a otro sistema.
+
 ## Preguntas frecuentes
 
 **¿Los datos tienen que salir de nuestros sistemas?**
@@ -38,6 +47,12 @@ La arquitectura depende de los requisitos del proyecto. En Roydisa, el flujo pue
 
 **¿Podéis garantizar la precisión de las referencias?**
 No sin probar los documentos y definir cómo se mide la precisión. La revisión de excepciones debe diseñarse para el riesgo del proceso.
+
+**¿OSIX hace proyectos para pymes de Bilbao sin oficina allí?**
+Sí, en remoto desde Santiago de Compostela. La primera conversación, la revisión de una muestra y la construcción se hacen a distancia, con fases, presupuesto y pruebas por escrito. Una visita a planta se acuerda solo cuando el proyecto la necesita.
+
+**¿Qué pasa si necesito presencia diaria o guardia 24/7?**
+Entonces OSIX probablemente no es la opción adecuada. Sin equipo de presencia diaria en Bilbao, conviene elegir otra opción si la proximidad continua es un requisito.
 
 ## Nuestro límite honesto
 

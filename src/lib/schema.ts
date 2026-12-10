@@ -171,6 +171,34 @@ export function howTo(opts: {
   };
 }
 
+/** A Service node for a city page: the same provider as the site-wide Organization, but
+ *  scoped to one city or region, so the page reads as a provider entry for that place
+ *  instead of a generic guide. `areaServed` mirrors what the visible copy promises. */
+export function cityService(opts: {
+  path: string;
+  name: string;
+  description: string;
+  serviceType: string;
+  city: string;
+  region?: string;
+}): JsonLd {
+  const url = absolute(opts.path);
+  return {
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name: opts.name,
+    description: opts.description,
+    serviceType: opts.serviceType,
+    url,
+    provider: { '@id': ORG_ID },
+    areaServed: [
+      { '@type': 'City', name: opts.city },
+      ...(opts.region ? [{ '@type': 'AdministrativeArea', name: opts.region }] : []),
+      { '@type': 'Country', name: 'España' },
+    ],
+  };
+}
+
 /** The Dataset that describes the study behind a page. Only emit it where the page itself
  *  carries the dataset (the study guide): every variable here is shown on the page, and
  *  `includedInDataCatalog` stays unset until a real catalog exists. */
