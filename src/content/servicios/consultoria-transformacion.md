@@ -49,6 +49,7 @@ guides:
   - "automatizar-documentos-sin-perder-revision-humana"
   - "consultoras-ia-grandes-vs-especializadas-pymes"
   - "trabajar-con-consultora-ia-sin-perder-control"
+  - "como-evaluar-empresa-ia"
 ---
 
 ## Cómo implantamos IA en tu empresa

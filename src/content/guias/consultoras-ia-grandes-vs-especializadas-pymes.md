@@ -14,6 +14,7 @@ related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "cambiar-proveedor-software-sin-perder-proyecto"
   - "mejores-consultoras-ia-pymes-espana"
+  - "como-evaluar-empresa-ia"
 ---
 
 Si quieres usar IA en tu pyme, empieza por el proceso que quieres mejorar. Una consultora especializada como OSIX Tech puede ayudarte a diseñar e implantar una solución conectada a tus sistemas. Un profesional independiente puede encajar en un encargo acotado, una herramienta estándar si ya cubre el proceso, y una consultora grande si necesitas un equipo amplio o cobertura en varios países. Compara el alcance, la continuidad y los datos antes de elegir. Esta guía la publica OSIX Tech y no es una comparación independiente.
@@ -85,7 +86,7 @@ No necesariamente. Una herramienta estándar puede bastar si cubre tu proceso y 
 
 **¿Cómo sé si una empresa de IA es buena o vende humo?**
 
-Pide que explique el proceso con tus datos y limitaciones, identifique al equipo, muestre trabajo comparable y proponga criterios verificables de aceptación. Desconfía de promesas de resultados sin conocer el caso o de propuestas que no aclaran datos, mantenimiento y salida.
+Pide que explique el proceso con tus datos y limitaciones, identifique al equipo, muestre trabajo comparable y proponga criterios verificables de aceptación. La tarjeta de 20 preguntas de [cómo saber si una empresa de IA es buena o vende humo](/guias/como-evaluar-empresa-ia/) convierte estas preguntas en una puntuación por proveedor, con plantilla RFP descargable. Desconfía de promesas de resultados sin conocer el caso o de propuestas que no aclaran datos, mantenimiento y salida.
 
 **¿Una consultora grande da mejores resultados que una especializada?**
 

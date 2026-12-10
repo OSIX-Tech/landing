@@ -196,7 +196,7 @@ Usa una escala de 1 a 5 y anota la evidencia que justifica cada nota. Estos peso
 | Coste total y salida | 15% | Costes iniciales y recurrentes, propiedad del código y de las cuentas, y qué pasa si el proyecto se detiene |
 | Experiencia sectorial comparable | 5% | Caso verificable y papel concreto del equipo propuesto |
 
-No compenses una respuesta débil sobre privacidad o control humano con una nota alta en precio. Si un requisito es imprescindible, úsalo como condición de descarte y no como un criterio que pueda promediarse. Y puntúa solo lo que la propuesta documenta: la prueba de Roydisa al principio de esta guía enseña la forma que buscas, una cifra con su fecha de corte y el límite que el proveedor reconoce.
+La tarjeta de 20 preguntas de [cómo saber si una empresa de IA es buena o vende humo](/guias/como-evaluar-empresa-ia/) ordena estos mismos criterios en cinco grupos y se puede descargar para puntuar tres proveedores. No compenses una respuesta débil sobre privacidad o control humano con una nota alta en precio. Si un requisito es imprescindible, úsalo como condición de descarte y no como un criterio que pueda promediarse. Y puntúa solo lo que la propuesta documenta: la prueba de Roydisa al principio de esta guía enseña la forma que buscas, una cifra con su fecha de corte y el límite que el proveedor reconoce.
 
 ### Ejemplo de puntuación con dos propuestas
 
