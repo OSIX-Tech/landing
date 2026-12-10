@@ -116,6 +116,8 @@ La siguiente tabla sirve para comparar candidatos. Puntúa cada factor de 0 a 5.
 
 Empieza por un proceso con frecuencia, repetibilidad, valor medible y riesgo controlable altos. Si la calidad del dato o la integración puntúan bajo, no significa que el proyecto sea imposible. Significa que esas condiciones forman parte del trabajo y deben entrar en el alcance.
 
+Si quieres hacer esa puntuación con tus tareas reales, la [calculadora gratuita de qué automatizar primero](/herramientas/que-automatizar-primero/) pide volumen, minutos por caso, revisión humana, sistemas y coste del error, y ordena tus candidatos con el método explicado en la página.
+
 ## Paso 5. Elige el nivel técnico que el proceso necesita
 
 No todos los procesos necesitan IA. El nivel adecuado depende de la complejidad de las reglas, del tipo de dato y del coste de equivocarse.

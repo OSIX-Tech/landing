@@ -108,6 +108,8 @@ La experiencia de las pymes que lo hacen bien se resume en cuatro preguntas, y v
 
 El patrón inverso es igual de reconocible: proyectos que arrancan sin métrica, sin responsable y con un alcance que crece durante el camino. Esos llegan a producción y nadie sabe decir si valieron lo que costaron.
 
+Si quieres aplicar ese criterio a tus propias tareas, la [calculadora gratuita de qué automatizar primero](/herramientas/que-automatizar-primero/) puntúa cada una por horas liberables, complejidad y riesgo con tus números, y ordena cuál probar en un primer piloto. Es la misma lista, pero con tu semana delante.
+
 ## Qué NO automatizar todavía (para ahorrarte un disgusto)
 
 - **Decisiones que nadie está dispuesto a delegar.** Si no habría consenso interno en dejar que un sistema decida, no lo automatices. Automatiza el trabajo mecánico que la rodea, no la decisión.
