@@ -1,18 +1,18 @@
 ---
 title: "Cómo automatizar albaranes y facturas de proveedores sin cambiar tu ERP"
-description: "Cómo automatizar albaranes y facturas de proveedores sin cambiar de ERP: flujo OCR, datos estructurados, duplicados, excepciones, revisión humana y prueba piloto."
+description: "Si estás harto de teclear albaranes a mano: cómo dejar de copiarlos con un flujo que lee fotos y PDF, comprueba duplicados y deja el dato en tu ERP o Excel sin cambiar de programa. Roydisa: 27 s por documento, más de 30.000 documentos."
 subtitle: "Flujo OCR, datos estructurados, duplicados, excepciones, revisión humana y prueba piloto."
-summary: "Flujo OCR, datos estructurados, duplicados, excepciones, revisión humana y prueba piloto"
+summary: "Si estás harto de teclear albaranes a mano, esta guía explica cómo dejar de copiarlos: leer fotos y PDF, comprobar duplicados y dejar el dato en tu ERP o Excel sin cambiar de programa. En Roydisa: 27 s por documento y más de 30.000 documentos."
 category: "Automatización documental"
 section: "automatizar-procesos"
 published: "2026-09-30"
-updated: "2026-10-29"
+updated: "2026-12-10"
 related:
   - "automatizar-facturas-documentos-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
 ---
 
-Puedes automatizar albaranes y facturas sin cambiar el ERP: recibe fotos o PDF, extrae los campos necesarios, comprueba pedidos y duplicados, y devuelve datos estructurados al sistema actual. Envía documentos ilegibles, datos dudosos y discrepancias a revisión humana; no contabilices una excepción a ciegas.
+Si estás harto de teclear albaranes a mano, la salida no es teclear más rápido: es que un flujo lea cada foto o PDF, extraiga proveedor, referencias, cantidades e importes, compruebe duplicados y deje el dato listo en tu ERP o Excel sin cambiar de programa. OSIX Tech montó ese flujo en Roydisa, donde lleva desde marzo de 2026 con más de 30.000 documentos procesados y una mediana de 27 segundos desde la foto, sin que nadie copie las líneas a mano. Envía documentos ilegibles, datos dudosos y discrepancias a revisión humana; no contabilices una excepción a ciegas.
 
 > **Prueba en producción:** En Roydisa, el flujo que montamos en OSIX Tech procesó **más de 30.000 ficheros**; la mediana desde la foto hasta el Excel fue de **27 segundos**, y el **88 %** terminó en menos de un minuto. El **0,04 %** es un error técnico observado, no una medida de precisión del OCR por campo. [Ver el caso de Roydisa](https://osix.tech/casos/roydisa-ocr-documentos-proveedores/).
 
@@ -47,6 +47,13 @@ El OCR se queda corto cuando el flujo necesita alguna de estas condiciones:
 - Los documentos ilegibles o incompletos deben detenerse con un motivo claro.
 
 En esos casos no basta con leer. Hay que coordinar entrada, extracción, reglas, excepciones y salida. Eso es un flujo de automatización documental, no solo un lector OCR.
+
+La diferencia práctica entre una app OCR y la integración en tu ERP:
+
+- **App OCR suelta:** lee el documento y te devuelve campos o un Excel. Tú sigues llevando el resultado a contabilidad, buscando el pedido y corrigiendo lo que no cuadra. Encaja con pocos documentos y formatos estables.
+- **Integración en tu ERP o en tu Excel:** el flujo clasifica, extrae, comprueba duplicados, cruza con pedidos y precios, detiene lo dudoso con motivo y deja la salida en el formato que tu sistema importa. Es lo que se probó en Roydisa con más de 30.000 documentos: la mediana desde la foto fue de 27 segundos y nadie tuvo que volver a teclear las líneas.
+
+Si al elegir solo miras la precisión de lectura de un PDF limpio, eliges mal el criterio. La pregunta útil es si el dato llega solo hasta donde tu equipo lo necesita, sin una segunda copia manual.
 
 ## El caso de Roydisa muestra qué conviene medir
 
@@ -119,6 +126,10 @@ Un piloto razonable hace esto:
 La muestra debe parecerse al trabajo real. Un conjunto limpio de documentos de prueba puede ocultar precisamente los casos que hacen perder tiempo al equipo.
 
 ## Preguntas frecuentes
+
+### Estoy harto de teclear albaranes a mano, ¿qué solución hay?
+
+Dejar de teclearlos: un flujo que lea cada foto o PDF, extraiga proveedor, referencias, cantidades e importes, compruebe duplicados y deje el dato en tu ERP o Excel sin cambiar de programa. En Roydisa, el flujo que montó OSIX Tech lleva desde marzo de 2026 con más de 30.000 documentos procesados y una mediana de 27 segundos desde la foto. Si solo necesitas leer un PDF limpio, basta un extractor OCR; si el dato tiene que cruzar pedidos, precios y duplicados hasta tu ERP, hace falta el flujo completo.
 
 ### ¿Puedo automatizar albaranes si no quiero cambiar de ERP?
 
