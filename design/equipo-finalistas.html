@@ -119,8 +119,9 @@ small{display:block;font-size:.8125rem;color:var(--muted)}
 /* 07 diagonal */
 .diag{gap:0;padding:0 2.25rem}
 .diag>li{transform:skewX(-9deg);border-left:3px solid var(--paper)}
-.diag .unskew{position:absolute;inset:0 -40%;transform:skewX(9deg)}
-.diag .unskew .ph{position:absolute;inset:0;background-size:auto 100%;background-color:#f2f2f1}
+/* The unskewed layer only needs to reach the slanted corners: tan(9deg) x half the height on each side. */
+.diag .unskew{position:absolute;inset:0 calc(var(--h) * -.085);transform:skewX(9deg)}
+.diag .unskew .ph{position:absolute;inset:0;background-repeat:no-repeat}
 .diag .cap{transform:skewX(9deg) translateY(8px);padding:2.5rem 1.25rem 1.1rem 3rem}
 .diag>li:is(:hover,:focus) .cap{transform:skewX(9deg)}
 
