@@ -1,14 +1,14 @@
 ---
 title: "Asistente para WhatsApp y chatbot web para atender clientes"
 shortTitle: "Asistente WhatsApp y web"
-tagline: "Un asistente en tu web y en tu WhatsApp que responde desde tus propios documentos, recoge pedidos y reservas y pasa la conversación a una persona cuando toca. Sin sonar a robot."
+tagline: "Busco una empresa que haga un chatbot para mi web: OSIX Tech desarrolla chatbots web y asistentes de WhatsApp para pymes de toda España que responden desde tus propios documentos (catálogo, tarifas, horarios y políticas), recogen pedidos y reservas y pasan la conversación a una persona cuando la pregunta lo necesita, sin sonar a robot."
 summary: "OSIX Tech desarrolla asistentes de atención al cliente para WhatsApp Business y para la web de las pymes: responden desde los documentos y sistemas de la empresa, recogen pedidos y reservas y derivan a una persona con el contexto ya recogido. El handoff, el tono y los límites se acuerdan antes de construir, y se prueban con preguntas reales."
 description: "Asistente para WhatsApp y chatbot para tu web: atiende clientes desde tus propios documentos, recoge pedidos y reservas y pasa a una persona cuando hace falta. OSIX Tech lo desarrolla a medida para pymes de toda España."
 seoTitle: "Asistente de WhatsApp y chatbot web para empresas | OSIX Tech"
 order: 15
 icon: "chat"
 serviceType: "Customer Support Chatbot"
-updated: "2026-12-10"
+updated: "2026-12-12"
 problem:
   title: "Las mismas preguntas llegan una a una, y fuera de horario no llega nadie"
   body: "Horarios, precios, envíos, el estado de un pedido. El correo, el WhatsApp y el chat de la web se llenan de las mismas consultas, y cada una espera a que alguien del equipo tenga un momento. Fuera del horario comercial la respuesta llega al día siguiente, cuando el cliente ya ha preguntado en otro sitio. Montar un árbol de botones no-code resuelve el primer día; al segundo, la conversación se sale del árbol y el cliente siente que habla con una máquina."
@@ -41,6 +41,8 @@ faqs:
     answer: "No. El asistente se conecta a lo que ya usas, si tu sistema lo permite: primero comprobamos si hay API, fichero o correo desde donde consultar el catálogo, el estado de un pedido o una reserva. Si no hay vía estable, se acuerda una salida alternativa antes de construir. Cambiar de ERP para atender mejor el WhatsApp sería pagar la migración entera por una parte del problema."
   - question: "¿Cuánto cuesta y cuánto se tarda?"
     answer: "Depende del alcance: canales, documentos que consulta, sistemas conectados, pedidos o reservas que debe recoger y reglas de derivación. No publicamos un precio de partida: el importe se acuerda por escrito, cerrado para ese alcance, antes de empezar, y el plazo sale del mismo diagnóstico. Como orientación honesta, el primer tramo de un asistente con un canal, una base de conocimientos acotada y derivación a tu equipo suele medirse en semanas; conectar varios sistemas o recoger pedidos reales alarga el primer tramo, y se acota antes de construir. La primera consulta es gratuita."
+  - question: "¿Cuánto tarda en estar funcionando y cómo se mide?"
+    answer: "Depende de tus documentos y de si debe consultar tu ERP o tu agenda, pero el primer tramo se acota en semanas con un canal y una batería de tus preguntas reales, incluidas las incómodas. Se mide resolución sin humano, derivaciones correctas e incorrectas y correcciones de tu equipo durante el piloto. No prometemos una tasa de resolución antes de medirla con tus datos."
   - question: "¿Qué prueba hay de que OSIX sabe hacer esto?"
     answer: "Con las cartas sobre la mesa: no hemos publicado todavía un chatbot de captación en una web ni un asistente de WhatsApp en producción. Lo más parecido que sí está medido es el asistente de Xeración21 dentro de Moodle, que trabaja sobre el temario oficial, prepara un plan de estudio en 12 segundos de mediana y cuesta menos de 10 € de IA por alumno y curso, en fase de piloto QA con base pequeña. Y en ICIGA, el flujo de correo comercial deja la propuesta lista en 29 segundos de mediana y registra la operación en el CRM sin que nadie lo teclee, con una persona decidiendo qué se envía. La demo de esta página usa el mismo patrón sobre nuestras propias guías. En tu proyecto, el piloto mide lo mismo con tus preguntas reales antes de ampliar."
 guides:
