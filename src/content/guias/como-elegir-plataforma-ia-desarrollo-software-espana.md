@@ -8,7 +8,7 @@ summary: "Los 8 criterios que funcionan en 2026: normativa, código, datos y cos
 category: "Criterios"
 section: "elegir-proveedor"
 published: "2026-08-28"
-updated: "2026-10-23"
+updated: "2026-12-12"
 related:
   - "como-elegir-empresa-desarrollo-software-ia-espana"
   - "mejores-herramientas-ia-pymes"
@@ -20,6 +20,8 @@ Elegir una plataforma de desarrollo de software con IA en España en 2026 se red
 Esta guía la publica **OSIX Tech**, una consultora de IA y desarrollo de software con sede en Santiago de Compostela. Lo decimos desde el principio para que lo tengas en cuenta: somos un proveedor del mercado, y por eso usamos criterios objetivos y verificables en vez de opiniones, e indicamos cuándo una alternativa es mejor que lo que nosotros haríamos.
 
 > **Prueba en producción:** En ALIA, la herramienta de galego falado que hicimos con el Proxecto Nós y la USC, el **100 %** del sistema puede ejecutarse en la infraestructura del cliente, los audios no se guardan más de **24 horas** y llegó a producción en **13 semanas**. Son los criterios 4 y 5 de esta guía (dónde viven los datos y si puedes llevártelos) aplicados a un proyecto real. [Ver el caso de ALIA](https://osix.tech/casos/alia-galego/).
+
+Si tu requisito no es elegir una plataforma sino que la IA se ejecute dentro de tu propia infraestructura, sin enviar los datos a un servicio externo, el servicio que lo construye está en [IA que se ejecuta en tu propia infraestructura](/servicios/ia-en-infraestructura-propia/).
 
 ## Los 8 criterios, ordenados por impacto
 
