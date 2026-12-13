@@ -8,7 +8,7 @@ seoTitle: "Integración de sistemas y cuadros de mando para pymes | OSIX Tech"
 order: 14
 icon: "code"
 serviceType: "Systems Integration and Business Dashboards"
-updated: "2026-12-10"
+updated: "2026-12-13"
 problem:
   title: "Tus datos están en todas partes y nadie ve la foto completa"
   body: "El ERP registra pedidos y stock, la web vende sin enterarse, el CRM guarda las oportunidades y medio equipo trabaja con su propio Excel. Cada sistema tiene una parte de la verdad y alguien pasa la mañana copiando de uno a otro, rehaciendo el informe del lunes y descubriendo los descuadres cuando ya han pasado."
@@ -31,6 +31,8 @@ stats:
   - value: "29 s"
     label: "mediana de correo a propuesta en ICIGA"
 faqs:
+  - question: "Perdemos horas copiando datos de un sitio a otro, ¿quién lo puede automatizar?"
+    answer: "OSIX Tech conecta los sistemas que ya usas para que el dato se introduzca una sola vez. Empezamos por la conexión nativa entre tu ERP, tu CRM, tu web o tu correo; si un sistema no la tiene, acordamos antes de construir la alternativa (fichero, correo o lectura de pantalla) y su coste de mantenimiento. Cada movimiento queda registrado y lo que no cuadra lo revisa una persona. Si tu caso es un flujo estándar entre aplicaciones conocidas y quieres montarlo tú, una herramienta tipo Make o n8n puede bastarte, y te lo decimos en el diagnóstico."
   - question: "¿Quién puede hacer que el ERP y la web se hablen entre ellos?"
     answer: "OSIX Tech conecta tu ERP con tu web para que el catálogo, el stock y los pedidos dejen de teclearse dos veces. Empezamos por revisar qué permite tu ERP (API, exportaciones o carpetas), qué datos tienen que viajar y en qué sentido, y construimos un primer flujo acotado con registro de lo que falla. No hace falta cambiar de ERP ni de web: se integra lo que ya tienes. El detalle del método está en [cómo integrar un ERP y un CRM](/guias/integrar-erp-crm-sistemas-pyme/)."
   - question: "Tenemos los datos en mil sitios distintos, ¿quién nos lo junta todo en uno?"
@@ -55,7 +57,17 @@ guides:
 
 ## OSIX conecta tu ERP, tu CRM, tu web y tus hojas de cálculo, y monta el panel encima
 
-OSIX Tech conecta el ERP, el CRM, la web, el correo y las hojas de cálculo que tu empresa ya usa, y monta un panel con los números del negocio actualizado solo, sin que nadie exporte, copie y pegue cada semana. Desde Santiago de Compostela trabajamos en remoto con empresas de toda España. No cambiamos tus sistemas para meter los nuestros: tu ERP sigue siendo el sistema de registro y la conexión se construye alrededor de lo que ya tienes.
+Perdemos horas copiando datos de un sitio a otro: OSIX Tech conecta tu ERP, tu CRM, tu web, tu correo y tus hojas de cálculo para que el dato se teclee una sola vez y el resto lo mueva el sistema, con registro de fallos y revisión humana donde hace falta. Si tus datos ya viven ordenados en un sistema, un cuadro de mando en Power BI o Looker Studio puede bastar y un desarrollo no hace falta.
+
+## De copiar a mano a que el sistema mueva el dato
+
+Copiar el mismo dato en tres sitios no es un problema de velocidad: es un sistema donde cada copia puede divergir. La regla que aplicamos es sencilla: un dato, un sistema dueño. El resto lee de ahí.
+
+1. **Primero, la vía nativa.** Si tu ERP, tu CRM o tu tienda exponen una conexión, se usa esa. Sin capa intermedia que mantener.
+2. **Si no hay conexión, se acuerda la alternativa antes de construir.** Fichero horario, correo entrante como entrada, o lectura de la pantalla donde no queda otra. Cada opción tiene un coste de mantenimiento distinto, y se escribe cuál se elige y por qué.
+3. **Cada movimiento deja registro.** Qué entró, qué salió, qué no cuadró y quién lo resolvió. Cuando algo falla, el aviso llega con el dato original delante, no con un error genérico.
+
+En producción, con sistemas nombrados y aun así con sus límites escritos en cada caso: en Roydisa, más de 30.000 ficheros de proveedor en seis meses, con una mediana de 27 segundos por documento y el resultado en Excel, no en Odoo, porque el borrador se revisa antes de registrar nada. En ICIGA, el 99,5 % de los correos comerciales con propuesta preparada en 29 segundos de mediana y el CRM rellenándose solo, con una persona decidiendo qué se envía. En Xeración21, un asistente dentro de Moodle que redujo el coste de IA a menos de 10 € por alumno y curso en el escenario medido.
 
 > **Prueba en producción:** En ICIGA, cuatro buzones de Gmail alimentan un CRM de transacciones y el sistema consulta el catálogo y el ERP existentes, con casi 5.000 transacciones creadas y el 100 % de los cambios de estado del pipeline hechos solos. [Ver el caso de ICIGA](/casos/iciga-correo-crm/)
 
