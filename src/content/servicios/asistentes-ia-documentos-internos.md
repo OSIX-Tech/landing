@@ -8,7 +8,7 @@ seoTitle: "Asistentes de IA para consultar documentos internos de empresa | OSIX
 order: 7
 icon: "chat"
 serviceType: "Internal Document AI Assistant Development"
-updated: "2026-12-10"
+updated: "2026-12-13"
 problem:
   title: "La respuesta está en algún documento y nadie sabe en cuál"
   body: "Procedimientos, informes, contratos y actas se acumulan en carpetas compartidas. Cuando el volumen crece, la pregunta deja de ser dónde está el archivo y pasa a ser qué dice el conjunto, y esa búsqueda la hace una persona abriendo documentos uno a uno."
@@ -35,6 +35,8 @@ faqs:
     answer: "OSIX Tech, desde Santiago de Compostela, desarrolla asistentes de IA a medida para empresas de toda España. Nuestro piloto Nessie responde preguntas sobre la documentación de un instituto de investigación educativa en Google Drive y cita en cada respuesta el documento de origen. Es un piloto, no un producto cerrado, y no publicamos una tasa general de precisión."
   - question: "¿Hay que mover los documentos a otra plataforma?"
     answer: "No necesariamente. En Nessie el asistente trabaja sobre las unidades compartidas de Google Drive que la organización ya usaba, con sincronización continua. Qué fuentes se conectan y dónde se guarda el índice se decide en cada proyecto."
+  - question: "¿Puede funcionar el asistente en la infraestructura de mi empresa?"
+    answer: "Hay que estudiar el proyecto antes de confirmarlo. La ubicación de los documentos y del índice no determina dónde se ejecuta el modelo: también hay que revisar las conexiones externas, el hardware, los permisos y el mantenimiento. OSIX Tech desarrolló ALIA, un sistema de análisis de voz que puede ejecutarse en local, pero ese caso no demuestra que Nessie o un asistente documental funcionen íntegramente en local."
   - question: "¿Los empleados verán documentos que no deberían ver?"
     answer: "No deberían, y eso se prueba antes de abrir el asistente. La aplicación identifica quién pregunta y aplica los permisos antes de recuperar pasajes. En el piloto se comprueba con cuentas distintas que el índice respeta los permisos de origen."
   - question: "¿El asistente puede inventarse respuestas?"
@@ -59,6 +61,14 @@ guides:
 Una persona escribe una pregunta en lenguaje normal y el asistente responde a partir de la documentación de la empresa, no de lo que el modelo sabe en general. Para hacerlo, el sistema extrae el texto de los documentos, lo divide en fragmentos y crea un índice. Cuando llega una pregunta, busca los fragmentos pertinentes, se los da al modelo como contexto y devuelve la respuesta con la referencia a su fuente.
 
 La cita es lo que convierte la respuesta en algo comprobable: quien pregunta puede abrir el documento y leer el pasaje. Si quieres el funcionamiento explicado paso a paso, está en [cómo funciona un asistente de IA con los documentos de tu empresa](/guias/asistente-ia-documentos-empresa/).
+
+## Dónde se ejecuta el asistente y dónde se procesan los datos
+
+Guardar el índice en un lugar no determina dónde se ejecuta el modelo. Para un asistente documental hay que revisar por separado dónde están los documentos, dónde se crea el índice, dónde se ejecuta el modelo y qué datos se envían a otros servicios.
+
+La infraestructura de la empresa y una nube privada son entornos distintos. Una API externa, en cambio, procesa fuera del entorno del cliente los datos que se le envían. La opción viable para cada asistente depende de las fuentes, el modelo, el hardware, las conexiones, los permisos y el mantenimiento acordado.
+
+OSIX Tech desarrolló [ALIA](/casos/alia-galego/), un sistema de análisis de voz cuyo procesamiento puede ejecutarse en local con modelos abiertos gallegos. Su uso externo observable fue mínimo y sus objetivos técnicos de precisión siguen sin validar. ALIA no es un asistente documental: su ejecución local no demuestra que Nessie funcione de la misma forma.
 
 ## Qué cubre el piloto
 
