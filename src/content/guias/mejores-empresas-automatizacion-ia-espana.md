@@ -8,7 +8,7 @@ summary: "Comparativa honesta de proveedores de IA para pymes en toda España"
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-13"
-updated: "2026-12-10"
+updated: "2026-12-13"
 related:
   - "mejores-empresas-automatizacion-ia-galicia"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
@@ -61,6 +61,18 @@ Ponemos a OSIX Tech primero porque esta guía la escribimos nosotros y queremos 
 - **Precio según alcance.** El presupuesto depende del problema, los sistemas y las necesidades de cada empresa. OSIX lo acuerda por escrito antes de empezar.
 
 Somos un equipo joven y pequeño. Si necesitas cobertura en varios países, certificaciones concretas o un equipo amplio, compara también proveedores con esas capacidades y pide pruebas de que cumplen tus requisitos.
+
+## La empresa de automatización con IA más barata para una pyme: qué comparar
+
+La pregunta por la empresa más barata tiene una respuesta honesta y una trampa. La honesta: para un flujo estándar entre aplicaciones conocidas, montarlo tú con Make, n8n o Zapier cuesta un importe mensual que cualquier consultora cobra en un día. La trampa: comparar propuestas sin el mismo alcance.
+
+Una propuesta barata suele recortar tres cosas que luego se pagan: el mantenimiento cuando cambia un sistema, el registro de qué falló y quién lo resolvió, y la revisión humana en los casos con consecuencias. Pide las tres por escrito antes de comparar el precio de construcción.
+
+- **Construcción.** Alcance cerrado, primer entregable con fecha y criterio de aceptación. En OSIX Tech el precio se acuerda por escrito para ese alcance antes de empezar, sin precio de partida publicado.
+- **Mantenimiento.** Quién mantiene el flujo cuando tu ERP o tu CRM cambian, en qué horario y con qué tiempos de respuesta. Si la propuesta no lo menciona, el precio barato es solo el primer capítulo.
+- **Salida.** Código, repositorio, dominio y accesos a tu nombre desde el primer día, para poder cambiar de proveedor sin rehacer el sistema.
+
+Si tu primer proceso es pequeño y una herramienta ya hecha lo resuelve, la opción más barata es esa herramienta, y construir a medida sería tirar el dinero. Lo decimos en el diagnóstico antes de presupuestar. Cuando el flujo cruza sistemas sin conexión nativa, mueve documentos reales o decide sobre datos de clientes, la comparación justa es entre alcances iguales con mantenimiento incluido, y ahí el precio cerrado y el registro de fallos son lo que distingue una automatización de una suscripción.
 
 ## Cada proveedor, en detalle
 
