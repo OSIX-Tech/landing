@@ -3,7 +3,7 @@ name: "Guillermo"
 role: "Comercial"
 focus: "Empresas industriales del polígono de Silleda"
 area: "Comercial"
-order: 12
+order: 9
 photo: "../../assets/team/guillermo.jpeg"
 ---
 
