@@ -1,0 +1,262 @@
+---
+// "Ficha": one vertical strip per person. Hover or focus opens a strip: the portrait slides
+// left and a black panel comes in from the right with role, focus and team. Pure CSS, no JS.
+// Below 900px the strips turn into rows: name on the left, the panel and portrait on open.
+import { Image } from 'astro:assets';
+import { initials, type Member } from '../lib/content';
+
+interface Props {
+  team: Member[];
+}
+const { team } = Astro.props;
+---
+
+<ul class="ficha" aria-label="Equipo">
+  {
+    team.map((m) => (
+      <li tabindex="0">
+        <span class="fp">
+          {m.data.photo ? (
+            <Image
+              src={m.data.photo}
+              alt=""
+              width={480}
+              height={480}
+              widths={[320, 480, 720]}
+              sizes="(max-width: 900px) 45vw, 30rem"
+              loading="lazy"
+              decoding="async"
+              class="ph"
+            />
+          ) : (
+            <span class="ph ini" aria-hidden="true">
+              <b>{initials(m.data.name)}</b>
+            </span>
+          )}
+        </span>
+        <span class="fd">
+          <b class="nm">{m.data.name}</b>
+          <small class="rl">{m.data.role}</small>
+          <span class="kv">
+            <i>Se ocupa de</i>
+            {m.data.focus}
+          </span>
+          <span class="kv">
+            <i>Equipo</i>
+            {m.data.area}
+          </span>
+        </span>
+        <span class="vl" aria-hidden="true">{m.data.name}</span>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .ficha {
+    --open: 450ms;
+    --h: clamp(22rem, 40vw, 30rem);
+    --fd: clamp(12rem, 17vw, 15rem);
+    --ow: min(calc(var(--h) + var(--fd)), 62%);
+    display: flex;
+    height: var(--h);
+    gap: 2px;
+    list-style: none;
+    padding: 0;
+  }
+
+  .ficha > li {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    cursor: pointer;
+    outline: none;
+    transition:
+      flex-grow var(--open) var(--ease-out) 60ms,
+      flex-basis var(--open) var(--ease-out) 60ms;
+  }
+
+  .ficha > li:is(:hover, :focus) {
+    flex: 0.001 0 var(--ow);
+  }
+
+  .ficha > li:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: -2px;
+  }
+
+  /* The portrait is as wide as the strip is tall, so it shows whole when the strip opens. */
+  .fp {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: var(--h);
+    transform: translateX(-50%);
+    transition: transform var(--open) var(--ease-out) 60ms;
+  }
+
+  .ficha > li:is(:hover, :focus) .fp {
+    transform: translateX(calc(-50% - var(--fd) / 2));
+  }
+
+  .ph {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    filter: grayscale(1);
+    transition: filter var(--t) var(--ease);
+  }
+
+  .ficha > li:is(:hover, :focus) .ph {
+    filter: none;
+  }
+
+  .ini {
+    display: grid;
+    place-items: center;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--muted);
+    background: #ececeb;
+  }
+
+  .ini b {
+    transition: opacity var(--t-fast) var(--ease);
+  }
+
+  .ficha:is(:hover, :focus-within) > li:not(:hover, :focus) .ini b {
+    opacity: 0;
+  }
+
+  .fd {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: var(--fd);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.25rem;
+    background: var(--ink);
+    color: var(--paper);
+    transform: translateX(101%);
+    transition: transform var(--t) var(--ease-out);
+  }
+
+  .ficha > li:is(:hover, :focus) .fd {
+    transform: none;
+    transition-delay: 260ms;
+  }
+
+  .nm {
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .rl {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.8125rem;
+    color: var(--muted-on-ink);
+  }
+
+  .kv {
+    display: block;
+    margin-top: 0.5rem;
+    padding-top: 0.45rem;
+    border-top: 1px solid var(--line-on-ink);
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
+
+  .kv i {
+    display: block;
+    font-style: normal;
+    font-size: 0.625rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted-on-ink);
+  }
+
+  .vl {
+    position: absolute;
+    left: 50%;
+    bottom: 1rem;
+    writing-mode: vertical-rl;
+    transform: translateX(-50%) rotate(180deg);
+    font-weight: 800;
+    font-size: 0.8125rem;
+    color: var(--paper);
+    mix-blend-mode: difference;
+    white-space: nowrap;
+    transition: opacity var(--t-fast) var(--ease);
+  }
+
+  .ficha > li:is(:hover, :focus) .vl {
+    opacity: 0;
+  }
+
+  @media (max-width: 900px) {
+    .ficha {
+      flex-direction: column;
+      height: auto;
+    }
+
+    .ficha > li {
+      flex: none !important;
+      height: 4.5rem;
+      background: var(--paper);
+      transition: height var(--open) var(--ease-out) 60ms;
+    }
+
+    .ficha > li:is(:hover, :focus) {
+      height: 20rem;
+    }
+
+    .fd {
+      left: 0;
+      right: auto;
+      width: 55%;
+      transform: translateX(-101%);
+    }
+
+    .fp,
+    .ficha > li:is(:hover, :focus) .fp {
+      left: auto;
+      right: 0;
+      width: 45%;
+      transform: none;
+    }
+
+    .ph {
+      object-position: center 39%;
+    }
+
+    .vl {
+      left: 1rem;
+      bottom: 50%;
+      writing-mode: horizontal-tb;
+      transform: none;
+      translate: 0 50%;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ficha > li,
+    .fp,
+    .fd,
+    .ph,
+    .vl {
+      transition-duration: 1ms;
+      transition-delay: 0ms;
+    }
+  }
+</style>

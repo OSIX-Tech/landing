@@ -52,7 +52,7 @@ export const founders = [
   {
     id: 'diego',
     name: 'Diego Cristóbal',
-    jobTitle: 'Cofundador e ingeniero full stack móvil',
+    jobTitle: 'Cofundador e ingeniero full-stack',
     sameAs: ['https://www.linkedin.com/in/diego-cristobal-andaluz-3a5580304/', 'https://github.com/2cristo7'],
   },
 ] as const;

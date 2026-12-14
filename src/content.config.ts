@@ -162,6 +162,10 @@ const equipo = defineCollection({
     z.object({
       name: z.string(),
       role: z.string(),
+      /** "Se ocupa de": one short line for the team panel on the home. */
+      focus: z.string(),
+      /** Team the member belongs to, shown in the same panel. */
+      area: z.enum(['Dirección', 'Ingeniería', 'Comercial']),
       order: z.number().int(),
       /** Optional while a new member has no portrait yet: pages show their initials instead. */
       photo: image().optional(),

@@ -1,6 +1,8 @@
 ---
 name: "Jordi Reichelt"
 role: "Comercial"
+focus: "Gestorías de Santiago, A Estrada y Padrón"
+area: "Comercial"
 order: 9
 photo: "../../assets/team/jordi.jpeg"
 ---
