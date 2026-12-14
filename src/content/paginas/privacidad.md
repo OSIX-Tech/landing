@@ -1,7 +1,7 @@
 ---
 title: "Política de privacidad"
 description: "Cómo trata OSIX Tech Development SL los datos personales: responsable, finalidades, base legal, conservación, derechos y medidas de seguridad."
-updated: "2026-12-03"
+updated: "2026-12-10"
 ---
 
 OSIX Tech Development SL protege y garantiza el derecho fundamental a la protección de datos y se muestra especialmente comprometida con la salvaguarda de la privacidad de las personas. El tratamiento de datos se lleva a cabo de acuerdo con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales. Este tratamiento responde a los principios de licitud, lealtad, transparencia, limitación de la finalidad, minimización de los datos, exactitud, limitación del plazo de conservación, integridad, confidencialidad y responsabilidad proactiva.
@@ -14,7 +14,7 @@ OSIX Tech mantendrá un entendimiento dinámico de esta política para adaptarla
 
 **OSIX Tech Development SL**  
 - **Dirección**: Calle Santiago del Estero 2-4, 15701 Santiago de Compostela, A Coruña, España
-- **Delegado de Protección de Datos**: David Manuel Raposeiras Canabal  
+- **Delegado de Protección de Datos**: dpd@osix.tech  
 - **Contacto informal**: formulario en https://osix.tech  
 - **Contacto formal**: dpd@osix.tech
 

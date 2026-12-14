@@ -1,6 +1,8 @@
 ---
 name: "Mateo Bodenlle"
 role: "CEO y cofundador"
+focus: "Dirección y relación con clientes"
+area: "Dirección"
 order: 1
 photo: "../../assets/team/mateo.jpeg"
 linkedin: "https://www.linkedin.com/in/mateo-bodenlle-villarino/"

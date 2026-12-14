@@ -5,6 +5,7 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Icon from '../components/Icon.astro';
+import TeamFicha from '../components/TeamFicha.astro';
 import SectionHead from '../components/SectionHead.astro';
 import GuideCard from '../components/GuideCard.astro';
 import Faq from '../components/Faq.astro';
@@ -163,7 +164,7 @@ const description =
     </div>
   </section>
 
-  <!-- Team: every portrait in one row on desktop, colour on hover. -->
+  <!-- Team: one strip per person; hover or focus opens a panel with role, focus and team. -->
   <section class="band" id="about-us">
     <div class="shell">
       <SectionHead
@@ -171,19 +172,9 @@ const description =
         lead="Un equipo de ingenieros en Santiago de Compostela que diseña, construye y mantiene cada proyecto."
         link={{ href: '/nosotros/', label: 'Conocer al equipo' }}
       />
-      <ul class="team reveal-stagger">
-        {
-          team.map((m) => (
-            <li>
-              <a href={`/nosotros/#${m.id}`}>
-                <Image src={m.data.photo} alt="" width={320} height={320} widths={[240, 320, 480]} sizes="(max-width: 640px) 50vw, 15rem" loading="lazy" decoding="async" class="team-photo" />
-                <span class="team-name t-link">{m.data.name}</span>
-                <span class="team-role">{m.data.role}</span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
+      <div class="reveal">
+        <TeamFicha team={team} />
+      </div>
     </div>
   </section>
 
@@ -519,48 +510,6 @@ const description =
     gap: 2.5rem 2rem;
   }
 
-  /* ----- Team ----- */
-  .team {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(0, 1fr);
-    gap: 1.25rem;
-    list-style: none;
-    padding: 0;
-  }
-
-  .team a {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-    text-decoration: none;
-  }
-
-  .team :global(.team-photo) {
-    width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
-    margin-bottom: 0.75rem;
-    background: var(--paper);
-    filter: grayscale(1);
-    transition: filter var(--t) var(--ease);
-  }
-
-  .team a:hover :global(.team-photo) {
-    filter: none;
-  }
-
-  .team-name {
-    align-self: flex-start;
-    font-weight: 700;
-    font-size: 0.9375rem;
-  }
-
-  .team-role {
-    font-size: 0.8125rem;
-    color: var(--muted);
-  }
-
   /* ----- FAQ ----- */
   .faq-grid {
     display: grid;
@@ -608,10 +557,6 @@ const description =
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .team {
-      grid-auto-flow: row;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
 
     .faq-grid {
       grid-template-columns: 1fr;
@@ -633,9 +578,5 @@ const description =
     }
 
 
-    .team {
-      grid-auto-flow: row;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
   }
 </style>

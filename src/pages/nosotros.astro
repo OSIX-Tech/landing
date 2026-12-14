@@ -4,7 +4,7 @@ import { Image } from 'astro:assets';
 import DocLayout from '../layouts/DocLayout.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { getTeam } from '../lib/content';
+import { getTeam, initials } from '../lib/content';
 import { personId, webPage } from '../lib/schema';
 import { org, ORG_ID, founderIds } from '../site';
 
@@ -42,20 +42,28 @@ const restOfTeam = team.filter((m) => !(founderIds as readonly string[]).include
         {
           team.map((m) => (
             <li class="member" id={m.id}>
-              <Image src={m.data.photo} alt={m.data.name} width={320} height={320} widths={[240, 320, 480]} sizes="(max-width: 640px) 50vw, 240px" class="photo" />
+              {m.data.photo ? (
+                <Image src={m.data.photo} alt={m.data.name} width={320} height={320} widths={[240, 320, 480]} sizes="(max-width: 640px) 50vw, 240px" class="photo" />
+              ) : (
+                <span class="photo initials" aria-hidden="true">{initials(m.data.name)}</span>
+              )}
               <h3>{m.data.name}</h3>
               <p class="role">{m.data.role}</p>
               <p class="bio">{m.body?.trim()}</p>
-              <p class="links">
-                <a href={m.data.linkedin} rel="noopener">
-                  <Icon name="linkedin" size={15} label={`LinkedIn de ${m.data.name}`} />
-                </a>
-                {m.data.github && (
-                  <a href={m.data.github} rel="noopener">
-                    <Icon name="github" size={15} label={`GitHub de ${m.data.name}`} />
-                  </a>
-                )}
-              </p>
+              {(m.data.linkedin || m.data.github) && (
+                <p class="links">
+                  {m.data.linkedin && (
+                    <a href={m.data.linkedin} rel="noopener">
+                      <Icon name="linkedin" size={15} label={`LinkedIn de ${m.data.name}`} />
+                    </a>
+                  )}
+                  {m.data.github && (
+                    <a href={m.data.github} rel="noopener">
+                      <Icon name="github" size={15} label={`GitHub de ${m.data.name}`} />
+                    </a>
+                  )}
+                </p>
+              )}
             </li>
           ))
         }
@@ -149,6 +157,18 @@ const restOfTeam = team.filter((m) => !(founderIds as readonly string[]).include
     object-fit: cover;
     filter: grayscale(1);
     transition: filter 0.4s ease;
+  }
+
+  .initials {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    aspect-ratio: 1;
+    font-weight: 800;
+    font-size: 2.5rem;
+    letter-spacing: -0.02em;
+    color: var(--muted);
+    background: var(--surface);
   }
 
   .member:hover :global(.photo) {

@@ -1,7 +1,9 @@
 ---
 name: "Marcos Álvarez"
 role: "Ingeniero de IA"
-order: 7
+focus: "Proyectos de IA de principio a fin"
+area: "Ingeniería"
+order: 3
 photo: "../../assets/team/marcos.jpeg"
 linkedin: "https://www.linkedin.com/in/marcos-%C3%A1lvarez-a20706304/"
 ---

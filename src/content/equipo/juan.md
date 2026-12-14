@@ -1,7 +1,9 @@
 ---
 name: "Juan Freire"
 role: "Ingeniero Backend"
-order: 2
+focus: "APIs, bases de datos y escalado"
+area: "Ingeniería"
+order: 5
 photo: "../../assets/team/juan.jpeg"
 linkedin: "https://www.linkedin.com/in/juan-freire-alvarez/"
 github: "https://github.com/SrFreiRe"
