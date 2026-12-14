@@ -161,12 +161,12 @@ const { team } = Astro.props;
     background: var(--ink);
     color: var(--paper);
     transform: translateX(101%);
-    transition: transform var(--t) var(--ease-out);
+    /* Same duration, curve and delay as the strip, so it all opens in one movement. */
+    transition: transform var(--open) var(--ease-out) 60ms;
   }
 
   .ficha > li:is(:hover, :focus) .fd {
     transform: none;
-    transition-delay: 260ms;
   }
 
   .nm {
