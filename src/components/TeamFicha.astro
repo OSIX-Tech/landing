@@ -116,6 +116,21 @@ const { team } = Astro.props;
     filter: none;
   }
 
+  /* Dark gradient behind the vertical name so it reads on any photo. */
+  .ficha > li::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 60%;
+    background: linear-gradient(to top, rgb(0 0 0 / 0.72), transparent);
+    pointer-events: none;
+    transition: opacity var(--t-fast) var(--ease);
+  }
+
+  .ficha > li:is(:hover, :focus)::after {
+    opacity: 0;
+  }
+
   .ini {
     display: grid;
     place-items: center;
@@ -194,8 +209,8 @@ const { team } = Astro.props;
     transform: translateX(-50%) rotate(180deg);
     font-weight: 800;
     font-size: 0.8125rem;
-    color: var(--paper);
-    mix-blend-mode: difference;
+    z-index: 1;
+    color: #fff;
     white-space: nowrap;
     transition: opacity var(--t-fast) var(--ease);
   }
@@ -240,7 +255,12 @@ const { team } = Astro.props;
       object-position: center 39%;
     }
 
+    .ficha > li::after {
+      display: none;
+    }
+
     .vl {
+      color: var(--ink);
       left: 1rem;
       bottom: 50%;
       writing-mode: horizontal-tb;
