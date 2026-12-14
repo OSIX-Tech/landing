@@ -8,7 +8,7 @@ seoTitle: "Automatización de documentos técnicos y presupuestos desde planos |
 order: 19
 icon: "scan"
 serviceType: "Technical Document Review and Drawing Takeoff Automation"
-updated: "2026-12-10"
+updated: "2026-12-14"
 problem:
   title: "La revisión técnica se hace documento a documento, y el presupuesto se reconstruye desde el plano"
   body: "Cada expediente llega con planos, pliegos, especificaciones y normas en PDF y en formatos de CAD distintos. Alguien lee cada documento, comprueba si cumple la norma que aplica, busca contradicciones entre versiones y, para presupuestar, vuelve a medir cantidades en el plano y a pasarlas a mano a la hoja de cálculo. El trabajo es de ingeniero, pero gran parte es localizar, comparar y copiar: lo que un sistema puede preparar y una persona debe validar."
@@ -33,6 +33,8 @@ faqs:
     answer: "Sí, la parte de localizar, comparar y preparar. El sistema puede leer planos, PDF, pliegos y especificaciones, comprobarlos contra las reglas y normas que acordéis por escrito, controlar versiones y contradicciones, y dejar cada hallazgo ligado a su documento y página de origen. Lo que no debe automatizarse es la conclusión: si un documento cumple, si una contradicción se resuelve a favor de un criterio u otro y si el expediente se firma son decisiones de una persona responsable. OSIX Tech construye ese flujo a medida para ingenierías de Galicia y del resto de España, y lo mide en un piloto con vuestros propios documentos antes de ampliarlo."
   - question: "¿Quién hace software para calcular presupuestos a partir de planos?"
     answer: "En España lo hacen, sobre todo, productos de medición y presupuestos ya hechos para arquitectura y construcción, como CYPE, que generan planos y mediciones desde modelos BIM y bases de costes con precios de mercado. OSIX Tech no vende un producto de ese tipo: construye a medida el tramo que el producto no cubre, extraer las cantidades y los datos de planos y documentos que ya tenéis y calcular el presupuesto con vuestra propia base de costes, vuestras tarifas y vuestros rendimientos, con cada partida trazada hasta su fuente. Si vuestro trabajo es medición BIM estándar con precios de mercado, empieza por un producto como CYPE; lo a medida compensa cuando el precio depende de datos propios que ningún catálogo trae."
+  - question: "¿Podéis entregar el presupuesto en BC3 a partir de planos en PDF o DWG?"
+    answer: "Depende del flujo que acordemos. Si tu equipo trabaja en BC3 (FIEBDC-3), el sistema puede entregar las cantidades extraídas del plano por partida, listas para ese formato, calculadas con tu base de costes y con cada cantidad trazada a su plano y zona de origen. Si el proyecto ya está modelado en BIM con una base de precios de mercado, un programa como CYPE Arquímedes o Presto suele ser la vía directa. La decisión se toma sobre un expediente real: se mide lo que tu flujo actual produce a mano y se compara qué parte sale en BC3 sin volver a teclearla, y qué partidas afectadas por una revisión del plano se recalculan y cuáles se detienen para revisión."
   - question: "¿En qué se diferencia de CYPE, Presto o una herramienta de takeoff ya hecha?"
     answer: "Esas herramientas resuelven la medición y el presupuesto cuando el proyecto ya está modelado en su entorno y los precios salen de una base de costes de mercado. OSIX Tech trabaja sobre lo que la ingeniería ya tiene a mano: planos y PDF recibidos del cliente, exportaciones de CAD y documentos de texto, y los convierte en datos comprobables integrados con vuestra base de costes. La pregunta útil antes de decidir es qué seguiría haciéndose a mano después de instalar el producto: si la respuesta es leer documentos heterogéneos, resolver contradicciones entre versiones o aplicar tarifas propias, ese tramo es el que se construye a medida."
   - question: "¿Qué documentos técnicos puede leer el sistema?"
@@ -111,6 +113,16 @@ La decisión útil es otra: ¿qué paso seguiría haciéndose a mano después de
 - **Encaja un sistema a medida** cuando los documentos llegan heterogéneos (el plano del cliente en PDF, el DWG de otro estudio, el pliego con anexos contradictorios), cuando el precio depende de vuestras tarifas, rendimientos y acuerdos con proveedores, o cuando el presupuesto debe salir en el formato y con las reglas de vuestra casa y no con las del catálogo.
 
 Entre ambos hay una capa intermedia que también es honesta: usar el producto para medir y presupuestar, y construir a medida solo la entrada y la salida, es decir, leer lo que el producto no lee y entregar lo que vuestro proceso necesita en el formato que ya usa. Por eso la primera conversación no es sobre el sistema, sino sobre ese paso manual concreto.
+
+## Si tu trabajo es obra: BC3, BIM y partidas presupuestarias
+
+La respuesta anterior describe cómo se pasa del plano a una tabla de mediciones revisable. Si además trabajas en edificación u obra civil, el destino de esa tabla no es una hoja de cálculo suelta: es el presupuesto de obra en BC3 (FIEBDC-3), con capítulos, partidas, mediciones y precios que luego se certifican. Este es el criterio para decidir si conviene un producto ya hecho, un sistema a medida o ambos:
+
+- **Formato de salida.** Si tu equipo trabaja en BC3, la pregunta no es si el sistema «saca mediciones», sino si entrega cantidades por partida listas para ese formato, sin que nadie las vuelva a teclear. Un flujo a medida puede escribir ese archivo con las cantidades extraídas del plano y los precios de tu base de costes, partida a partida.
+- **Origen de los precios.** CYPE Arquímedes, Presto y herramientas similares presupuestan con bases de precios de mercado y flujos BIM ya modelados (IFC, Revit). Eso encaja cuando el proyecto ya está modelado en ese entorno. Cuando el precio depende de tus tarifas, rendimientos y márgenes propios, y los planos llegan en PDF o DWG sin modelo BIM detrás, un producto cerrado no tiene de dónde tomar tu precio: hay que construir la extracción sobre tus documentos y calcular con tu base.
+- **Certificaciones y cambios de plano.** Cuando llega una revisión del plano, las cantidades afectadas se recalculan y las partidas cuyo precio no se puede rehacer se detienen para revisión. Cada partida conserva cantidad, precio unitario aplicado y fuente, para que una certificación se pueda defender sin rehacer el presupuesto entero.
+
+Si tu caso es medición BIM estándar con precios de mercado, un producto como CYPE o Presto es la respuesta directa. Lo a medida compensa cuando el plano llega sin modelo, el precio es el tuyo y la salida debe ser BC3 revisable por tu equipo.
 
 ## Lo que este servicio no hace
 
