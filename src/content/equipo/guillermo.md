@@ -1,5 +1,5 @@
 ---
-name: "Guillermo"
+name: "Guillermo Martínez"
 role: "Comercial"
 focus: "Empresas industriales del polígono de Silleda"
 area: "Comercial"
