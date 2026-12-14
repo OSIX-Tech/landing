@@ -3,7 +3,7 @@ name: "Álvaro Schwiedop"
 role: "Comercial"
 focus: "Sector del mar y la alimentación"
 area: "Comercial"
-order: 7
+order: 6
 photo: "../../assets/team/alvaro.jpeg"
 ---
 

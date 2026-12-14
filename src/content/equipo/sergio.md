@@ -3,7 +3,7 @@ name: "Sergio Sande"
 role: "Comercial"
 focus: "Gestorías, asesorías y despachos de Galicia"
 area: "Comercial"
-order: 6
+order: 7
 photo: "../../assets/team/sergio.jpeg"
 ---
 
