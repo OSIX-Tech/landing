@@ -8,6 +8,7 @@ summary: "Un modelo propio que tacha datos personales en documentos jurídicos e
 category: "Anonimización de documentos"
 section: "software-y-contratos"
 published: "2026-12-13"
+updated: "2026-12-14"
 author: "guti"
 related:
   - "ia-proteccion-datos-pymes"
@@ -60,29 +61,25 @@ Lo probamos con 597 sentencias y resoluciones reales, 1.258 documentos de una fu
 
 Lo comparamos con seis sistemas abiertos de detección de datos personales y a cada uno le añadimos nuestras mismas reglas. Contamos un documento como bueno solo si quedan tapados todos sus identificadores: con un apellido a la vista, cuenta como fallo.
 
-| Prueba | OSIX | Mejor sistema abierto |
-|---|---|---|
-| Documentos jurídicos reales (597) | **99,3 %** | 91,1 % |
-| Fuente jurídica que no usamos para entrenar (1.258) | **98,8 %** | 95,3 % |
-| Documentos laborales de despacho (1.495) | **99,5 %** | 45,0 % |
-| Textos de atención al cliente, ai4privacy (2.000) | **99,7 %** | 96,4 % |
+- **Documentos jurídicos reales (597):** OSIX **99,3 %** de documentos sin ningún identificador a la vista, frente al 91,1 % del mejor sistema abierto.
+- **Fuente jurídica que no usamos para entrenar (1.258):** OSIX **98,8 %**, frente al 95,3 %.
+- **Documentos laborales de despacho (1.495):** OSIX **99,5 %**, frente al 45,0 %.
+- **Textos de atención al cliente, ai4privacy (2.000):** OSIX tapó el **99,7 %** de los identificadores, frente al 96,4 %.
 
-Las tres primeras filas dan el porcentaje de documentos sin ningún nombre, DNI o NIE, número de la Seguridad Social, IBAN, teléfono, correo, dirección, matrícula ni CIF a la vista. La cuarta da el porcentaje de identificadores tapados.
+En las tres primeras pruebas contamos un documento como bueno solo si no queda a la vista ningún nombre, DNI o NIE, número de la Seguridad Social, IBAN, teléfono, correo, dirección, matrícula ni CIF; la cuarta mide el porcentaje de identificadores tapados.
 
 En los documentos laborales, que son los que maneja una asesoría, el desglose por tipo de dato es este:
 
-| Dato | Cuántos había | Tapados |
-|---|---|---|
-| Nombres de persona | 8.874 | 99,9 % |
-| Correos | 1.588 | 100 % |
-| Direcciones | 1.596 | 100 % |
-| DNI y NIE | 1.278 | 100 % |
-| Teléfonos | 959 | 100 % |
-| CIF | 826 | 100 % |
-| Números de la Seguridad Social | 465 | 100 % |
-| IBAN | 292 | 100 % |
+- **Nombres de persona:** 8.874 en los documentos; tapados el 99,9 %.
+- **Correos:** 1.588; tapados el 100 %.
+- **Direcciones:** 1.596; tapadas el 100 %.
+- **DNI y NIE:** 1.278; tapados el 100 %.
+- **Teléfonos:** 959; tapados el 100 %.
+- **CIF:** 826; tapados el 100 %.
+- **Números de la Seguridad Social:** 465; tapados el 100 %.
+- **IBAN:** 292; tapados el 100 %.
 
-La cuarta prueba de la primera tabla es pública y de otro tipo de texto, mensajes de atención al cliente, que el modelo no vio al entrenar. Tapó el 99,7 % de los identificadores y los 508 apellidos.
+La prueba de ai4privacy es pública y de otro tipo de texto, mensajes de atención al cliente, que el modelo no vio al entrenar. Tapó el 99,7 % de los identificadores y los 508 apellidos.
 
 También lo pasamos por 81 historias clínicas de una prueba pública anotada por personas. Tachó los 325 nombres de pacientes y de personal sanitario, los 79 correos y los 9 teléfonos.
 
@@ -123,6 +120,10 @@ No. Tachar nombres y números suele ser seudonimizar: con contexto suficiente to
 **¿Se puede usar ya?**
 
 Buscamos despachos y asesorías con los que probarlo. Lo ejecutamos sobre una muestra de tus documentos y te enseñamos el resultado.
+
+## Nuestro límite honesto
+
+Tachar nombres y números suele ser seudonimizar, no anonimizar: con contexto suficiente todavía puede saberse de quién se habla, así que si el documento queda anónimo depende también de lo que cuenta y hay que valorarlo en cada caso. Ninguna cifra de esta guía vale sin revisión humana: en las sentencias reales, 4 de 597 documentos salieron con algún identificador a la vista. Y los documentos laborales los generamos nosotros, igual que parte del entrenamiento, así que son las cifras más favorables; por eso la comparación con los seis sistemas abiertos se hizo con el mismo código para todos y la prueba pública de ai4privacy usa textos que el modelo no vio al entrenar.
 
 ## Cómo se elaboró esta guía
 
