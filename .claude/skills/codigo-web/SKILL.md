@@ -65,6 +65,7 @@ The home and the tools under `/herramientas/` may run scripts. These rules come 
 ## 7. CSS and code
 
 - Avoid building modifier classes from data (`cc-${type}`) when element classes share the same prefix. Why: the cover's `cc-graph` modifier collided with the inner `cc-graph` SVG class and shrank three covers. Put style variants in a data attribute such as `data-style={type}`.
+- Keep `.t-link` inline. Never put it straight in a flex or grid container, and never let a rule such as `.doc-toc a { display: block }` reach it: wrap it in a plain `<span>` that is the flex item. Why: a flex item is a block, so the underline ran across the whole title column and only under the last line (home services, «Ver en Markdown»). A title that can wrap needs a line height of about 1.3 so the first line's underline clears the second line's ascenders.
 - List every transition property explicitly, and never write `transition: all`. Follow the visual constraints in `AGENTS.md`: no shadows, no scaling on hover, and black, white, and greys only.
 
 ## 8. Verify
