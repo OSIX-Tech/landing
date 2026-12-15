@@ -25,6 +25,8 @@ metrics:
     label: "de las consultas fueron conversaciones"
     note: "varios turnos afinando la pregunta"
 metricsNote: "Todo el equipo con acceso lo usó y el 92 % volvió en días distintos. Más de la mitad de las consultas fueron conversaciones de varios turnos, con cada respuesta citando el documento de origen."
+coverStyle:
+  type: "graph"
 ---
 
 ## Un corpus de investigación repartido en unidades compartidas

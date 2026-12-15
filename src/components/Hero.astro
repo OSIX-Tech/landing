@@ -85,12 +85,12 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
       });
       // 0 → 1 is the scroll through the hero. The mark comes apart over the first half and
       // steps back; the words rise through it; the subtitle and buttons follow.
-      // The words start hidden by CSS (translateY(110%)); GSAP reads that as a pixel `y`, so
+      // The words start hidden by CSS (translateY(135%)); GSAP reads that as a pixel `y`, so
       // the tween sets y: 0 explicitly and drives yPercent, or the words would stay offscreen.
       tl.to(hero.querySelector('.hint'), { opacity: 0, duration: 0.08 }, 0)
         .to({ p: 0 }, { p: 1, duration: 0.55, onUpdate() { progress = this.targets()[0].p; logo?.explode(progress); } }, 0)
         .to(stage, { scale: 1.18, opacity: 0.18, duration: 0.7, ease: 'power1.in' }, 0.05)
-        .fromTo(words, { yPercent: 110, y: 0 }, { yPercent: 0, y: 0, duration: 0.3, stagger: 0.06, ease: 'power2.out' }, 0.3)
+        .fromTo(words, { yPercent: 135, y: 0 }, { yPercent: 0, y: 0, duration: 0.3, stagger: 0.06, ease: 'power2.out' }, 0.3)
         .fromTo(hero.querySelector('.subtitle'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.6)
         .fromTo(hero.querySelector('.proof'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.65)
         .fromTo(hero.querySelector('.actions'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2 }, 0.7);
@@ -189,11 +189,14 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
     line-height: 0.95;
   }
 
+  /* Each line clips its words while they rise. The clip box reaches below the baseline
+     far enough for the descenders (p, y) and a little past the sides for the tight
+     tracking, then gives the space back with negative margins so the layout is unchanged. */
   .line {
     display: block;
     overflow: hidden;
-    padding-bottom: 0.08em;
-    margin-bottom: -0.08em;
+    padding: 0 0.06em 0.22em;
+    margin: 0 -0.06em -0.22em;
   }
 
   .w {
@@ -276,8 +279,9 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
     opacity: 0;
   }
 
+  /* Far enough down to sit wholly inside the clip box's padding, out of sight. */
   .is-scrolly .w {
-    transform: translateY(110%);
+    transform: translateY(135%);
   }
 
   .is-scrolly .hint {

@@ -119,12 +119,20 @@ const generatedCovers = import.meta.glob<ImageMetadata>('/src/assets/figures/*/*
   import: 'default',
 });
 
+/** The hash scripts/figures.mjs stamps next to each cover. In dev the image URL carries no
+ *  content hash and is cached for a year, so a redrawn cover would keep showing the old one;
+ *  the stamp goes into the URL to change it. The build already hashes file names. */
+const coverStamps = import.meta.env.DEV
+  ? import.meta.glob<string>('/src/assets/figures/*/*/cover.hash', { eager: true, query: '?raw', import: 'default' })
+  : {};
+
 export function coverOf(collection: 'guias' | 'casos', entry: Guide | Case): ImageMetadata {
   if (entry.data.cover) return entry.data.cover;
   const file = `/src/assets/figures/${collection}/${entry.id}/cover.png`;
   const cover = generatedCovers[file];
   if (!cover) throw new Error(`Falta la portada generada ${file}. Ejecuta "pnpm figures" (pnpm dev y pnpm build lo hacen solos).`);
-  return cover;
+  const stamp = coverStamps[file.replace(/\.png$/, '.hash')];
+  return stamp ? { ...cover, src: `${cover.src}${cover.src.includes('?') ? '&' : '?'}v=${stamp.slice(0, 10)}` } : cover;
 }
 
 /** Figure ids referenced from a body as ![alt](../../assets/figures/<collection>/<slug>/<id>.png). */

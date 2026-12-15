@@ -43,6 +43,13 @@ figures:
         display: "15 %"
 relatedGuides:
   - "automatizar-albaranes-facturas-proveedores-erp"
+coverStyle:
+  type: "flow"
+  metric: 2
+  steps:
+    - { label: "Foto", icon: "camera" }
+    - { label: "Lectura", icon: "scan" }
+    - { label: "Excel", icon: "sheet" }
 ---
 
 ## El problema no era leer un documento, sino convertir miles en datos utilizables

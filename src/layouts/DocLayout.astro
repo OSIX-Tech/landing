@@ -27,7 +27,8 @@ interface Props {
   readingMinutes?: number;
   headings?: Heading[];
   sidebar?: { title: string; href: string; groups: SidebarGroup[] };
-  /** Cover shown under the header; also the card image and the social preview. */
+  /** Cover shown under the header; also the card image and the social preview. A page can
+   *  pass its own markup in the "cover" slot instead (cases: the animated cover). */
   cover?: ImageMetadata;
   coverAlt?: string;
   coverCaption?: string;
@@ -152,8 +153,9 @@ const hasToc = toc.length >= 3;
         }
       </header>
 
+      {Astro.slots.has('cover') && <slot name="cover" />}
       {
-        cover && (
+        !Astro.slots.has('cover') && cover && (
           <figure class="doc-cover">
             <Image
               src={cover}

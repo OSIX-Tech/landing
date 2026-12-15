@@ -243,9 +243,12 @@ a.t-link:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
+  gap: 0.625rem;
   min-height: 2.875rem;
-  padding: 0.7rem 1.5rem;
+  /* --pad-x on the text side, --pad-icon on the side of a trailing icon. */
+  --pad-x: 1.5rem;
+  --pad-icon: 1.25rem;
+  padding: 0.7rem var(--pad-x);
   border: 2px solid var(--ink);
   font-size: 0.8125rem;
   font-weight: 700;
@@ -290,16 +293,24 @@ a.t-link:focus-visible {
   color: var(--paper);
 }
 
+/* A trailing icon is lighter than a letter, so the side it sits on gets less padding
+   than the text side: equal numbers would look heavier on the right. The arrow's box is
+   the glyph itself (Icon.astro), so these numbers are what the eye measures. */
+.btn:has(> .icon:last-child) {
+  padding-right: var(--pad-icon);
+}
+
 .btn .arrow,
 .link-arrow .arrow,
 .card .arrow {
+  flex-shrink: 0;
   transition: transform var(--t) var(--ease);
 }
 
 .btn:hover .arrow,
 .link-arrow:hover .arrow,
 .card:hover .arrow {
-  transform: translateX(4px);
+  transform: translateX(3px);
 }
 
 .link-arrow {
@@ -311,6 +322,108 @@ a.t-link:focus-visible {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
+}
+
+/* ---------- Icon hover ----------
+   Every icon inside something clickable animates on hover, and only its parts move:
+   the icon box stays where it is. Add `.icon-hover` to the link or button and give the
+   moving parts an `i-*` class in Icon.astro. Spreads and turns are transitions (they undo
+   on leave); lines that redraw are a one-shot animation on enter. */
+.icon [class^='i-'] {
+  transform-box: fill-box;
+  transition:
+    transform var(--t) var(--ease),
+    opacity var(--t) var(--ease);
+}
+
+.icon .i-needle {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+.icon .i-flap {
+  transform-origin: 50% 0;
+}
+
+.icon .i-line {
+  transform-origin: 0 50%;
+}
+
+.icon .i-ray {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .icon-hover:is(:hover, :focus-visible) .i-l {
+    transform: translateX(-2px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-r {
+    transform: translateX(2px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-needle {
+    transform: rotate(90deg);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-flap {
+    transform: scaleY(-1);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-ray {
+    opacity: 1;
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-key {
+    transform: translateY(1.5px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-plus {
+    transform: rotate(90deg);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-tl {
+    transform: translate(-1px, -1px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-tr {
+    transform: translate(1px, -1px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-br {
+    transform: translate(1px, 1px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-bl {
+    transform: translate(-1px, 1px);
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-line {
+    animation: icon-draw 0.4s var(--ease) both;
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-d1 {
+    animation-delay: 80ms;
+  }
+
+  .icon-hover:is(:hover, :focus-visible) .i-d2 {
+    animation-delay: 160ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon .i-ray {
+    display: none;
+  }
+}
+
+@keyframes icon-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
 /* ---------- Cards (guides and cases) ----------
@@ -390,6 +503,9 @@ a.t-link:focus-visible {
   font-size: 1.0625rem;
   line-height: 1.75;
   color: #1f1f1f;
+  /* Bare URLs in source lists are one long word: let them break instead of pushing the
+     page sideways on mobile. break-word leaves table and grid sizing alone. */
+  overflow-wrap: break-word;
 }
 
 .prose > * + * {

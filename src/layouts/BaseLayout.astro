@@ -109,6 +109,25 @@ const speculation = {
          inline, no dependencies; reading pages still ship no bundled JavaScript. -->
     <script is:inline>
       (function () {
+        // "Ver 5 más" (details[data-more]) hides its button once open, which would drop
+        // keyboard focus on the page: hand it to the first new link. Keyboard only (click
+        // detail 0), so neither a mouse click nor find-in-page moves focus.
+        var asked = null;
+        document.addEventListener('click', function (e) {
+          var s = e.target.closest && e.target.closest('details[data-more] > summary');
+          asked = s && e.detail === 0 ? s.parentElement : null;
+        });
+        document.addEventListener(
+          'toggle',
+          function (e) {
+            var d = e.target;
+            if (d !== asked || !d.open) return;
+            asked = null;
+            var a = d.querySelector(':scope > summary + * a');
+            if (a) a.focus({ preventScroll: true });
+          },
+          true,
+        );
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         document.addEventListener('click', function (e) {
           var s = e.target.closest('summary');

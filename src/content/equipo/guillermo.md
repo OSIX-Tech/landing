@@ -1,7 +1,7 @@
 ---
 name: "Guillermo Martínez"
 role: "Comercial"
-focus: "Empresas industriales del polígono de Silleda"
+focus: "Empresas industriales"
 area: "Comercial"
 order: 10
 photo: "../../assets/team/guillermo.jpeg"

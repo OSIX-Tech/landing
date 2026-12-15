@@ -18,7 +18,8 @@ const menus: Menu[] = [
     label: 'Servicios',
     href: '/servicios/',
     all: 'Todos los servicios',
-    items: services.map((s) => ({ href: `/servicios/${s.id}/`, title: s.data.shortTitle ?? s.data.title, text: s.data.tagline })),
+    // Titles only: with a tagline under each, the 22 services ran past the bottom of the screen.
+    items: services.map((s) => ({ href: `/servicios/${s.id}/`, title: s.data.shortTitle ?? s.data.title })),
   },
   {
     key: 'casos',
@@ -54,7 +55,7 @@ const current = (key: string) => (section === key ? 'page' : undefined);
               <a href={m.href} class="nav-link" aria-current={current(m.key)}>
                 {m.label} <Icon name="chevron" size={14} class="chev" />
               </a>
-              <div class="menu">
+              <div class={`menu menu-${m.key}`}>
                 <ul class="menu-list">
                   {m.items.map((i) => (
                     <li>
@@ -239,6 +240,32 @@ const current = (key: string) => (section === key ? 'page' : undefined);
     padding: 0;
   }
 
+  /* Services: 22 titles in two columns, so the whole list fits under the header. */
+  .menu-servicios {
+    width: 38rem;
+  }
+
+  .menu-servicios .menu-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .menu-servicios .menu-item {
+    align-items: center;
+    padding-block: 0.6rem;
+  }
+
+  .menu-servicios .menu-item :global(.arrow) {
+    margin-top: 0;
+  }
+
+  /* Narrow desktops: the menu opens from the Servicios link and would cross the right edge. */
+  @media (max-width: 1100px) {
+    .menu-servicios {
+      width: 32rem;
+    }
+  }
+
   .menu-item {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -277,7 +304,7 @@ const current = (key: string) => (section === key ? 'page' : undefined);
   }
 
   .menu-item :global(.arrow) {
-    margin-top: 0.2rem;
+    margin-top: 0.525rem;
     color: var(--muted);
     transition:
       transform var(--t) var(--ease),
@@ -285,7 +312,7 @@ const current = (key: string) => (section === key ? 'page' : undefined);
   }
 
   .menu-item:hover :global(.arrow) {
-    transform: translateX(4px);
+    transform: translateX(3px);
     color: var(--ink);
   }
 
@@ -301,7 +328,9 @@ const current = (key: string) => (section === key ? 'page' : undefined);
 
   .nav-cta {
     min-height: 2.5rem;
-    padding: 0.5rem 1.15rem;
+    --pad-x: 1.15rem;
+    --pad-icon: 0.95rem;
+    padding-block: 0.5rem;
   }
 
   /* Mobile */
@@ -387,7 +416,17 @@ const current = (key: string) => (section === key ? 'page' : undefined);
     font-size: 1rem;
     font-weight: 500;
     color: var(--ink);
-    text-decoration: none;
+    /* Underlined so the items read as links on touch screens, where there is no hover. */
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.28em;
+    text-decoration-color: rgba(0, 0, 0, 0.35);
+    transition: text-decoration-color var(--t-fast) var(--ease);
+  }
+
+  .mobile-group a:hover,
+  .mobile-group a:focus-visible {
+    text-decoration-color: var(--ink);
   }
 
   .mobile-all {

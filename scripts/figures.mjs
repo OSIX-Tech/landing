@@ -13,11 +13,12 @@ import crypto from 'node:crypto';
 import satori from 'satori';
 import sharp from 'sharp';
 import { parse } from 'yaml';
+import { caseCoverTree } from './cover-png.mjs';
 
 const ROOT = path.resolve();
 const OUT = path.join(ROOT, 'src/assets/figures');
 const FONT_DIR = path.join(ROOT, 'node_modules/@fontsource/plus-jakarta-sans/files');
-const VERSION = 'figures-v9'; // bump to re-render everything after a design change
+const VERSION = 'figures-v13'; // bump to re-render everything after a design change
 
 const W = 1600;
 const H = 900;
@@ -27,10 +28,9 @@ const SURFACE = '#f5f5f4';
 const MUTED = '#5c5c5c';
 const MUTED_ON_INK = '#a3a3a3';
 const LINE = 'rgba(10, 10, 10, 0.14)';
-const LINE_ON_INK = 'rgba(255, 255, 255, 0.18)';
 const FONT = 'Plus Jakarta Sans';
 
-const fonts = [500, 700, 800].map((weight) => ({
+const fonts = [500, 600, 700, 800].map((weight) => ({
   name: FONT,
   data: fs.readFileSync(path.join(FONT_DIR, `plus-jakarta-sans-latin-${weight}-normal.woff`)),
   weight,
@@ -71,49 +71,6 @@ function guideCover(slug, data) {
         text(t, { fontSize: size, fontWeight: 800, letterSpacing: -size * 0.04, lineHeight: 1.02 }),
         text('Para pymes · con fuentes y límites claros', { marginTop: 28, fontSize: 26, fontWeight: 500, color: MUTED_ON_INK }),
       ]),
-    ],
-  );
-}
-
-function caseCover(data) {
-  const metrics = data.metrics.slice(0, 4);
-  const valueSize = [0, 168, 140, 112, 88][metrics.length];
-  const tiles = metrics.map((m, i) =>
-    el(
-      'div',
-      {
-        flex: 1,
-        minWidth: 0,
-        flexDirection: 'column',
-        paddingTop: 32,
-        borderTop: `3px solid ${i === 0 ? PAPER : LINE_ON_INK}`,
-      },
-      [
-        text(m.value, { fontSize: valueSize, fontWeight: 800, letterSpacing: -valueSize * 0.05, lineHeight: 1 }),
-        text(m.label, { marginTop: 22, fontSize: 30, fontWeight: 500, lineHeight: 1.25 }),
-        ...(m.note ? [text(m.note, { marginTop: 10, fontSize: 22, fontWeight: 500, color: MUTED_ON_INK })] : []),
-      ],
-    ),
-  );
-  return el(
-    'div',
-    {
-      width: W,
-      height: H,
-      flexDirection: 'column',
-      justifyContent: 'space-between',
-      padding: 72,
-      background: INK,
-      color: PAPER,
-      fontFamily: FONT,
-    },
-    [
-      el('div', { justifyContent: 'space-between', alignItems: 'center' }, [
-        eyebrow(`Caso · ${data.category}`, MUTED_ON_INK),
-        logo(logoLight, 40),
-      ]),
-      el('div', { gap: 56 }, tiles),
-      text(data.status, { fontSize: 24, fontWeight: 500, color: MUTED_ON_INK }),
     ],
   );
 }
@@ -194,7 +151,12 @@ for (const collection of ['guias', 'casos']) {
     if (collection === 'guias') {
       rendered += await emit(out, 'cover', { category: data.category, title: data.shortTitle ?? data.title }, () => guideCover(slug, data));
     } else {
-      rendered += await emit(out, 'cover', { metrics: data.metrics, status: data.status, category: data.category }, () => caseCover(data));
+      rendered += await emit(
+        out,
+        'cover',
+        { metrics: data.metrics, status: data.status, category: data.category, coverStyle: data.coverStyle, figures: data.figures },
+        () => caseCoverTree(data, logo(logoLight, 52)),
+      );
     }
     for (const spec of data.figures ?? []) {
       if (spec.type !== 'bars') throw new Error(`${file}: figura "${spec.id}" de tipo desconocido "${spec.type}"`);

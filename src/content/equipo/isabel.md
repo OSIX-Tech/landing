@@ -1,7 +1,7 @@
 ---
 name: "Isabel Rodríguez"
 role: "Comercial"
-focus: "Gestorías y asesorías gallegas"
+focus: "Relaciones institucionales"
 area: "Comercial"
 order: 8
 photo: "../../assets/team/isabel.jpeg"

@@ -24,6 +24,9 @@ metrics:
     label: "para un plan de estudio"
     note: "mediana · 9 s un informe"
 metricsNote: "La IA cuesta menos de 10 € por alumno y curso, una corrección cuesta céntimos y los tests no cuestan nada. Trabaja sobre el temario oficial de la academia y prepara un plan de estudio en 12 segundos de mediana."
+coverStyle:
+  type: "icons"
+  icons: ["euro", "check", "book", "clock"]
 ---
 
 ## Dentro del Moodle que la academia ya usaba

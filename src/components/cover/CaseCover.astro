@@ -1,0 +1,419 @@
+---
+// The cover at the top of a case page, in HTML: the same design as the PNG that
+// scripts/cover-png.mjs draws for cards and social previews, with a CSS-only animation
+// that ends on that PNG's frame. No client JavaScript (reading pages ship none).
+// Sizes are the PNG's px on a 1600 px canvas divided by 16, in cqw.
+// Motion rules (AGENTS.md): only transform and opacity, nothing moves under
+// prefers-reduced-motion, and every figure is legible from the first frame — only the
+// drawing around it animates.
+import { COUNTER_SIZE, COVER_ICONS, coverModel, eventDays, fitSize, graphNodes, itemDisplay, niceMax, restPercent, ticks } from '../../lib/cover.mjs';
+import type { Case } from '../../lib/content';
+import Mini from './Mini.astro';
+import '../../styles/cover.css';
+
+interface Props {
+  item: Case;
+  caption?: string;
+}
+const { item, caption } = Astro.props;
+const data = item.data;
+const m = coverModel(data) as any;
+const h = m.headline;
+const cq = (px: number) => `${(px / 16).toFixed(3)}cqw`;
+const fit = (text: string, width: number, max: number) => cq(fitSize(text, width, max));
+const MID_W = 1456;
+const MID_H = 628;
+
+// ----- per-style geometry -----
+let flow: any, dial: any, cal: any, graph: any, gauge: any, slope: any, board: any, counters: any, icons: any;
+if (m.type === 'counters') {
+  const n = m.metrics.length;
+  const colW = (MID_W - 56 * (n - 1)) / n;
+  counters = { n, size: cq(Math.min(...m.metrics.map((x: any) => fitSize(x.value, colW - 24, COUNTER_SIZE[n])))) };
+}
+if (m.type === 'flow') {
+  const n = m.steps.length;
+  flow = { n, xs: m.steps.map((_: any, i: number) => 8 + (84 * i) / (n - 1)) };
+}
+if (m.type === 'stopwatch') {
+  const deg = Math.min(1, m.seconds / m.scale) * 360;
+  dial = { deg, ticks: ticks({ count: 60, cx: 100, cy: 100, r1: 84, rLong: 97, rShort: 91 }) };
+}
+if (m.type === 'calendar') {
+  const rows = [];
+  if (m.before) rows.push({ label: 'Antes', days: new Set(eventDays(m.before, m.period)) });
+  rows.push({ label: m.before ? 'Ahora' : '', days: new Set(eventDays(m.every, m.period)) });
+  cal = { rows };
+}
+if (m.type === 'graph') {
+  const g = graphNodes();
+  graph = { ...g, lit: new Set(g.sources) };
+}
+if (m.type === 'gauge') {
+  const theta = (Math.min(100, m.percent) / 100) * 180;
+  gauge = { theta, ticks: ticks({ count: 11, cx: 120, cy: 120, r1: 109, rLong: 122, rShort: 116, from: -90, sweep: 180 }) };
+}
+if (m.type === 'slope') {
+  const [a, b] = m.figure.items;
+  const top = niceMax(Math.max(a.value, b.value));
+  const y = (v: number) => 270 - (250 * v) / top;
+  const ya = y(a.value);
+  const yb = y(b.value);
+  const len = Math.hypot(340, yb - ya);
+  const angle = (Math.atan2(yb - ya, 340) * 180) / Math.PI;
+  slope = { a, b, ya, yb, len, angle, grid: [0, 0.25, 0.5, 0.75, 1].map((g) => y(top * g)) };
+}
+if (m.type === 'board') {
+  const n = m.metrics.length;
+  const len = Math.max(...m.metrics.map((x: any) => x.value.length));
+  const hh = Math.min(124, (MID_H - 28 * (n - 1)) / n);
+  board = { len, h: cq(hh), w: cq(Math.round(hh * 0.64)), font: cq(Math.round(hh * 0.7)) };
+}
+if (m.type === 'icons') {
+  const n = m.metrics.length;
+  const tileW = (MID_W - 32 * (n - 1)) / n;
+  icons = { size: cq(Math.min(...m.metrics.map((x: any) => fitSize(x.value, tileW - 52, 110)))) };
+}
+const max = m.type === 'bars' ? Math.max(...m.figure.items.map((i: any) => i.value)) : 0;
+/** Slope chart: viewBox units (520 wide) → cqw at the chart's 760 px width. */
+const sx = (v: number) => cq((v * 760) / 520);
+const delay = (ms: number) => `--d:${Math.round(ms)}ms`;
+---
+
+<figure class="doc-cover cc-figure">
+  <div class="cc" data-style={m.type}>
+    <div class="cc-top">
+      <img class="cc-logo" src="/full_logo_w.png" alt="OSIX" width="1080" height="184" />
+    </div>
+
+    <div class="cc-mid">
+      {
+        m.type === 'counters' && (
+          <div class:list={['cc-cols', { 'cc-cols-4': counters.n > 3 }]} style={`--size:${counters.size}`}>
+            {m.metrics.map((x: any, i: number) => (
+              <div class="cc-col" style={delay(i * 120)}>
+                <i class="cc-rule" aria-hidden="true" />
+                <span class="cc-val">{x.value}</span>
+                <span class="cc-lab">{x.label}</span>
+              </div>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        m.type === 'flow' && (
+          <div class="cc-flow">
+            <div class="cc-track" aria-hidden="true" style={`--x0:${flow.xs[0]}%;--x1:${flow.xs[flow.n - 1]}%`}>
+              <i class="cc-line" />
+              <i class="cc-line-fill" />
+              <span class="cc-doc-lane">
+                <i class="cc-doc" />
+              </span>
+              {m.steps.map((s: any, i: number) => (
+                <span class="cc-step" style={`left:${flow.xs[i]}%;${delay(150 + (1200 * i) / (flow.n - 1))}`}>
+                  <span class="cc-step-box">
+                    <svg class="cc-icon" viewBox="0 0 24 24" set:html={COVER_ICONS[s.icon as keyof typeof COVER_ICONS]} />
+                    <span class="cc-step-lit">
+                      <svg class="cc-icon" viewBox="0 0 24 24" set:html={COVER_ICONS[s.icon as keyof typeof COVER_ICONS]} />
+                    </span>
+                  </span>
+                  <span class="cc-step-label">{s.label}</span>
+                </span>
+              ))}
+            </div>
+            <div class="cc-readout">
+              <span class="cc-readout-head">
+                <span class="cc-val" style={`font-size:${fit(h.value, 400, 200)}`}>{h.value}</span>
+                <span class="cc-lab">{h.label}</span>
+              </span>
+              <Mini list={m.rest} stacked />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'stopwatch' && (
+          <div class="cc-row">
+            <svg class="cc-dial" viewBox="0 0 200 200" aria-hidden="true">
+              <circle cx="100" cy="100" r="76" class="cc-dial-track" />
+              {dial.ticks.map((t: any) => (
+                <line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} class:list={['cc-tick', { 'cc-tick-long': t.i % 5 === 0 }]} />
+              ))}
+              {dial.ticks
+                .filter((t: any) => t.deg <= dial.deg)
+                .map((t: any) => (
+                  <line
+                    x1={t.x1}
+                    y1={t.y1}
+                    x2={t.x2}
+                    y2={t.y2}
+                    class:list={['cc-tick', 'cc-tick-on', { 'cc-tick-long': t.i % 5 === 0 }]}
+                    style={delay(100 + (t.deg / Math.max(dial.deg, 1)) * 700)}
+                  />
+                ))}
+              <g class="cc-hand" style={`--deg:${dial.deg}deg`}>
+                <line x1="100" y1="100" x2="100" y2="30" />
+              </g>
+              <circle cx="100" cy="100" r="6" class="cc-pin" />
+            </svg>
+            <div class="cc-side">
+              <span class="cc-val" style={`font-size:${fit(h.value, 820, 180)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+              <Mini list={m.rest} />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'calendar' && (
+          <div class="cc-cal">
+            <div class="cc-cal-head">
+              <span class="cc-val" style={`font-size:${fit(h.value, 640, 170)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+            </div>
+            {cal.rows.map((r: any, ri: number) => (
+              <div class="cc-cal-row">
+                <span class="cc-cal-label">{r.label}</span>
+                <span class="cc-strip" aria-hidden="true">
+                  {Array.from({ length: m.period }, (_, i) => (
+                    <i class:list={['cc-day', { 'cc-day-on': r.days.has(i + 1) }]} style={delay(ri * 160 + i * 9)} />
+                  ))}
+                </span>
+                <span class="cc-cal-count">{r.days.size}</span>
+              </div>
+            ))}
+            <div class="cc-cal-axis" aria-hidden="true">
+              <span />
+              <span class="cc-cal-axis-mid">{m.periodLabel}</span>
+              <span />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'before-after' && (
+          <div class:list={['cc-ba', { 'cc-ba-rest': m.rest.length > 0 }]}>
+            <div class="cc-ba-pair">
+              <div class="cc-ba-half cc-ba-before">
+                <span class="cc-tag">Antes</span>
+                <span class="cc-val" style={`font-size:${fit(m.before.value, 654, 170)}`}>{m.before.value}</span>
+                <span class="cc-lab">{m.before.label}</span>
+              </div>
+              <i class="cc-ba-rule" aria-hidden="true" />
+              <div class="cc-ba-half cc-ba-after">
+                <span class="cc-tag">Ahora</span>
+                <span class="cc-val" style={`font-size:${fit(h.value, 654, 170)}`}>{h.value}</span>
+                <span class="cc-lab">{h.label}</span>
+              </div>
+            </div>
+            {m.rest.length > 0 && (
+              <div class="cc-ba-foot">
+                {m.rest.slice(0, 2).map((x: any) => (
+                  <span class="cc-mini-row">
+                    <span class="cc-mini-val">{x.value}</span>
+                    <span class="cc-mini-lab">{x.label}</span>
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        )
+      }
+
+      {
+        m.type === 'graph' && (
+          <div class="cc-row cc-row-graph">
+            <div class="cc-side cc-side-graph">
+              <span class="cc-val" style={`font-size:${fit(h.value, 600, 160)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+              <Mini list={m.rest} />
+            </div>
+            <svg class="cc-graph" viewBox={`0 0 ${graph.width} ${graph.height}`} aria-hidden="true">
+              {graph.sources.map((i: number, k: number) => (
+                <line class="cc-link" x1={graph.cx} y1={graph.cy} x2={graph.nodes[i].x} y2={graph.nodes[i].y} style={delay(500 + k * 220)} />
+              ))}
+              <circle class="cc-pulse" cx={graph.cx} cy={graph.cy} r="60" />
+              {graph.nodes.map((p: any, i: number) => (
+                <rect class:list={['cc-node', { 'cc-node-on': graph.lit.has(i) }]} x={p.x - 6} y={p.y - 7.5} width="12" height="15" style={delay(500 + graph.sources.indexOf(i) * 220 + 200)} />
+              ))}
+              <rect x={graph.cx - 16} y={graph.cy - 16} width="32" height="32" class="cc-hub" />
+              <g transform={`translate(${graph.cx - 9} ${graph.cy - 9}) scale(0.75)`} class="cc-hub-icon" set:html={COVER_ICONS.search} />
+            </svg>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'gauge' && (
+          <div class="cc-row">
+            <div class="cc-gauge">
+              <svg viewBox="-10 -10 260 140" aria-hidden="true">
+                <defs>
+                  <clipPath id={`cc-top-${item.id}`}>
+                    <rect x="-10" y="-10" width="260" height="130" />
+                  </clipPath>
+                </defs>
+                {gauge.ticks.map((t: any) => (
+                  <line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} class="cc-gtick" />
+                ))}
+                <path d="M20 120 A100 100 0 0 1 220 120" class="cc-gtrack" />
+                <g clip-path={`url(#cc-top-${item.id})`}>
+                  <path d="M20 120 A100 100 0 0 0 220 120" class="cc-gfill" style={`--deg:${gauge.theta}deg`} />
+                </g>
+                <g class="cc-needle" style={`--deg:${gauge.theta}deg`}>
+                  <line x1="120" y1="120" x2="42" y2="120" />
+                </g>
+                <circle cx="120" cy="120" r="7" class="cc-pin" />
+              </svg>
+              <span class="cc-val" style={`font-size:${fit(h.value, 600, 140)}`}>{h.value}</span>
+            </div>
+            <div class="cc-side">
+              <span class="cc-lab cc-lab-strong">{h.label}</span>
+              <Mini list={m.rest} />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'people' && (
+          <div class="cc-row">
+            <div class="cc-people" aria-hidden="true">
+              {Array.from({ length: 50 }, (_, i) => (
+                <svg viewBox="0 0 20 30" class:list={['cc-person', { 'cc-person-on': i < Math.round(m.percent / 2) }]} style={delay(150 + i * 18)}>
+                  <circle cx="10" cy="6.5" r="5.5" />
+                  <path d="M1 30v-8a9 9 0 0 1 18 0v8z" />
+                </svg>
+              ))}
+            </div>
+            <div class="cc-side">
+              <span class="cc-val" style={`font-size:${fit(h.value, 690, 170)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+              <Mini list={m.rest} />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'mosaic' && (
+          <div class="cc-row">
+            <div class="cc-mosaic" aria-hidden="true">
+              {Array.from({ length: 100 }, (_, i) => (
+                <i class:list={['cc-cell', { 'cc-cell-on': i < Math.round(m.percent) }]} style={delay(100 + ((i % 10) + Math.floor(i / 10)) * 40)} />
+              ))}
+            </div>
+            <div class="cc-side">
+              <span class="cc-val" style={`font-size:${fit(h.value, 800, 160)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+              <span class="cc-legend">
+                <span>
+                  <i class="cc-key cc-key-on" />
+                  {m.part} · {h.value}
+                </span>
+                <span>
+                  <i class="cc-key" />
+                  {m.remainder} · {restPercent(m.percent)}
+                </span>
+              </span>
+              <Mini list={m.rest} max={1} />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'slope' && (
+          <div class="cc-row cc-row-slope">
+            <div class="cc-slope">
+              <span class="cc-caption">{m.figure.title}</span>
+              <span class="cc-slope-chart">
+                <svg viewBox="0 0 520 300" aria-hidden="true">
+                  {slope.grid.map((y: number) => (
+                    <line x1="50" y1={y} x2="470" y2={y} class="cc-grid" />
+                  ))}
+                  <line x1="90" y1="20" x2="90" y2="270" class="cc-axis" />
+                  <line x1="430" y1="20" x2="430" y2="270" class="cc-axis" />
+                  <g transform={`translate(90 ${slope.ya}) rotate(${slope.angle})`}>
+                    <line x1="0" y1="0" x2={slope.len} y2="0" class="cc-slope-line" />
+                  </g>
+                  <circle cx="90" cy={slope.ya} r="8" class="cc-dot" style={delay(150)} />
+                  <circle cx="430" cy={slope.yb} r="8" class="cc-dot" style={delay(1000)} />
+                </svg>
+                <span class="cc-slope-val" style={`left:${sx(90)};top:${sx(slope.ya - 62)}`}>{itemDisplay(slope.a, m.figure.unit)}</span>
+                <span class="cc-slope-val" style={`left:${sx(430)};top:${sx(slope.yb - 62)}`}>{itemDisplay(slope.b, m.figure.unit)}</span>
+                <span class="cc-slope-x" style={`left:${sx(90)};top:${sx(276)}`}>{slope.a.label}</span>
+                <span class="cc-slope-x" style={`left:${sx(430)};top:${sx(276)}`}>{slope.b.label}</span>
+              </span>
+            </div>
+            <div class="cc-side">
+              <span class="cc-val" style={`font-size:${fit(h.value, 630, 150)}`}>{h.value}</span>
+              <span class="cc-lab">{h.label}</span>
+              <Mini list={m.rest} />
+            </div>
+          </div>
+        )
+      }
+
+      {
+        m.type === 'bars' && (
+          <div class="cc-bars">
+            <span class="cc-caption cc-caption-bars">{m.figure.title}</span>
+            {m.figure.items.map((it: any, i: number) => (
+              <span class="cc-bar-row">
+                <span class="cc-bar-label">{it.label}</span>
+                <span class="cc-bar">
+                  <i class:list={['cc-bar-fill', { 'cc-bar-max': it.value === max }]} style={`width:${Math.max(1, (it.value / max) * 100)}%;${delay(150 + i * 120)}`} />
+                </span>
+                <span class="cc-bar-val">{itemDisplay(it, m.figure.unit)}</span>
+              </span>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        m.type === 'board' && (
+          <div class="cc-board" style={`--h:${board.h};--w:${board.w};--f:${board.font}`}>
+            {m.metrics.map((x: any, r: number) => (
+              <div class="cc-board-row">
+                <span class="cc-tiles">
+                  <span class="cc-sr">{x.value}</span>
+                  {x.value
+                    .padStart(board.len, ' ')
+                    .split('')
+                    .map((c: string, i: number) => (
+                      <span class="cc-tile" aria-hidden="true" data-c={c === ' ' ? '' : c} style={delay(150 + r * 160 + i * 70)} />
+                    ))}
+                </span>
+                <span class="cc-board-text">
+                  <span class="cc-lab">{x.label}</span>
+                </span>
+              </div>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        m.type === 'icons' && (
+          <div class="cc-icons" style={`--size:${icons.size}`}>
+            {m.metrics.map((x: any, i: number) => (
+              <div class="cc-icon-tile" style={delay(150 + i * 150)}>
+                <svg class="cc-icon cc-icon-big" viewBox="0 0 24 24" aria-hidden="true" set:html={COVER_ICONS[m.icons[i] as keyof typeof COVER_ICONS]} />
+                <span class="cc-val">{x.value}</span>
+                <span class="cc-lab">{x.label}</span>
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </div>
+
+  </div>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

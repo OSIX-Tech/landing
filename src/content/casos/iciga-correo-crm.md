@@ -31,6 +31,13 @@ relatedGuides:
   - "bandeja-compartida-crm-sin-copiar-correos"
   - "clasificar-correos-ventas-pedidos-incidencias"
   - "preparar-respuestas-correos-revision-humana"
+coverStyle:
+  type: "flow"
+  metric: 2
+  steps:
+    - { label: "Correo", icon: "mail" }
+    - { label: "Lectura", icon: "scan" }
+    - { label: "Propuesta", icon: "file" }
 ---
 
 ## La actividad comercial entraba entera por el correo

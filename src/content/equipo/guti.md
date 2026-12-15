@@ -1,8 +1,7 @@
 ---
 name: "David Gutiérrez"
 role: "Ingeniero Backend de Seguridad e IA"
-focus: "Backend, seguridad e IA"
-area: "Ingeniería"
+area: "Desarrollo"
 order: 4
 photo: "../../assets/team/guti.jpeg"
 linkedin: "https://www.linkedin.com/in/david-gutierrez-cs/"

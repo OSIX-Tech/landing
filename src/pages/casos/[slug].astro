@@ -1,9 +1,11 @@
 ---
-// A case study: header, generated cover with the headline figures, then the Markdown body
+// A case study: header, the animated cover with the headline figures (or the case's own
+// image when it sets `cover:`), then the Markdown body
 // (narrative, breakdown table, limit, project sheet, FAQ, closing section). Nothing else.
 import { render } from 'astro:content';
 import DocLayout from '../../layouts/DocLayout.astro';
 import CaseCard from '../../components/CaseCard.astro';
+import CaseCover from '../../components/cover/CaseCover.astro';
 import { caseFaqs, coverOf, getCases, getGuidesById, guideTitle, lastModified, type Case } from '../../lib/content';
 import { ogImage } from '../../lib/og';
 import { article, faqPage } from '../../lib/schema';
@@ -70,6 +72,7 @@ const sidebar = {
     faqPage(path, caseFaqs(item)),
   ]}
 >
+  {!data.cover && <CaseCover slot="cover" item={item} caption={[data.metricsNote, data.status].filter(Boolean).join(' ')} />}
   <Content />
 
   <Fragment slot="end">

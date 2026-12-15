@@ -50,21 +50,23 @@ const description =
   <section class="shell list" aria-label="Servicios">
     {
       services.map((s, i) => (
-        <a class="svc reveal" href={`/servicios/${s.id}/`}>
+        <a class="svc reveal icon-hover" href={`/servicios/${s.id}/`}>
           <span class="num">{String(i + 1).padStart(2, '0')}</span>
+          <span class="ico">
+            <Icon name={s.data.icon} size={20} />
+          </span>
           <div class="svc-main">
-            <h2>
-              <Icon name={s.data.icon} size={22} /> {s.data.title}
-            </h2>
+            <h2>{s.data.title}</h2>
             <p class="svc-tagline">{s.data.tagline}</p>
-            <ul>
+            <ul class="hl">
               {s.data.highlights.map((h) => (
                 <li>{h}</li>
               ))}
             </ul>
           </div>
-          <span class="link-arrow">
-            Ver servicio <Icon name="arrow" size={15} class="arrow" />
+          <span class="go">
+            <span class="sr-only">Ver servicio</span>
+            <Icon name="arrow" size={18} class="arrow" />
           </span>
         </a>
       ))
@@ -99,68 +101,177 @@ const description =
     padding-bottom: clamp(4rem, 8vw, 6rem);
   }
 
+  /* One row: number, icon box, title block and an arrow box, all centred on the title's
+     first line. Hover tints the row grey, darkens the icon box and fills the arrow box. */
   .svc {
+    --box: 2.5rem;
+    position: relative;
+    isolation: isolate;
     display: grid;
-    grid-template-columns: 4rem minmax(0, 1fr) auto;
+    grid-template-columns: 2rem var(--box) minmax(0, 1fr) var(--box);
     align-items: start;
-    gap: 1.5rem;
-    padding: 2rem 0;
-    border-top: 1px solid var(--ink);
+    column-gap: 1.25rem;
+    padding-block: 1.25rem;
+    border-top: 1px solid var(--line-strong);
     text-decoration: none;
+    color: var(--ink);
+  }
+
+  .svc:first-child {
+    border-top-color: var(--ink);
   }
 
   .svc:last-child {
     border-bottom: 1px solid var(--ink);
   }
 
+  .svc::before {
+    content: '';
+    position: absolute;
+    inset: 0 calc(var(--gutter) * -0.5);
+    z-index: -1;
+    background: var(--surface);
+    opacity: 0;
+    transition: opacity var(--t) var(--ease);
+  }
+
+  .num,
+  .ico,
+  .go {
+    display: grid;
+    place-items: center;
+    height: var(--box);
+  }
+
   .num {
-    font-size: 0.875rem;
+    justify-content: start;
+    font-size: 0.8125rem;
     font-weight: 700;
+    font-variant-numeric: tabular-nums;
     color: var(--muted);
+    transition: color var(--t) var(--ease);
+  }
+
+  .ico,
+  .go {
+    width: var(--box);
+    border: 1px solid var(--line-strong);
+    transition:
+      color var(--t-fast) var(--ease),
+      background-color var(--t-fast) var(--ease),
+      border-color var(--t-fast) var(--ease);
+  }
+
+  .go {
+    border-color: var(--ink);
   }
 
   h2 {
     display: flex;
     align-items: center;
-    gap: 0.6rem;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    letter-spacing: -0.03em;
+    min-height: var(--box);
+    font-size: clamp(1.1875rem, 1.8vw, 1.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
   }
 
   .svc-tagline {
-    margin-top: 0.5rem;
-    color: var(--muted);
-    font-size: 1.0625rem;
+    color: var(--ink-2);
+    font-size: 0.9375rem;
   }
 
-  ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 1.25rem;
-    list-style: none;
-    padding: 0;
+  .svc .arrow {
+    transition: transform var(--t) var(--ease);
   }
 
-  li {
-    padding: 0.35rem 0.75rem;
+  .svc:is(:hover, :focus-visible)::before {
+    opacity: 1;
+  }
+
+  .svc:is(:hover, :focus-visible) .num {
+    color: var(--ink);
+  }
+
+  .svc:is(:hover, :focus-visible) .ico {
+    border-color: var(--ink);
     background: var(--paper);
-    border: 1px solid var(--line);
-    font-size: 0.875rem;
   }
 
-  .svc h2 {
-    transition: color var(--t-fast) var(--ease);
+  .svc:is(:hover, :focus-visible) .go {
+    color: var(--paper);
+    background: var(--ink);
   }
 
-  .svc:hover h2 {
-    color: var(--muted);
+  .svc:is(:hover, :focus-visible) .arrow {
+    transform: translateX(3px);
+  }
+
+  .svc:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: -2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .svc:is(:hover, :focus-visible) .arrow {
+      transform: none;
+    }
+  }
+
+  /* Highlights as spec cells: a grid of cells, each under a hairline, like a data sheet. */
+  .hl {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0 1.25rem;
+    margin-top: 0.875rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  .hl li {
+    padding-block: 0.45rem;
+    border-top: 1px solid var(--line-strong);
+    color: var(--ink-2);
+    line-height: 1.35;
   }
 
   @media (max-width: 720px) {
     .svc {
-      grid-template-columns: 1fr;
-      gap: 0.75rem;
+      grid-template-columns: var(--box) minmax(0, 1fr) var(--box);
+      column-gap: 1rem;
+    }
+
+    .num {
+      display: none;
+    }
+
+    /* Title sits between the two boxes; the text under it takes the full width. */
+    .svc-main {
+      display: contents;
+    }
+
+    h2 {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .ico {
+      grid-row: 1;
+    }
+
+    .go {
+      grid-column: 3;
+      grid-row: 1;
+    }
+
+    .svc-tagline,
+    .hl {
+      grid-column: 1 / -1;
+    }
+
+    .svc-tagline {
+      margin-top: 0.75rem;
     }
   }
 </style>

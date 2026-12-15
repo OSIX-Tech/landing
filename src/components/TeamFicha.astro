@@ -1,6 +1,7 @@
 ---
 // "Ficha": one vertical strip per person. Hover or focus opens a strip: the portrait slides
-// left and a black panel comes in from the right with role, focus and team. Pure CSS, no JS.
+// left and a black panel comes in from the right with role, focus (when there is one) and
+// team, while the vertical name slides out. Pure CSS, no JS.
 // Below 900px the strips turn into rows: name on the left, the panel and portrait on open.
 import { Image } from 'astro:assets';
 import { initials, type Member } from '../lib/content';
@@ -37,10 +38,12 @@ const { team } = Astro.props;
         <span class="fd">
           <b class="nm">{m.data.name}</b>
           <small class="rl">{m.data.role}</small>
-          <span class="kv">
-            <i>Se ocupa de</i>
-            {m.data.focus}
-          </span>
+          {m.data.focus && (
+            <span class="kv">
+              <i>Se ocupa de</i>
+              {m.data.focus}
+            </span>
+          )}
           <span class="kv">
             <i>Equipo</i>
             {m.data.area}
@@ -86,19 +89,21 @@ const { team } = Astro.props;
     outline-offset: -2px;
   }
 
-  /* The portrait is as wide as the strip is tall, so it shows whole when the strip opens. */
+  /* The portrait is as wide as the strip is tall, so it shows whole when the strip opens.
+     Portrait and panel move as one block: both animate `left` between positions that keep
+     the panel exactly one portrait-width to the right, so neither leads the other, whether
+     a strip is opening or closing. Closed, the panel sits past the strip's right edge. */
   .fp {
     position: absolute;
     top: 0;
     bottom: 0;
-    left: 50%;
+    left: calc(50% - var(--h) / 2);
     width: var(--h);
-    transform: translateX(-50%);
-    transition: transform var(--open) var(--ease-out) 60ms;
+    transition: left var(--open) var(--ease-out) 60ms;
   }
 
   .ficha > li:is(:hover, :focus) .fp {
-    transform: translateX(calc(-50% - var(--fd) / 2));
+    left: calc(100% - var(--fd) - var(--h));
   }
 
   .ph {
@@ -124,11 +129,13 @@ const { team } = Astro.props;
     height: 60%;
     background: linear-gradient(to top, rgb(0 0 0 / 0.72), transparent);
     pointer-events: none;
-    transition: opacity var(--t-fast) var(--ease);
+    /* Back in with the name, once the strip has closed. */
+    transition: opacity 280ms var(--ease) 260ms;
   }
 
   .ficha > li:is(:hover, :focus)::after {
     opacity: 0;
+    transition: opacity var(--t-fast) var(--ease);
   }
 
   .ini {
@@ -151,8 +158,8 @@ const { team } = Astro.props;
   .fd {
     position: absolute;
     top: 0;
-    right: 0;
     bottom: 0;
+    left: calc(50% + var(--h) / 2);
     width: var(--fd);
     display: flex;
     flex-direction: column;
@@ -160,13 +167,14 @@ const { team } = Astro.props;
     padding: 1.25rem;
     background: var(--ink);
     color: var(--paper);
-    transform: translateX(101%);
-    /* Same duration, curve and delay as the strip, so it all opens in one movement. */
-    transition: transform var(--open) var(--ease-out) 60ms;
+    /* Same duration, curve and delay as the strip and the portrait: one movement. */
+    transition:
+      left var(--open) var(--ease-out) 60ms,
+      transform var(--open) var(--ease-out) 60ms;
   }
 
   .ficha > li:is(:hover, :focus) .fd {
-    transform: none;
+    left: calc(100% - var(--fd));
   }
 
   .nm {
@@ -194,7 +202,7 @@ const { team } = Astro.props;
   .kv i {
     display: block;
     font-style: normal;
-    font-size: 0.625rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -212,11 +220,19 @@ const { team } = Astro.props;
     z-index: 1;
     color: #fff;
     white-space: nowrap;
-    transition: opacity var(--t-fast) var(--ease);
+    /* Coming back: it waits for the strip to close, then rises into place. */
+    transition:
+      opacity 280ms var(--ease) 260ms,
+      translate 420ms var(--ease-out) 260ms;
   }
 
+  /* Opening: the name slides down out of the strip as it fades, at once. */
   .ficha > li:is(:hover, :focus) .vl {
     opacity: 0;
+    translate: 0 1.5rem;
+    transition:
+      opacity 220ms var(--ease),
+      translate 320ms var(--ease-out);
   }
 
   @media (max-width: 900px) {
@@ -236,19 +252,24 @@ const { team } = Astro.props;
       height: 20rem;
     }
 
-    .fd {
+    .fd,
+    .ficha > li:is(:hover, :focus) .fd {
       left: 0;
-      right: auto;
       width: 55%;
+    }
+
+    .fd {
       transform: translateX(-101%);
+    }
+
+    .ficha > li:is(:hover, :focus) .fd {
+      transform: none;
     }
 
     .fp,
     .ficha > li:is(:hover, :focus) .fp {
-      left: auto;
-      right: 0;
+      left: 55%;
       width: 45%;
-      transform: none;
     }
 
     .ph {
@@ -267,6 +288,11 @@ const { team } = Astro.props;
       transform: none;
       translate: 0 50%;
     }
+
+    /* Rows: the name slides left under the panel coming in from the left. */
+    .ficha > li:is(:hover, :focus) .vl {
+      translate: -1.5rem 50%;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -274,7 +300,8 @@ const { team } = Astro.props;
     .fp,
     .fd,
     .ph,
-    .vl {
+    .vl,
+    .ficha > li::after {
       transition-duration: 1ms;
       transition-delay: 0ms;
     }
