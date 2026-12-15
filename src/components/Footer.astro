@@ -6,6 +6,9 @@ import { getServices, getGuidesBySection } from '../lib/content';
 const services = await getServices();
 const sections = await getGuidesBySection();
 const year = new Date().getUTCFullYear();
+/** Services listed before "Ver 5 más"; the rest open STEP at a time, as on the home. */
+const SHOWN = 6;
+const STEP = 5;
 ---
 
 <footer class="site-footer">
@@ -25,8 +28,34 @@ const year = new Date().getUTCFullYear();
         <div>
           <p class="col-title">Servicios</p>
           <ul>
-            {services.map((s) => <li><a href={`/servicios/${s.id}/`}>{s.data.title}</a></li>)}
+            {services.slice(0, SHOWN).map((s) => <li><a href={`/servicios/${s.id}/`}>{s.data.title}</a></li>)}
           </ul>
+          {
+            // The rest stay in the HTML, folded and nested batch inside batch, so crawlers
+            // and find-in-page still read every link.
+            (() => {
+              const batch = (from: number): any => {
+                const group = services.slice(from, from + STEP);
+                if (!group.length) return null;
+                return (
+                  <details class="more" data-more>
+                    <summary>{group.length === 1 ? 'Ver el último' : `Ver ${group.length} más`}</summary>
+                    <div>
+                      <ul>
+                        {group.map((s, j) => (
+                          <li style={`--j: ${j}`}>
+                            <a href={`/servicios/${s.id}/`}>{s.data.title}</a>
+                          </li>
+                        ))}
+                      </ul>
+                      {batch(from + STEP)}
+                    </div>
+                  </details>
+                );
+              };
+              return batch(SHOWN);
+            })()
+          }
         </div>
         <div>
           <p class="col-title">Guías</p>
@@ -160,6 +189,69 @@ const year = new Date().getUTCFullYear();
     background-size: 100% 1px;
   }
 
+  /* "Ver 5 más": a quiet line under the list; it goes once its batch is open. */
+  .more > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--muted-on-ink);
+    list-style: none;
+    transition: color var(--t-fast) var(--ease);
+  }
+
+  .more > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  /* The plus is drawn, not typed, so it sits dead centre in its square. */
+  .more > summary::before {
+    content: '';
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 1px solid var(--line-on-ink);
+    background-image:
+      linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+    background-size:
+      8px 1px,
+      1px 8px;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition:
+      background-color var(--t-fast) var(--ease),
+      border-color var(--t-fast) var(--ease),
+      color var(--t-fast) var(--ease);
+  }
+
+  .more > summary:hover,
+  .more > summary:focus-visible {
+    color: var(--paper);
+  }
+
+  .more > summary:hover::before,
+  .more > summary:focus-visible::before {
+    border-color: var(--paper);
+    background-color: var(--paper);
+    color: var(--black);
+  }
+
+  .more[open] > summary {
+    display: none;
+  }
+
+  .more > div > ul {
+    margin-top: 0.55rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .more[open] > div > ul > li {
+      animation: fade-in 0.45s var(--ease-out) both;
+      animation-delay: calc(var(--j, 0) * 40ms + 60ms);
+    }
+  }
+
   .bottom {
     display: flex;
     flex-wrap: wrap;
@@ -203,6 +295,12 @@ const year = new Date().getUTCFullYear();
 
   .whatsapp:hover {
     transform: scale(1.06);
+  }
+
+  /* The bubble's tail sits in the bottom-left corner, so a box-centred glyph looks low
+     and to the left. Nudge it up and right so it reads as centred in the circle. */
+  .whatsapp svg {
+    transform: translate(0.75px, -0.75px);
   }
 
   @media (max-width: 900px) {

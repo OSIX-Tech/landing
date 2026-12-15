@@ -160,13 +160,13 @@ const words = data.title.split(' ');
     </div>
   </section>
 
-  <section class="shell svc-faq">
+  <section class:list={['shell', 'svc-faq', { 'svc-faq--solo': guides.length === 0 }]}>
     <div class="svc-faq-inner">
       <Faq faqs={data.faqs} />
     </div>
-    <aside class="svc-links">
-      {
-        guides.length > 0 && (
+    {
+      guides.length > 0 && (
+        <aside class="svc-links">
           <div>
             <p class="eyebrow">Guías relacionadas</p>
             <ul>
@@ -180,8 +180,10 @@ const words = data.title.split(' ');
               ))}
             </ul>
           </div>
-        )
-      }
+        </aside>
+      )
+    }
+    <nav class="svc-links svc-others" aria-label="Otros servicios">
       <div>
         <p class="eyebrow">Otros servicios</p>
         <ul>
@@ -197,7 +199,7 @@ const words = data.title.split(' ');
           }
         </ul>
       </div>
-    </aside>
+    </nav>
   </section>
 
   {
@@ -395,10 +397,25 @@ const words = data.title.split(' ');
     padding-bottom: clamp(4rem, 8vw, 6rem);
   }
 
+  .svc-faq--solo .svc-faq-inner {
+    grid-column: 1 / -1;
+  }
+
   .svc-links {
     display: grid;
     align-content: start;
     gap: 2rem;
+  }
+
+  /* Other services run full width under the FAQ and the guides, in three columns. */
+  .svc-others {
+    grid-column: 1 / -1;
+  }
+
+  .svc-others ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    column-gap: 2rem;
   }
 
   .svc-links ul {
