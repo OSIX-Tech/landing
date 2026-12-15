@@ -2,24 +2,24 @@
 // Home: a worked example of the "Qué automatizar primero" calculator, played as a short
 // loop. The fields fill in, the calculation runs and the results draw themselves. The
 // figures are the calculator's own maths for its first worked example (albaranes):
-// 120 × 6 min × 48 semanas = 576 h; 15 % revisión → 490 h liberables; × 25 €/h =
-// 12.240 € al año; 8.000 € ÷ (12.240 / 12) = 7,8 meses.
+// 120 × 6 min × 48 semanas = 576 h; 15 % revisión → 489,6 h liberables; × 27,5 €/h =
+// 13.464 € al año; 4.500 € ÷ (13.464 / 12) = 4,0 meses.
 //
 // Without JS, or under reduced motion, it shows the final frame. The script arms it (start
 // frame) and replays it only while it is on screen. Only transform and opacity move.
 const fields = [
   { label: 'Veces por semana', value: '120', d: 0.5 },
   { label: 'Minutos por caso', value: '6', d: 1.05 },
-  { label: 'Coste por hora', value: '25 €', d: 1.45 },
-  { label: 'Precio del piloto', value: '8.000 €', d: 1.95 },
+  { label: 'Coste por hora', value: '27,5 €', d: 1.45 },
+  { label: 'Precio del piloto', value: '4.500 €', d: 1.95 },
 ];
 const CHAR = 0.075;
 
 // Cumulative savings month by month, against the pilot price. viewBox 0 0 300 100.
 const BASE = 94;
 const TOP = 84;
-const YEAR = 12240;
-const PILOT = 8000;
+const YEAR = 13464;
+const PILOT = 4500;
 const months = Array.from({ length: 12 }, (_, i) => {
   const m = i + 1;
   const h = (TOP * m) / 12;
@@ -32,7 +32,7 @@ const crossX = +((PILOT / YEAR) * 12 * 24 - 2).toFixed(2);
 <figure
   class="calc-demo"
   role="img"
-  aria-label="Ejemplo de la calculadora: 120 albaranes por semana a 6 minutos, 25 € por hora y un piloto de 8.000 €. Resultado: 576 horas al año hoy, 490 horas liberables, unos 12.240 € al año y un retorno simple de unos 7,8 meses."
+  aria-label="Ejemplo de la calculadora: 120 albaranes por semana a 6 minutos, 27,5 € por hora y un piloto de 4.500 €. Resultado: 576 horas al año hoy, 490 horas liberables, unos 13.464 € al año y un retorno simple de unos 4 meses."
 >
   <div class="cd-top">
     <span class="cd-tag">Ejemplo</span>
@@ -110,11 +110,11 @@ const crossX = +((PILOT / YEAR) * 12 * 24 - 2).toFixed(2);
       </div>
       <div style="--d:5.75s">
         <dt>Valor estimado</dt>
-        <dd>12.240 €<small>/año</small></dd>
+        <dd>13.464 €<small>/año</small></dd>
       </div>
       <div style="--d:5.95s">
         <dt>Retorno simple</dt>
-        <dd>7,8<small> meses</small></dd>
+        <dd>4<small> meses</small></dd>
       </div>
     </dl>
   </div>
