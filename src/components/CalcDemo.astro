@@ -1,0 +1,580 @@
+---
+// Home: a worked example of the "Qué automatizar primero" calculator, played as a short
+// loop. The fields fill in, the calculation runs and the results draw themselves. The
+// figures are the calculator's own maths for its first worked example (albaranes):
+// 120 × 6 min × 48 semanas = 576 h; 15 % revisión → 490 h liberables; × 25 €/h =
+// 12.240 € al año; 8.000 € ÷ (12.240 / 12) = 7,8 meses.
+//
+// Without JS, or under reduced motion, it shows the final frame. The script arms it (start
+// frame) and replays it only while it is on screen. Only transform and opacity move.
+const fields = [
+  { label: 'Veces por semana', value: '120', d: 0.5 },
+  { label: 'Minutos por caso', value: '6', d: 1.05 },
+  { label: 'Coste por hora', value: '25 €', d: 1.45 },
+  { label: 'Precio del piloto', value: '8.000 €', d: 1.95 },
+];
+const CHAR = 0.075;
+
+// Cumulative savings month by month, against the pilot price. viewBox 0 0 300 100.
+const BASE = 94;
+const TOP = 84;
+const YEAR = 12240;
+const PILOT = 8000;
+const months = Array.from({ length: 12 }, (_, i) => {
+  const m = i + 1;
+  const h = (TOP * m) / 12;
+  return { m, x: 6 + i * 24, y: BASE - h, h, paid: (YEAR / 12) * m >= PILOT };
+});
+const costY = +(BASE - (TOP * PILOT) / YEAR).toFixed(2);
+const crossX = +((PILOT / YEAR) * 12 * 24 - 2).toFixed(2);
+---
+
+<figure
+  class="calc-demo"
+  role="img"
+  aria-label="Ejemplo de la calculadora: 120 albaranes por semana a 6 minutos, 25 € por hora y un piloto de 8.000 €. Resultado: 576 horas al año hoy, 490 horas liberables, unos 12.240 € al año y un retorno simple de unos 7,8 meses."
+>
+  <div class="cd-top">
+    <span class="cd-tag">Ejemplo</span>
+    <span class="cd-task">Teclear albaranes de proveedores</span>
+  </div>
+
+  <div class="cd-fields">
+    {
+      fields.map((f) => (
+        <div class="cd-field" style={`--d:${f.d}s; --n:${f.value.length}`}>
+          <span class="cd-label">{f.label}</span>
+          <span class="cd-v">
+            {[...f.value].map((ch, c) => (
+              <span class="cd-ch" style={`--c:${c * CHAR}s`}>
+                {ch === ' ' ? ' ' : ch}
+              </span>
+            ))}
+          </span>
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="cd-run">
+    <span class="cd-btn">Calcular</span>
+  </div>
+
+  <div class="cd-res">
+    <div class="cd-hours">
+      <span class="cd-cap">Horas al año</span>
+      <div class="cd-row">
+        <span class="cd-rlab">Hoy</span>
+        <span class="cd-track"><span class="cd-bar" style="--w:1"></span></span>
+        <span class="cd-rval">576 h</span>
+      </div>
+      <div class="cd-row cd-row-2">
+        <span class="cd-rlab">Con revisión</span>
+        <span class="cd-track"><span class="cd-bar is-light" style="--w:0.15"></span></span>
+        <span class="cd-rval">86 h</span>
+      </div>
+    </div>
+
+    <div class="cd-chart">
+      <span class="cd-cap">Cuándo se paga el piloto</span>
+      <svg viewBox="0 0 300 100" aria-hidden="true">
+        <line class="cd-axis" x1="0" y1={BASE} x2="300" y2={BASE}></line>
+        {
+          months.map((b, i) => (
+            <rect
+              class:list={['cd-mb', { 'is-paid': b.paid }]}
+              x={b.x}
+              y={b.y}
+              width="16"
+              height={b.h}
+              style={`--i:${i}`}
+            />
+          ))
+        }
+        <line class="cd-cost" x1="0" y1={costY} x2="300" y2={costY}></line>
+        <g class="cd-cross">
+          <line x1={crossX} y1={costY} x2={crossX} y2={BASE}></line>
+          <circle cx={crossX} cy={costY} r="4"></circle>
+        </g>
+      </svg>
+      <div class="cd-legend">
+        <span><i class="k-bar"></i>Ahorro acumulado</span>
+        <span><i class="k-cost"></i>Precio del piloto</span>
+      </div>
+    </div>
+
+    <dl class="cd-kpis">
+      <div style="--d:5.55s">
+        <dt>Horas liberables</dt>
+        <dd>490 h<small>/año</small></dd>
+      </div>
+      <div style="--d:5.75s">
+        <dt>Valor estimado</dt>
+        <dd>12.240 €<small>/año</small></dd>
+      </div>
+      <div style="--d:5.95s">
+        <dt>Retorno simple</dt>
+        <dd>7,8<small> meses</small></dd>
+      </div>
+    </dl>
+  </div>
+</figure>
+
+<style>
+  .calc-demo {
+    --cd-pad: clamp(1rem, 2.4vw, 1.5rem);
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    padding: var(--cd-pad);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cd-top {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.9rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .cd-tag {
+    padding: 0.2rem 0.5rem;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .cd-task {
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .cd-fields {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.4rem;
+  }
+
+  .cd-field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.15rem;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid var(--line-strong);
+  }
+
+  /* Focus ring: its own layer, so only its opacity animates. */
+  .cd-field::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border: 2px solid var(--ink);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cd-label,
+  .cd-cap,
+  .cd-kpis dt {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+
+  .cd-v {
+    display: flex;
+    min-height: 1.6rem;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .cd-run {
+    margin-block: 0.5rem 1rem;
+  }
+
+  .cd-btn {
+    display: flex;
+    justify-content: center;
+    padding: 0.45rem;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .cd-res {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1rem 1.5rem;
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+  }
+
+  .cd-cap {
+    display: block;
+    margin-bottom: 0.45rem;
+  }
+
+  .cd-row {
+    display: grid;
+    grid-template-columns: 5.25rem 1fr 2.75rem;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8125rem;
+  }
+
+  .cd-row + .cd-row {
+    margin-top: 0.5rem;
+  }
+
+  .cd-rlab {
+    color: var(--muted);
+  }
+
+  .cd-rval {
+    font-weight: 700;
+    text-align: right;
+  }
+
+  .cd-track {
+    display: block;
+    height: 0.75rem;
+    background: var(--surface);
+  }
+
+  .cd-bar {
+    display: block;
+    width: calc(var(--w) * 100%);
+    height: 100%;
+    background: var(--ink);
+    transform-origin: left;
+  }
+
+  .cd-bar.is-light {
+    background: #a3a3a3;
+  }
+
+  .cd-chart svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .cd-axis {
+    stroke: var(--line-strong);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .cd-mb {
+    fill: #d4d4d4;
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+  }
+
+  .cd-mb.is-paid {
+    fill: var(--ink);
+  }
+
+  .cd-cost {
+    stroke: var(--ink);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .cd-cross line {
+    stroke: var(--ink);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .cd-cross circle {
+    fill: var(--paper);
+    stroke: var(--ink);
+    stroke-width: 2;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .cd-cross {
+    transform-box: fill-box;
+    transform-origin: 50% 0;
+  }
+
+  .cd-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    margin-top: 0.55rem;
+    font-size: 0.6875rem;
+    color: var(--muted);
+  }
+
+  .cd-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .cd-legend i {
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .k-bar {
+    width: 0.6rem;
+    height: 0.6rem;
+    background: var(--ink);
+  }
+
+  .k-cost {
+    width: 1rem;
+    border-top: 1.5px dashed var(--ink);
+  }
+
+  .k-dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    border: 2px solid var(--ink);
+    border-radius: 50%;
+  }
+
+  .cd-kpis {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid var(--line-strong);
+  }
+
+  .cd-kpis > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0.6rem 0.75rem;
+  }
+
+  .cd-kpis > div + div {
+    border-left: 1px solid var(--line-strong);
+  }
+
+  .cd-kpis > div:last-child {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .cd-kpis > div:last-child dt {
+    color: var(--muted-on-ink);
+  }
+
+  .cd-kpis dd {
+    margin-top: 0.15rem;
+    font-size: clamp(1.05rem, 2.2vw, 1.375rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .cd-kpis small {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  @media (max-width: 560px) {
+    .cd-fields {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .cd-res {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cd-kpis > div {
+      padding: 0.5rem;
+    }
+  }
+
+  /* ---------- The loop ----------
+     is-armed: start frame (set by the script). is-run: play once. is-out: fade the
+     values and results away before the next run. The fades sit on wrappers that are
+     not animated themselves, because a running animation would win over a transition. */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-armed:not(.is-run) .cd-ch,
+    .is-armed:not(.is-run) .cd-hours .cd-rval,
+    .is-armed:not(.is-run) .cd-cost,
+    .is-armed:not(.is-run) .cd-legend,
+    .is-armed:not(.is-run) .cd-kpis > div {
+      opacity: 0;
+    }
+
+    .is-armed:not(.is-run) .cd-bar {
+      transform: scaleX(0);
+    }
+
+    .is-armed:not(.is-run) .cd-mb,
+    .is-armed:not(.is-run) .cd-cross {
+      transform: scaleY(0);
+    }
+
+    .is-run .cd-ch {
+      animation: cd-fade 0.12s linear both;
+      animation-delay: calc(var(--d) + 0.25s + var(--c));
+    }
+
+    .is-run .cd-field::after {
+      animation: cd-focus calc(var(--n) * 0.075s + 0.55s) linear both;
+      animation-delay: var(--d);
+    }
+
+    .is-run .cd-btn {
+      animation: cd-press 0.3s var(--ease) both;
+      animation-delay: 2.85s;
+    }
+
+    .is-run .cd-bar {
+      animation: cd-grow-x 0.7s var(--ease-out) both;
+      animation-delay: 3.2s;
+    }
+
+    .is-run .cd-row-2 .cd-bar {
+      animation-delay: 3.45s;
+    }
+
+    .is-run .cd-hours .cd-rval {
+      animation: cd-fade 0.3s var(--ease) both;
+      animation-delay: 3.7s;
+    }
+
+    .is-run .cd-row-2 .cd-rval {
+      animation-delay: 3.95s;
+    }
+
+    .is-run .cd-cost {
+      animation: cd-fade 0.35s var(--ease) both;
+      animation-delay: 3.95s;
+    }
+
+    .is-run .cd-mb {
+      animation: cd-grow-y 0.45s var(--ease-out) both;
+      animation-delay: calc(4.1s + var(--i) * 0.08s);
+    }
+
+    .is-run .cd-cross {
+      animation: cd-grow-y 0.35s var(--ease-out) both;
+      animation-delay: 5.1s;
+    }
+
+    .is-run .cd-legend {
+      animation: cd-fade 0.35s var(--ease) both;
+      animation-delay: 5.2s;
+    }
+
+    .is-run .cd-kpis > div {
+      animation: cd-rise 0.4s var(--ease-out) both;
+      animation-delay: var(--d);
+    }
+
+    .cd-v,
+    .cd-res {
+      transition: opacity 0.4s var(--ease);
+    }
+
+    .is-out .cd-v,
+    .is-out .cd-res {
+      opacity: 0;
+    }
+  }
+
+  @keyframes cd-focus {
+    0% {
+      opacity: 0;
+    }
+    12%,
+    82% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes cd-press {
+    50% {
+      transform: scale(0.97);
+      opacity: 0.8;
+    }
+  }
+
+  @keyframes cd-grow-x {
+    from {
+      transform: scaleX(0);
+    }
+  }
+
+  @keyframes cd-grow-y {
+    from {
+      transform: scaleY(0);
+    }
+  }
+
+  @keyframes cd-fade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes cd-rise {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+</style>
+
+<script>
+  // Replays the example while it is on screen; stops when it leaves.
+  const demo = document.querySelector<HTMLElement>('.calc-demo');
+  if (demo && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const RUN = 9500;
+    const OUT = 500;
+    let timer: number | undefined;
+    demo.classList.add('is-armed');
+
+    const play = () => {
+      demo.classList.remove('is-run', 'is-out');
+      void demo.offsetWidth; // restart the animations from the first frame
+      demo.classList.add('is-run');
+      timer = window.setTimeout(() => {
+        demo.classList.add('is-out');
+        timer = window.setTimeout(play, OUT);
+      }, RUN);
+    };
+
+    new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          if (timer === undefined) play();
+        } else {
+          window.clearTimeout(timer);
+          timer = undefined;
+          demo.classList.remove('is-run', 'is-out');
+        }
+      },
+      { threshold: 0.4 },
+    ).observe(demo);
+  }
+</script>
