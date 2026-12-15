@@ -34,6 +34,9 @@ The contact form uses EmailJS and needs `PUBLIC_EMAILJS_SERVICE_ID`,
 the EmailJS template (Settings › Enable reCAPTCHA V2 verification). Deploy the site key
 before enabling that setting, or the form stops sending.
 
+The calculator in `/herramientas/que-automatizar-primero/` sends the visitor's result to
+info@osix.tech through the same contact template, with its own invisible reCAPTCHA.
+
 ## Layout
 
 ```

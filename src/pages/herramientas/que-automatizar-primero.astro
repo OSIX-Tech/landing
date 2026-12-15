@@ -1,9 +1,9 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import DocLayout from '../../layouts/DocLayout.astro';
 import Faq from '../../components/Faq.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import Icon from '../../components/Icon.astro';
-import { breadcrumbs, faqPage, webPage } from '../../lib/schema';
+import { faqPage, webPage } from '../../lib/schema';
 import { absolute, ORG_ID, WEBSITE_ID } from '../../site';
 
 const path = '/herramientas/que-automatizar-primero/';
@@ -36,7 +36,7 @@ const faqs = [
   {
     question: '¿Qué pasa con mis datos si uso la calculadora?',
     answer:
-      'El cálculo se hace en tu navegador. Los nombres y números de tus tareas no se envían a ningún servidor de OSIX. Solo si pides el informe por correo se envía el texto del resultado a la dirección que escribas, para responder a esa petición.',
+      'El cálculo se hace en tu navegador y ningún dato sale de él ni llega a OSIX si no envías el formulario; si quieres quedarte una copia, usa el botón Imprimir informe para imprimirlo o guardarlo en PDF. Si decides enviárnoslo, recibimos en info@osix.tech tu nombre, tu email, el resultado (la tarea ganadora, las cifras y el orden de tus tareas) y lo que hayas escrito en la calculadora: veces, minutos, revisión, sistemas, datos y, si los pusiste, el coste por hora y el precio del piloto. Usamos tu email solo para responder a esta consulta.',
   },
   {
     question: '¿Necesito inteligencia artificial para automatizar mi primer proceso?',
@@ -66,13 +66,36 @@ const webApp: Record<string, unknown> = {
     'Explica el método y sus supuestos en la misma página',
   ],
 };
+
+/** The index on the right ("En esta página"), as on the guides. */
+const headings = [
+  { depth: 2, slug: 'calculadora', text: 'Puntúa tus tareas' },
+  { depth: 2, slug: 'como-puntua', text: 'Cómo puntúa la calculadora' },
+  { depth: 2, slug: 'ejemplos', text: 'Tres ejemplos resueltos' },
+  { depth: 2, slug: 'que-hacer', text: 'Qué hacer con tu resultado' },
+  { depth: 2, slug: 'limite', text: 'El límite de esta calculadora' },
+  { depth: 2, slug: 'como-se-elaboro', text: 'Cómo se elaboró' },
+  { depth: 2, slug: 'fuentes', text: 'Fuentes' },
+  { depth: 2, slug: 'preguntas-frecuentes', text: 'Preguntas frecuentes' },
+];
+// Invisible reCAPTCHA v2, verified by EmailJS, as on /contacto/. The report template requires it.
+const recaptchaSiteKey = import.meta.env.PUBLIC_RECAPTCHA_SITE_KEY as string | undefined;
 ---
 
-<BaseLayout
-  title={seoTitle}
+<DocLayout
+  title="¿Qué proceso deberías automatizar primero?"
+  seoTitle={seoTitle}
   description={description}
+  subtitle="Automatiza primero la tarea repetitiva que más horas te quita cada semana y que puedas medir antes y después. Esta calculadora puntúa tus tareas con tus propios números, por horas liberables, complejidad y riesgo, y te dice cuál probar en un primer piloto. Sin registrarte y sin enviar tus datos a ningún servidor: el cálculo se hace en tu navegador."
+  eyebrow="Herramienta gratuita para pymes"
+  crumbs={[
+    { name: 'Herramientas', path },
+    { name: '¿Qué proceso automatizar primero?', path },
+  ]}
   published="2026-12-10"
-  modified="2026-12-10"
+  author={{ name: 'OSIX Tech', href: '/nosotros/' }}
+  headings={headings}
+  type="website"
   jsonLd={[
     {
       ...webPage({ path, name: title, description, modified: '2026-12-10' }),
@@ -80,75 +103,73 @@ const webApp: Record<string, unknown> = {
     },
     webApp,
     faqPage(path, faqs),
-    breadcrumbs([
-      { name: 'Inicio', path: '/' },
-      { name: 'Herramientas', path: path },
-      { name: '¿Qué proceso automatizar primero?', path },
-    ]),
   ]}
 >
-  <div class="shell tool-head">
-    <nav class="crumbs" aria-label="Migas de pan">
-      <ol>
-        <li><a class="t-link" href="/">Inicio</a></li>
-        <li><a class="t-link" href={path}>Herramientas</a></li>
-        <li><span aria-current="page">¿Qué proceso automatizar primero?</span></li>
-      </ol>
-    </nav>
-    <p class="eyebrow">Herramienta gratuita para pymes</p>
-    <h1>¿Qué proceso deberías automatizar primero?</h1>
-    <p class="lead">
-      Automatiza primero la tarea repetitiva que más horas te quita cada semana y que puedas medir antes y después.
-      Esta calculadora puntúa tus tareas con tus propios números, por horas liberables, complejidad y riesgo, y te
-      dice cuál probar en un primer piloto. Sin registrarte y sin enviar tus datos a ningún servidor: el cálculo se
-      hace en tu navegador.
-    </p>
-    <p class="head-note">
+  <Fragment slot="lead">
+    <div class="tool">
+    <p class="tool-note">
       La publica OSIX Tech, consultora de IA y desarrollo de software a medida para pymes con sede en Santiago de
       Compostela. Vendemos proyectos de automatización, y por eso los supuestos de puntuación están escritos en esta
       misma página, para que puedas rehacer la cuenta sin nosotros.
     </p>
-  </div>
 
-  <section class="shell" aria-labelledby="calculadora-titulo">
-    <div class="tool">
-      <h2 id="calculadora-titulo">Puntúa tus tareas</h2>
-      <p class="tool-intro">
-        Añade de 1 a 8 tareas que hoy se hacen a mano. Sé honesto con los minutos: mide una semana real o estima el
-        tiempo de una persona que sí haga esa tarea. Si no lo sabes, haz la prueba con una estimación y repítela
-        cuando tengas el dato medido.
-      </p>
+    <section class="calc" aria-labelledby="calculadora">
+      <header class="calc-head">
+        <span class="calc-tag"><Icon name="calculator" size={15} /> Calculadora</span>
+        <h2 id="calculadora">Puntúa tus tareas</h2>
+        <p class="calc-intro">
+          Añade de 1 a 8 tareas que hoy se hacen a mano. Sé honesto con los minutos: mide una semana real o estima el
+          tiempo de una persona que sí haga esa tarea. Si no lo sabes, haz la prueba con una estimación y repítela
+          cuando tengas el dato medido.
+        </p>
+      </header>
 
       <form id="calc-form" novalidate>
-        <div id="tasks"></div>
+        <div id="tasks" class="tasks"></div>
 
-        <div class="calc-actions">
-          <button type="button" id="add-task" class="btn btn-outline">
-            Añadir otra tarea
-          </button>
-          <button type="submit" class="btn btn-dark">
-            Calcular mi primer piloto <Icon name="arrow" size={15} class="arrow" />
+        <div class="calc-pad">
+          <button type="button" id="add-task" class="add-task icon-hover">
+            <Icon name="plus" size={16} />
+            <span>Añadir otra tarea</span>
           </button>
         </div>
-        <p class="calc-error" id="calc-error" role="alert" hidden></p>
 
+        <div class="opt-wrap">
         <fieldset class="opt-box">
           <legend>Opcional, para el retorno en euros</legend>
           <p class="opt-help">
             Si los rellenas, la calculadora estima el valor anual de las horas liberables y los meses de retorno
             simple. Sin estos dos datos no hay retorno en euros, solo el orden de tus tareas.
           </p>
-          <div class="opt-grid">
+          <div class="pair">
             <div class="field">
-              <label for="cost-hour">Coste por hora de quien hace hoy la tarea (€/hora)</label>
-              <input id="cost-hour" type="text" inputmode="decimal" placeholder="Por ejemplo, 25" />
+              <label for="cost-hour">Coste por hora de quien hace hoy la tarea</label>
+              <div class="unit">
+                <input id="cost-hour" type="text" inputmode="decimal" placeholder="Por ejemplo, 25" />
+                <span aria-hidden="true">€/hora</span>
+              </div>
             </div>
             <div class="field">
-              <label for="pilot-price">Precio orientativo del piloto (€, si lo tienes)</label>
-              <input id="pilot-price" type="text" inputmode="decimal" placeholder="Por ejemplo, 8000" />
+              <label for="pilot-price">Precio orientativo del piloto, si lo tienes</label>
+              <div class="unit">
+                <input id="pilot-price" type="text" inputmode="decimal" placeholder="Por ejemplo, 8000" />
+                <span aria-hidden="true">€</span>
+              </div>
             </div>
           </div>
         </fieldset>
+        </div>
+
+        <div class="calc-submit">
+          <button type="submit" class="btn btn-dark calc-go" id="calc-go">
+            <span class="go-face go-idle">Calcular mi primer piloto <Icon name="arrow" size={16} class="arrow" /></span>
+            <span class="go-face go-busy" aria-hidden="true"><span class="go-step" id="go-step">Leyendo tus tareas</span></span>
+            <span class="go-face go-done" aria-hidden="true"><Icon name="check" size={18} /> Resultado listo</span>
+            <span class="go-bar" aria-hidden="true"><span></span></span>
+          </button>
+          <p class="sr-only" id="calc-status" role="status" aria-live="polite"></p>
+          <p class="calc-error" id="calc-error" role="alert" hidden></p>
+        </div>
       </form>
 
       <noscript>
@@ -157,252 +178,309 @@ const webApp: Record<string, unknown> = {
           ejemplos resueltos que puedes rehacer a mano: horas al año, revisión humana, complejidad y riesgo.
         </p>
       </noscript>
+    </section>
 
-      <section id="results" class="results" aria-live="polite" hidden>
-        <h3>Tu resultado</h3>
-        <div id="results-body"></div>
+    <section id="results" class="results" aria-live="polite" tabindex="-1" hidden>
+      <h3>Tu resultado</h3>
+      <div id="results-body"></div>
 
-        <form id="report-form" class="report" novalidate>
-          <h4>Recibe este informe por correo</h4>
-          <p>
-            Te enviamos el texto del resultado tal como lo ves arriba. Tus tareas no se guardan en ningún servidor de
-            OSIX: el correo sale de tu navegador a la dirección que escribas.
-          </p>
+      <form id="report-form" class="report" novalidate>
+        <h4>¿Quieres que revisemos tu resultado?</h4>
+        <p>
+          Al enviarlo, recibimos el resultado y los datos que has puesto en la calculadora. Te contestaremos
+          personalmente para decirte qué haríamos, qué no merece la pena y qué costaría; la primera conversación es
+          gratuita.
+        </p>
+        <div class="field">
+          <label for="report-name">Nombre</label>
+          <input id="report-name" name="user_name" type="text" autocomplete="name" required maxlength="120" />
+        </div>
+        <div class="field">
+          <label for="report-email">Email</label>
+          <input id="report-email" name="user_email" type="email" autocomplete="email" required maxlength="254" />
+        </div>
+        <label class="check">
+          <input id="report-consent" type="checkbox" required />
+          <span>Acepto que OSIX reciba mi resultado y use mi email solo para responder a esta consulta, según la <a href="/privacidad/">política de privacidad</a>.</span>
+        </label>
+        <div class="hp" aria-hidden="true">
+          <label for="report-website">Deja este campo vacío</label>
+          <input id="report-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        {recaptchaSiteKey && <div class="captcha" id="report-captcha" data-sitekey={recaptchaSiteKey}></div>}
+        <div class="report-actions">
+          <button type="submit" class="btn btn-light">Enviar resultado a OSIX</button>
+          <button type="button" id="print-report" class="btn btn-outline">Imprimir informe</button>
+        </div>
+        <p class="status" id="report-status" role="status" aria-live="polite"></p>
+        <p class="mailto-box" id="mailto-box" hidden></p>
+        {
+          recaptchaSiteKey && (
+            <p class="captcha-note">
+              Este sitio está protegido por reCAPTCHA y se aplican la{' '}
+              <a href="https://policies.google.com/privacy">política de privacidad</a> y las{' '}
+              <a href="https://policies.google.com/terms">condiciones del servicio</a> de Google.
+            </p>
+          )
+        }
+      </form>
+    </section>
+
+    <!-- The printed report: filled by the script after each calculation and moved to the end of
+         <body>, so print can hide everything else and keep the result to one sheet. -->
+    <div id="print-sheet" class="print-sheet" aria-hidden="true"></div>
+
+    <template id="task-template">
+      <fieldset class="task">
+        <legend class="task-title"><span class="task-n">1</span><span class="task-label">Tarea 1</span></legend>
+        <button type="button" class="remove-task" hidden>Quitar</button>
+        <div class="field">
+          <label data-label-for="name">Nombre de la tarea</label>
+          <input data-field="name" type="text" maxlength="80" placeholder="Por ejemplo, teclear albaranes de proveedores" />
+        </div>
+        <div class="field">
+          <label data-label-for="type">Tipo de tarea</label>
+          <select data-field="type">
+            <option value="documentos">Documento que hay que leer y teclear (albarán, factura, PDF)</option>
+            <option value="correo">Correo que hay que clasificar o responder</option>
+            <option value="presupuestos">Presupuesto u oferta que hay que preparar</option>
+            <option value="datos">Copiar datos de un sistema a otro</option>
+            <option value="informes">Informe periódico que hay que reunir</option>
+            <option value="atencion">Consulta repetitiva de cliente</option>
+            <option value="otro">Otra tarea repetitiva</option>
+          </select>
+        </div>
+        <div class="pair">
           <div class="field">
-            <label for="report-email">Email</label>
-            <input id="report-email" name="user_email" type="email" autocomplete="email" required maxlength="254" />
+            <label data-label-for="volume">Veces por semana</label>
+            <div class="unit">
+              <input data-field="volume" type="text" inputmode="decimal" placeholder="Por ejemplo, 120" />
+              <span aria-hidden="true">veces</span>
+            </div>
           </div>
-          <label class="check">
-            <input id="report-consent" type="checkbox" required />
-            <span>Acepto que OSIX Tech use este email solo para enviarme este informe y responder si pregunto algo. <a href="/privacidad/">Política de privacidad</a></span>
-          </label>
-          <div class="hp" aria-hidden="true">
-            <label for="report-website">Deja este campo vacío</label>
-            <input id="report-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          <div class="field">
+            <label data-label-for="minutes">Minutos por caso, hoy</label>
+            <div class="unit">
+              <input data-field="minutes" type="text" inputmode="decimal" placeholder="Por ejemplo, 6" />
+              <span aria-hidden="true">min</span>
+            </div>
           </div>
-          <div class="report-actions">
-            <button type="submit" class="btn btn-dark">Enviarme el informe</button>
-            <button type="button" id="print-report" class="btn btn-outline">Imprimir informe</button>
+        </div>
+        <p class="live" data-live aria-live="polite">Escribe las veces y los minutos para ver las horas al año.</p>
+        <fieldset class="choice" data-choice="review">
+          <legend>Revisión humana que queráis mantener</legend>
+          <div class="opts">
+            <label class="opt">
+              <input type="radio" data-field="review" value="excepcion" checked />
+              <span class="opt-t">Revisión de excepciones · 15&nbsp;%</span>
+              <span class="opt-d">El sistema avanza y una persona revisa lo que falla</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="review" value="breve" />
+              <span class="opt-t">Revisión breve · 40&nbsp;%</span>
+              <span class="opt-d">De cada caso, antes de usarlo</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="review" value="completa" />
+              <span class="opt-t">Revisión completa · 65&nbsp;%</span>
+              <span class="opt-d">De cada caso, antes de enviar o pagar</span>
+            </label>
           </div>
-          <p class="status" id="report-status" role="status" aria-live="polite"></p>
-          <p class="mailto-box" id="mailto-box" hidden></p>
-        </form>
-      </section>
+        </fieldset>
+        <fieldset class="choice" data-choice="systems">
+          <legend>Sistemas a los que se va a conectar</legend>
+          <div class="opts">
+            <label class="opt">
+              <input type="radio" data-field="systems" value="1" checked />
+              <span class="opt-t">Uno</span>
+              <span class="opt-d">Por ejemplo, solo el ERP</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="systems" value="2" />
+              <span class="opt-t">Dos</span>
+              <span class="opt-d">Por ejemplo, correo y ERP</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="systems" value="3" />
+              <span class="opt-t">Tres o más</span>
+              <span class="opt-d">Varios programas a la vez</span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset class="choice" data-choice="data">
+          <legend>¿Cómo tenéis los datos ahora?</legend>
+          <div class="opts">
+            <label class="opt">
+              <input type="radio" data-field="data" value="ordenados" checked />
+              <span class="opt-t">Ordenados</span>
+              <span class="opt-d">Accesibles en un sitio</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="data" value="mixtos" />
+              <span class="opt-t">Mixtos</span>
+              <span class="opt-d">Ordenados en parte, con huecos y formatos distintos</span>
+            </label>
+            <label class="opt">
+              <input type="radio" data-field="data" value="dispersos" />
+              <span class="opt-t">Dispersos</span>
+              <span class="opt-d">Entre hojas, correos y papeles</span>
+            </label>
+          </div>
+        </fieldset>
+      </fieldset>
+    </template>
     </div>
-  </section>
+  </Fragment>
 
-  <div class="shell prose read">
+  <p>
+    Si prefieres no teclear nada, la respuesta corta es esta: el mejor primer proceso para una pyme suele ser
+    repetitivo, medible y con un responsable claro. En producción, los dos patrones que mejor hemos medido son los
+    documentos de proveedores que hoy se teclean a mano y el correo comercial que hoy se clasifica y se contesta uno
+    a uno. Más abajo verás las cifras publicadas de ambos, con su límite.
+  </p>
+
+  <blockquote>
     <p>
-      Si prefieres no teclear nada, la respuesta corta es esta: el mejor primer proceso para una pyme suele ser
-      repetitivo, medible y con un responsable claro. En producción, los dos patrones que mejor hemos medido son los
-      documentos de proveedores que hoy se teclean a mano y el correo comercial que hoy se clasifica y se contesta uno
-      a uno. Más abajo verás las cifras publicadas de ambos, con su límite.
+      <strong>Prueba en producción:</strong> en Roydisa, el flujo de documentos de proveedores trató
+      <strong>más de 30.000 ficheros</strong> en seis meses, con una mediana de <strong>27 segundos</strong> de la
+      foto al Excel. El caso no mide horas ahorradas frente al trabajo manual, y por eso esta calculadora te pide
+      tus minutos reales en vez de prometer un ahorro. <a href="/casos/roydisa-ocr-documentos-proveedores/">Ver el caso de Roydisa</a>.
     </p>
+  </blockquote>
 
-    <blockquote>
-      <p>
-        <strong>Prueba en producción:</strong> en Roydisa, el flujo de documentos de proveedores trató
-        <strong>más de 30.000 ficheros</strong> en seis meses, con una mediana de <strong>27 segundos</strong> de la
-        foto al Excel. El caso no mide horas ahorradas frente al trabajo manual, y por eso esta calculadora te pide
-        tus minutos reales en vez de prometer un ahorro. <a href="/casos/roydisa-ocr-documentos-proveedores/">Ver el caso de Roydisa</a>.
-      </p>
-    </blockquote>
+  <h2 id="como-puntua">Cómo puntúa la calculadora, paso a paso</h2>
+  <p>
+    Cada tarea entra con cuatro datos tuyos: cuántas veces se hace por semana, cuántos minutos lleva cada vez, qué
+    revisión humana necesita y cuántos sistemas y qué calidad de datos toca. Con eso calcula tres cosas por tarea y
+    las ordena. Ningún dato sale de tu navegador.
+  </p>
+  <ul>
+    <li>
+      <strong>Horas actuales al año.</strong> Volumen por semana por minutos por caso, por 48 semanas laborables.
+      Es el tamaño real del trabajo manual, sin adornos.
+    </li>
+    <li>
+      <strong>Horas liberables al año.</strong> Las horas actuales menos la revisión humana que quedaría. La
+      herramienta aplica un porcentaje según el tipo de tarea que elijas: 15 % si solo se revisan excepciones,
+      40 % si cada caso lleva una revisión breve y 65 % si una persona revisa el caso completo antes de usarlo.
+      Son supuestos declarados, no mediciones de tu empresa. Cámbialos mentalmente y mira si el orden se mantiene.
+    </li>
+    <li>
+      <strong>Complejidad y riesgo, de 0 a 100.</strong> La complejidad sube con el número de sistemas (uno, dos o
+      tres o más) y con datos dispersos. El riesgo baja cuanta más revisión humana
+      mantengáis. Una tarea compleja o arriesgada no es mala idea: es un piloto que hay que acotar mucho o preparar
+      ordenando datos antes.
+    </li>
+  </ul>
+  <p>
+    La <strong>puntuación de orden</strong> (0 a 100) combina esos datos: 40 % horas liberables frente a tu tarea
+    más grande, 15 % frecuencia semanal, 25 % facilidad (100 menos complejidad) y 20 % seguridad (100 menos
+    riesgo). Es una puntuación relativa entre tus propias tareas, no una nota universal: sirve para decidir cuál
+    probar primero, no para comparar empresas entre sí.
+  </p>
+  <p>
+    Sobre el <strong>retorno</strong>, la herramienta es deliberadamente estrecha. Si añades tu coste por hora,
+    multiplica las horas liberables por ese coste y obtienes un valor anual estimado. Si además añades un precio
+    orientativo del piloto, divide ese precio entre el valor mensual estimado y obtienes los meses de retorno
+    simple. Ese cálculo no incluye licencias, mantenimiento, formación ni el tiempo de tu equipo durante el
+    proyecto. Úsalo para descartar ideas imposibles, no como promesa de ahorro.
+  </p>
+  <p>
+    El plazo que sugiere cada tarea es una orientación de alcance, no un compromiso: piloto pequeño y acotado,
+    de dos a cuatro semanas, cuando hay un sistema o dos y datos razonables; piloto medio,
+    de cuatro a ocho semanas, cuando la complejidad exige recortar el alcance; y piloto
+    amplio, de dos a cuatro meses, cuando hay tres o más sistemas o datos dispersos. OSIX acuerda
+    alcance y precio cerrado con cada cliente antes de empezar, y un proyecto puede durar desde unas dos semanas
+    hasta seis meses según ese alcance.
+  </p>
 
-    <h2>Cómo puntúa la calculadora, paso a paso</h2>
-    <p>
-      Cada tarea entra con cuatro datos tuyos: cuántas veces se hace por semana, cuántos minutos lleva cada vez, qué
-      revisión humana necesita y cuántos sistemas y qué calidad de datos toca. Con eso calcula tres cosas por tarea y
-      las ordena. Ningún dato sale de tu navegador.
-    </p>
-    <ul>
-      <li>
-        <strong>Horas actuales al año.</strong> Volumen por semana por minutos por caso, por 48 semanas laborables.
-        Es el tamaño real del trabajo manual, sin adornos.
-      </li>
-      <li>
-        <strong>Horas liberables al año.</strong> Las horas actuales menos la revisión humana que quedaría. La
-        herramienta aplica un porcentaje según el tipo de tarea que elijas: 15 % si solo se revisan excepciones,
-        40 % si cada caso lleva una revisión breve y 65 % si una persona revisa el caso completo antes de usarlo.
-        Son supuestos declarados, no mediciones de tu empresa. Cámbialos mentalmente y mira si el orden se mantiene.
-      </li>
-      <li>
-        <strong>Complejidad y riesgo, de 0 a 100.</strong> La complejidad sube con el número de sistemas (uno, dos o
-        tres o más) y con datos dispersos. El riesgo sube con el coste de un error y baja cuando la revisión es
-        completa. Una tarea compleja o arriesgada no es mala idea: es un piloto que hay que acotar mucho o preparar
-        ordenando datos antes.
-      </li>
-    </ul>
-    <p>
-      La <strong>puntuación de orden</strong> (0 a 100) combina esos datos: 40 % horas liberables frente a tu tarea
-      más grande, 15 % frecuencia semanal, 25 % facilidad (100 menos complejidad) y 20 % seguridad (100 menos
-      riesgo). Es una puntuación relativa entre tus propias tareas, no una nota universal: sirve para decidir cuál
-      probar primero, no para comparar empresas entre sí.
-    </p>
-    <p>
-      Sobre el <strong>retorno</strong>, la herramienta es deliberadamente estrecha. Si añades tu coste por hora,
-      multiplica las horas liberables por ese coste y obtienes un valor anual estimado. Si además añades un precio
-      orientativo del piloto, divide ese precio entre el valor mensual estimado y obtienes los meses de retorno
-      simple. Ese cálculo no incluye licencias, mantenimiento, formación ni el tiempo de tu equipo durante el
-      proyecto. Úsalo para descartar ideas imposibles, no como promesa de ahorro.
-    </p>
-    <p>
-      El plazo que sugiere cada tarea es una orientación de alcance, no un compromiso: piloto pequeño y acotado,
-      de dos a cuatro semanas, cuando hay un sistema o dos, datos razonables y el error se contiene; piloto medio,
-      de cuatro a ocho semanas, cuando la complejidad o el coste de un error exigen recortar el alcance; y piloto
-      amplio, de dos a cuatro meses, cuando hay tres o más sistemas, datos dispersos o un error caro. OSIX acuerda
-      alcance y precio cerrado con cada cliente antes de empezar, y un proyecto puede durar desde unas dos semanas
-      hasta seis meses según ese alcance.
-    </p>
+  <h2 id="ejemplos">Tres ejemplos resueltos con los números que pedimos</h2>
+  <p>
+    Estos tres casos son inventados a propósito, para que veas el método sin disfrazar ninguna empresa real. Tus
+    números darán otro orden, y eso es lo correcto: la calculadora no premia un tipo de tarea, premia volumen,
+    minutos y poca complejidad.
+  </p>
 
-    <h2>Tres ejemplos resueltos con los números que pedimos</h2>
-    <p>
-      Estos tres casos son inventados a propósito, para que veas el método sin disfrazar ninguna empresa real. Tus
-      números darán otro orden, y eso es lo correcto: la calculadora no premia un tipo de tarea, premia volumen,
-      minutos y un error contenible.
-    </p>
+  <h3>Ejemplo 1: albaranes de proveedores en una distribuidora</h3>
+  <ul>
+    <li><strong>Datos de entrada:</strong> 120 albaranes por semana, 6 minutos por albarán, solo revisión de excepciones, dos sistemas (correo y ERP) y datos mixtos.</li>
+    <li><strong>La cuenta:</strong> 120 × 6 minutos × 48 semanas = 576 horas al año hoy. Con un 15 % de revisión quedan unas 490 horas liberables al año.</li>
+    <li><strong>La lectura:</strong> complejidad media y riesgo contenido. Es el patrón exacto del <a href="/casos/roydisa-ocr-documentos-proveedores/">caso de Roydisa</a>, donde el flujo trató más de 30.000 ficheros en seis meses: un piloto pequeño acotado a un tipo de documento y a los proveedores más frecuentes.</li>
+  </ul>
 
-    <h3>Ejemplo 1: albaranes de proveedores en una distribuidora</h3>
-    <ul>
-      <li><strong>Datos de entrada:</strong> 120 albaranes por semana, 6 minutos por albarán, solo revisión de excepciones, dos sistemas (correo y ERP), datos mixtos y un error medio (retrabajo).</li>
-      <li><strong>La cuenta:</strong> 120 × 6 minutos × 48 semanas = 576 horas al año hoy. Con un 15 % de revisión quedan unas 490 horas liberables al año.</li>
-      <li><strong>La lectura:</strong> complejidad media y riesgo contenido. Es el patrón exacto del <a href="/casos/roydisa-ocr-documentos-proveedores/">caso de Roydisa</a>, donde el flujo trató más de 30.000 ficheros en seis meses: un piloto pequeño acotado a un tipo de documento y a los proveedores más frecuentes.</li>
-    </ul>
+  <h3>Ejemplo 2: correo comercial diario en una distribuidora</h3>
+  <ul>
+    <li><strong>Datos de entrada:</strong> 250 correos comerciales por semana, 8 minutos por correo entre clasificar, cruzar datos y preparar respuesta, revisión breve de cada propuesta, dos sistemas y datos mixtos.</li>
+    <li><strong>La cuenta:</strong> 250 × 8 × 48 = 1.600 horas al año hoy. Con un 40 % de revisión quedan 960 horas liberables al año, y por eso ganaría a los albaranes del ejemplo anterior en el orden.</li>
+    <li><strong>La lectura:</strong> volumen alto y reglas estables. Es el patrón del <a href="/casos/iciga-correo-crm/">caso de ICIGA</a>: 99,5 % de los correos comerciales con propuesta lista y una mediana de 29 segundos de correo a propuesta, con el envío siempre en manos de una persona. El piloto sensato cubre un buzón o un tipo de solicitud, no toda la bandeja el primer día.</li>
+  </ul>
 
-    <h3>Ejemplo 2: correo comercial diario en una distribuidora</h3>
-    <ul>
-      <li><strong>Datos de entrada:</strong> 250 correos comerciales por semana, 8 minutos por correo entre clasificar, cruzar datos y preparar respuesta, revisión breve de cada propuesta, dos sistemas, datos mixtos y error medio.</li>
-      <li><strong>La cuenta:</strong> 250 × 8 × 48 = 1.600 horas al año hoy. Con un 40 % de revisión quedan 960 horas liberables al año, y por eso ganaría a los albaranes del ejemplo anterior en el orden.</li>
-      <li><strong>La lectura:</strong> volumen alto y reglas estables. Es el patrón del <a href="/casos/iciga-correo-crm/">caso de ICIGA</a>: 99,5 % de los correos comerciales con propuesta lista y una mediana de 29 segundos de correo a propuesta, con el envío siempre en manos de una persona. El piloto sensato cubre un buzón o un tipo de solicitud, no toda la bandeja el primer día.</li>
-    </ul>
+  <h3>Ejemplo 3: presupuestos recurrentes en una empresa de instalaciones</h3>
+  <ul>
+    <li><strong>Datos de entrada:</strong> 25 presupuestos por semana, 40 minutos por presupuesto, revisión breve antes de enviar, un solo sistema y precios ordenados en una tarifa.</li>
+    <li><strong>La cuenta:</strong> 25 × 40 × 48 = 800 horas al año hoy. Con un 40 % de revisión quedan 480 horas liberables al año: menos que los dos ejemplos anteriores, pero con la complejidad más baja de los tres.</li>
+    <li><strong>La lectura:</strong> la puntuación lo deja tercero por horas, pero un presupuesto mal enviado es dinero y eso obliga a una regla clara: el sistema prepara el borrador y una persona aprueba precio y condiciones antes de enviar. Si tu tarifa no está ordenada, el primer proyecto es ordenarla, no automatizar.</li>
+  </ul>
 
-    <h3>Ejemplo 3: presupuestos recurrentes en una empresa de instalaciones</h3>
-    <ul>
-      <li><strong>Datos de entrada:</strong> 25 presupuestos por semana, 40 minutos por presupuesto, revisión breve antes de enviar, un solo sistema, precios ordenados en una tarifa y error alto (un presupuesto mal enviado es dinero).</li>
-      <li><strong>La cuenta:</strong> 25 × 40 × 48 = 800 horas al año hoy. Con un 40 % de revisión quedan 480 horas liberables al año: menos que los dos ejemplos anteriores, pero con la complejidad más baja de los tres.</li>
-      <li><strong>La lectura:</strong> la puntuación lo deja tercero por horas, pero el riesgo alto obliga a una regla clara: el sistema prepara el borrador y una persona aprueba precio y condiciones antes de enviar. Si tu tarifa no está ordenada, el primer proyecto es ordenarla, no automatizar.</li>
-    </ul>
+  <h2 id="que-hacer">Qué hacer con tu resultado</h2>
+  <ul>
+    <li><strong>Elige una sola tarea ganadora y acótala.</strong> Escribe el alcance en una frase: cuando ocurre X, el sistema prepara Y y una persona revisa Z antes de W. Si no puedes completar la frase, el piloto es demasiado amplio. La <a href="/guias/como-automatizar-proceso-empresa-paso-a-paso/">guía paso a paso</a> desarrolla este punto y el resto de la secuencia.</li>
+    <li><strong>Mide tu línea base una semana.</strong> Anota minutos por caso, errores y retrabajo con el criterio que usarás después. Sin esa medida, ningún ahorro futuro será creíble, ni para ti ni para quien te venda el proyecto.</li>
+    <li><strong>Fija la métrica y el criterio de parada antes de empezar.</strong> Por ejemplo: minutos por caso hoy frente a minutos de revisión por caso en el piloto, y qué nivel de error obliga a parar. <a href="/guias/medir-resultados-ia-pyme/">Medir si la IA da resultados</a> explica cómo comparar sin engañarte.</li>
+    <li><strong>Decide el nivel técnico después del proceso.</strong> Muchas tareas se resuelven con reglas entre aplicaciones; la IA aporta cuando hay lenguaje variable o documentos de formatos distintos. La <a href="/guias/procesos-pyme-automatizar-con-ia/">lista honesta de procesos automatizables</a> ordena los candidatos habituales con su límite.</li>
+  </ul>
 
-    <h2>Qué hacer con tu resultado</h2>
-    <ul>
-      <li><strong>Elige una sola tarea ganadora y acótala.</strong> Escribe el alcance en una frase: cuando ocurre X, el sistema prepara Y y una persona revisa Z antes de W. Si no puedes completar la frase, el piloto es demasiado amplio. La <a href="/guias/como-automatizar-proceso-empresa-paso-a-paso/">guía paso a paso</a> desarrolla este punto y el resto de la secuencia.</li>
-      <li><strong>Mide tu línea base una semana.</strong> Anota minutos por caso, errores y retrabajo con el criterio que usarás después. Sin esa medida, ningún ahorro futuro será creíble, ni para ti ni para quien te venda el proyecto.</li>
-      <li><strong>Fija la métrica y el criterio de parada antes de empezar.</strong> Por ejemplo: minutos por caso hoy frente a minutos de revisión por caso en el piloto, y qué nivel de error obliga a parar. <a href="/guias/medir-resultados-ia-pyme/">Medir si la IA da resultados</a> explica cómo comparar sin engañarte.</li>
-      <li><strong>Decide el nivel técnico después del proceso.</strong> Muchas tareas se resuelven con reglas entre aplicaciones; la IA aporta cuando hay lenguaje variable o documentos de formatos distintos. La <a href="/guias/procesos-pyme-automatizar-con-ia/">lista honesta de procesos automatizables</a> ordena los candidatos habituales con su límite.</li>
-    </ul>
+  <h2 id="limite">El límite honesto de esta calculadora</h2>
+  <p>
+    Esta herramienta ordena tus tareas con tus estimaciones. No ha medido tu empresa, no conoce tu ERP ni tus
+    excepciones reales, y ningún porcentaje de revisión sustituye a una semana de medición. Tampoco convierte
+    horas liberables en dinero ahorrado: las horas solo valen si tu equipo las usa en trabajo útil o si procesas
+    más con el mismo coste. Úsala para elegir un piloto pequeño y medible. Después, que la medición del piloto
+    decida si merece la pena escalar, repetir con otro alcance o parar.
+  </p>
 
-    <h2>El límite honesto de esta calculadora</h2>
-    <p>
-      Esta herramienta ordena tus tareas con tus estimaciones. No ha medido tu empresa, no conoce tu ERP ni tus
-      excepciones reales, y ningún porcentaje de revisión sustituye a una semana de medición. Tampoco convierte
-      horas liberables en dinero ahorrado: las horas solo valen si tu equipo las usa en trabajo útil o si procesas
-      más con el mismo coste. Úsala para elegir un piloto pequeño y medible. Después, que la medición del piloto
-      decida si merece la pena escalar, repetir con otro alcance o parar.
-    </p>
+  <h2 id="como-se-elaboro">Cómo se elaboró esta herramienta</h2>
+  <p>
+    La publica OSIX Tech. Los supuestos de revisión (15 %, 40 % y 65 %), las 48 semanas laborables y los pesos de
+    la puntuación (40 % horas, 15 % frecuencia, 25 % facilidad y 20 % seguridad) son criterio profesional de OSIX,
+    no datos de mercado, y están escritos arriba para que puedas discutirlos o rehacer la cuenta. Los dos casos
+    citados, Roydisa e ICIGA, son clientes de OSIX con cifras publicadas y periodo medido en sus páginas de caso;
+    úsalos como referencia de patrones reales, no como promesa de tu resultado. Si una herramienta que ya tienes
+    resuelve tu tarea y tu equipo puede mantenerla, quizá no necesites un desarrollo a medida: esta calculadora
+    también sirve para ver eso, porque puntúa la tarea, no al proveedor.
+  </p>
 
-    <h2>Cómo se elaboró esta herramienta</h2>
-    <p>
-      La publica OSIX Tech. Los supuestos de revisión (15 %, 40 % y 65 %), las 48 semanas laborables y los pesos de
-      la puntuación (40 % horas, 15 % frecuencia, 25 % facilidad y 20 % seguridad) son criterio profesional de OSIX,
-      no datos de mercado, y están escritos arriba para que puedas discutirlos o rehacer la cuenta. Los dos casos
-      citados, Roydisa e ICIGA, son clientes de OSIX con cifras publicadas y periodo medido en sus páginas de caso;
-      úsalos como referencia de patrones reales, no como promesa de tu resultado. Si una herramienta que ya tienes
-      resuelve tu tarea y tu equipo puede mantenerla, quizá no necesites un desarrollo a medida: esta calculadora
-      también sirve para ver eso, porque puntúa la tarea, no al proveedor.
-    </p>
+  <h2 id="fuentes">Fuentes</h2>
+  <ul>
+    <li><a href="/casos/roydisa-ocr-documentos-proveedores/">Caso Roydisa: documentos de proveedores a Excel en 27 segundos de mediana</a>, con su ventana medida y su límite.</li>
+    <li><a href="/casos/iciga-correo-crm/">Caso ICIGA: propuesta de respuesta en 29 segundos y CRM automático desde Gmail</a>, con su ventana medida y su límite.</li>
+    <li><a href="/guias/procesos-pyme-automatizar-con-ia/">Qué procesos de una pyme se pueden automatizar con IA</a>, la lista ordenada por retorno.</li>
+    <li><a href="/guias/como-automatizar-proceso-empresa-paso-a-paso/">Cómo automatizar un proceso de tu empresa paso a paso</a>, la secuencia completa tras elegir el proceso.</li>
+    <li><a href="/guias/piloto-ia-proyecto-precio-cerrado/">Empezar con un piloto de IA y contratar por proyecto cerrado</a>, nuestras condiciones de trabajo.</li>
+  </ul>
 
-    <h2>Fuentes</h2>
-    <ul>
-      <li><a href="/casos/roydisa-ocr-documentos-proveedores/">Caso Roydisa: documentos de proveedores a Excel en 27 segundos de mediana</a>, con su ventana medida y su límite.</li>
-      <li><a href="/casos/iciga-correo-crm/">Caso ICIGA: propuesta de respuesta en 29 segundos y CRM automático desde Gmail</a>, con su ventana medida y su límite.</li>
-      <li><a href="/guias/procesos-pyme-automatizar-con-ia/">Qué procesos de una pyme se pueden automatizar con IA</a>, la lista ordenada por retorno.</li>
-      <li><a href="/guias/como-automatizar-proceso-empresa-paso-a-paso/">Cómo automatizar un proceso de tu empresa paso a paso</a>, la secuencia completa tras elegir el proceso.</li>
-      <li><a href="/guias/piloto-ia-proyecto-precio-cerrado/">Empezar con un piloto de IA y contratar por proyecto cerrado</a>, nuestras condiciones de trabajo.</li>
-    </ul>
-  </div>
-
-  <div class="shell faq-wrap">
-    <Faq faqs={faqs} />
-  </div>
+  <Fragment slot="end">
+    <div class="tool-faq">
+      <Faq faqs={faqs} />
+    </div>
+  </Fragment>
 
   <CtaBand
+    slot="after"
     title="Si tu primera tarea ya está clara, la probamos"
     text="Cuéntanos el proceso que ha ganado en la calculadora y qué herramientas usas hoy. La primera conversación es gratuita: te decimos qué haríamos, qué no merece la pena y qué costaría acordarlo por proyecto cerrado."
   />
-</BaseLayout>
+</DocLayout>
 
-<template id="task-template">
-  <fieldset class="task">
-    <legend class="task-title">Tarea 1</legend>
-    <div class="task-grid">
-      <div class="field">
-        <label data-label-for="name">Nombre de la tarea</label>
-        <input data-field="name" type="text" maxlength="80" placeholder="Por ejemplo, teclear albaranes de proveedores" />
-      </div>
-      <div class="field">
-        <label data-label-for="type">Tipo de tarea</label>
-        <select data-field="type">
-          <option value="documentos">Documento que hay que leer y teclear (albarán, factura, PDF)</option>
-          <option value="correo">Correo que hay que clasificar o responder</option>
-          <option value="presupuestos">Presupuesto u oferta que hay que preparar</option>
-          <option value="datos">Copiar datos de un sistema a otro</option>
-          <option value="informes">Informe periódico que hay que reunir</option>
-          <option value="atencion">Consulta repetitiva de cliente</option>
-          <option value="otro">Otra tarea repetitiva</option>
-        </select>
-      </div>
-      <div class="field">
-        <label data-label-for="volume">Veces por semana</label>
-        <input data-field="volume" type="text" inputmode="decimal" placeholder="Por ejemplo, 120" />
-      </div>
-      <div class="field">
-        <label data-label-for="minutes">Minutos por caso, hoy</label>
-        <input data-field="minutes" type="text" inputmode="decimal" placeholder="Por ejemplo, 6" />
-      </div>
-      <div class="field">
-        <label data-label-for="review">Revisión humana tras automatizar</label>
-        <select data-field="review">
-          <option value="excepcion">Solo excepciones: el sistema avanza y una persona revisa lo que falla (15 %)</option>
-          <option value="breve">Revisión breve de cada caso antes de usarlo (40 %)</option>
-          <option value="completa">Revisión completa de cada caso antes de enviar o pagar (65 %)</option>
-        </select>
-      </div>
-      <div class="field">
-        <label data-label-for="systems">Sistemas que toca</label>
-        <select data-field="systems">
-          <option value="1">Un sistema (por ejemplo, solo el ERP)</option>
-          <option value="2">Dos sistemas (por ejemplo, correo y ERP)</option>
-          <option value="3">Tres o más sistemas</option>
-        </select>
-      </div>
-      <div class="field">
-        <label data-label-for="data">Estado de los datos</label>
-        <select data-field="data">
-          <option value="ordenados">Ordenados y accesibles en un sitio</option>
-          <option value="mixtos">Ordenados en parte, con huecos y formatos distintos</option>
-          <option value="dispersos">Dispersos entre hojas, correos y papeles</option>
-        </select>
-      </div>
-      <div class="field">
-        <label data-label-for="error">Si hay un error, ¿qué pasa?</label>
-        <select data-field="error">
-          <option value="bajo">Se detecta y se corrige sin daño</option>
-          <option value="medio" selected>Retrabajo o un retraso para un cliente</option>
-          <option value="alto">Un pago, un envío, un contrato o un dato personal afectado</option>
-        </select>
-      </div>
-    </div>
-    <button type="button" class="remove-task t-link" hidden>Quitar esta tarea</button>
-  </fieldset>
-</template>
 
 <script>
   // @ts-nocheck calculator runs in the browser with plain DOM values; types add no safety here.
   const WEEKS = 48;
   const REVIEW_SHARE = { excepcion: 0.15, breve: 0.4, completa: 0.65 };
   const REVIEW_LABEL = {
-    excepcion: 'solo revisión de excepciones (15 % del tiempo sigue en revisión)',
-    breve: 'revisión breve de cada caso (40 % del tiempo sigue en revisión)',
-    completa: 'revisión completa de cada caso (65 % del tiempo sigue en revisión)',
+    excepcion: 'solo revisión de excepciones (15\u00a0% del tiempo sigue en revisión)',
+    breve: 'revisión breve de cada caso (40\u00a0% del tiempo sigue en revisión)',
+    completa: 'revisión completa de cada caso (65\u00a0% del tiempo sigue en revisión)',
   };
   const TYPE_LABEL = {
     documentos: 'documento que hoy se teclea a mano',
@@ -427,7 +505,6 @@ const webApp: Record<string, unknown> = {
       'El bot debe saber derivar a una persona. Entrenadlo con las preguntas reales y medid cuántas resuelve sin frustrar al cliente.',
     otro: 'Documenta cómo se hace hoy, incluidos los atajos y las excepciones, antes de pillotear nada.',
   };
-  const SUGGESTIONS = TYPE_HINT;
 
   const tasksBox = document.getElementById('tasks');
   const template = document.getElementById('task-template');
@@ -461,8 +538,67 @@ const webApp: Record<string, unknown> = {
       .replace(/"/g, '&quot;');
   }
 
+  // Radios (choice cards) give the checked one; inputs and selects give themselves.
   function fieldOf(taskEl, name) {
-    return taskEl.querySelector('[data-field="' + name + '"]');
+    return (
+      taskEl.querySelector('[data-field="' + name + '"]:checked') ||
+      taskEl.querySelector('[data-field="' + name + '"]')
+    );
+  }
+
+  // Under the volume and minutes: the hours a year, as they are typed.
+  function updateLive(taskEl) {
+    const out = taskEl.querySelector('[data-live]');
+    const volume = parseNum(fieldOf(taskEl, 'volume').value);
+    const minutes = parseNum(fieldOf(taskEl, 'minutes').value);
+    if (!(volume > 0 && minutes > 0)) {
+      out.classList.remove('is-on');
+      out.textContent = 'Escribe las veces y los minutos para ver las horas al año.';
+      return;
+    }
+    const hoursYear = (volume * minutes * WEEKS) / 60;
+    const liberable = hoursYear * (1 - REVIEW_SHARE[fieldOf(taskEl, 'review').value]);
+    const h = fmt(hoursYear);
+    const l = fmt(liberable);
+    if (!out.classList.contains('is-on')) {
+      // First valid numbers: build the line once, and it slides in. From then on only
+      // the digits change, rolling like a clock.
+      out.classList.add('is-on');
+      out.innerHTML =
+        '<span class="sr-only" data-live-text></span>' +
+        '<span class="live-v" aria-hidden="true"><strong><span class="odo" data-odo="h"></span> h al año hoy</strong> · unas <span class="odo" data-odo="l"></span> h liberables con la revisión elegida</span>';
+    }
+    out.querySelector('[data-live-text]').textContent = h + ' h al año hoy · unas ' + l + ' h liberables con la revisión elegida';
+    setOdo(out.querySelector('[data-odo="h"]'), h);
+    setOdo(out.querySelector('[data-odo="l"]'), l);
+  }
+
+  // Rolling digits: each digit is a 0–9 strip in a one-line window, moved with transform.
+  // Columns are matched from the right, so 19 → 190 keeps the 9 rolling to 0 and the new
+  // left column rolls up from 0. Without motion the strips just sit at their digit.
+  function setOdo(el, text) {
+    const prev = el.dataset.v || '';
+    if (prev === text) return;
+    el.dataset.v = text;
+    const chars = text.split('');
+    let html = '';
+    chars.forEach(function (c, i) {
+      if (/\d/.test(c)) {
+        const fromRight = chars.length - 1 - i;
+        const old = prev.charAt(prev.length - 1 - fromRight);
+        const start = /\d/.test(old) ? Number(old) : 0;
+        html +=
+          '<span class="odo-d"><span class="odo-s" data-to="' + c + '" style="transform:translateY(-' + start * 10 + '%);transition-delay:' + fromRight * 40 + 'ms">' +
+          '<span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></span></span>';
+      } else {
+        html += '<span class="odo-c">' + escapeHtml(c) + '</span>';
+      }
+    });
+    el.innerHTML = html;
+    void el.offsetWidth; // commit the start position so the move transitions
+    el.querySelectorAll('.odo-s').forEach(function (strip) {
+      strip.style.transform = 'translateY(-' + Number(strip.dataset.to) * 10 + '%)';
+    });
   }
 
   function addTask() {
@@ -476,8 +612,12 @@ const webApp: Record<string, unknown> = {
     });
     node.querySelectorAll('input, select').forEach(function (input) {
       const key = input.getAttribute('data-field');
-      if (key) input.setAttribute('id', uid + '-' + key);
+      if (!key) return;
+      if (input.type === 'radio') input.name = uid + '-' + key;
+      else input.setAttribute('id', uid + '-' + key);
     });
+    fs.addEventListener('input', function () { updateLive(fs); });
+    fs.addEventListener('change', function () { updateLive(fs); });
     const remove = node.querySelector('.remove-task');
     remove.addEventListener('click', function () {
       fs.remove();
@@ -487,15 +627,19 @@ const webApp: Record<string, unknown> = {
     tasksBox.appendChild(node);
     renumber();
     refreshRemoveButtons();
+    if (taskCounter > 1) fs.querySelector('[data-field="name"]').focus();
   }
 
   function renumber() {
     const all = tasksBox.querySelectorAll('.task');
     all.forEach(function (fs, i) {
-      fs.querySelector('.task-title').textContent = 'Tarea ' + (i + 1);
+      fs.querySelector('.task-n').textContent = String(i + 1);
+      fs.querySelector('.task-label').textContent = 'Tarea ' + (i + 1);
     });
-    if (addBtn) addBtn.disabled = all.length >= 8;
-    if (addBtn) addBtn.textContent = all.length >= 8 ? 'Máximo de 8 tareas' : 'Añadir otra tarea';
+    if (addBtn) {
+      addBtn.disabled = all.length >= 8;
+      addBtn.querySelector('span').textContent = all.length >= 8 ? 'Máximo de 8 tareas' : 'Añadir otra tarea';
+    }
   }
 
   function refreshRemoveButtons() {
@@ -512,16 +656,9 @@ const webApp: Record<string, unknown> = {
     return Math.round(0.55 * s + 0.45 * d);
   }
 
-  function riskScore(errorCost, review) {
-    const e = { bajo: 10, medio: 45, alto: 80 }[errorCost] || 45;
+  function riskScore(review) {
     const r = { excepcion: 30, breve: 15, completa: 5 }[review] || 15;
-    return Math.round(0.7 * e + 0.3 * r);
-  }
-
-  function pilotBand(comp, rsk) {
-    if (comp >= 65 || rsk >= 65) return 'Piloto amplio y muy acotado (orientación: 2 a 4 meses). Ordena datos o recorta el alcance antes de empezar.';
-    if (comp >= 40) return 'Piloto medio acotado a una parte del proceso (orientación: 4 a 8 semanas).';
-    return 'Piloto pequeño y acotado (orientación: 2 a 4 semanas).';
+    return Math.round(0.7 * 45 + 0.3 * r);
   }
 
   function readTasks() {
@@ -536,7 +673,6 @@ const webApp: Record<string, unknown> = {
       const review = fieldOf(fs, 'review').value;
       const systems = Number(fieldOf(fs, 'systems').value);
       const data = fieldOf(fs, 'data').value;
-      const errorCost = fieldOf(fs, 'error').value;
       const label = 'Tarea ' + (i + 1);
       if (!(volume > 0)) problems.push(label + ': escribe las veces por semana.');
       if (!(minutes > 0)) problems.push(label + ': escribe los minutos por caso.');
@@ -552,11 +688,10 @@ const webApp: Record<string, unknown> = {
         review: review,
         systems: systems,
         data: data,
-        error: errorCost,
         hoursYear: hoursYear,
         liberable: liberable,
         comp: complexity(systems, data),
-        risk: riskScore(errorCost, review),
+        risk: riskScore(review),
       });
     });
     return { tasks: out, problems: problems };
@@ -570,107 +705,332 @@ const webApp: Record<string, unknown> = {
       errorBox.textContent = 'Revisa estos campos: ' + read.problems.join(' ');
       results.hidden = true;
       lastReportText = '';
+      document.documentElement.classList.remove('has-report');
       return;
     }
     errorBox.hidden = true;
+    runCalc(read);
+  }
+
+  // A short, staged "working" state before the results: the maths is instant, but a
+  // beat of progress makes the answer read as a result rather than a page jump. It is
+  // a mock: the steps are labels, the result is already computed when they start.
+  const goBtn = document.getElementById('calc-go');
+  const goStep = document.getElementById('go-step');
+  const calcStatus = document.getElementById('calc-status');
+  const STEPS = ['Leyendo tus tareas', 'Calculando horas', 'Puntuando el riesgo', 'Ordenando tareas'];
+  const STEP_MS = 420;
+  let busy = false;
+
+  function runCalc(read) {
+    if (busy) return;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still || !goBtn) {
+      showResults(read);
+      if (calcStatus) calcStatus.textContent = 'Resultado listo.';
+      results.scrollIntoView({ behavior: 'auto', block: 'start' });
+      results.focus({ preventScroll: true });
+      return;
+    }
+    busy = true;
+    goBtn.classList.remove('is-done');
+    goBtn.classList.add('is-busy');
+    goBtn.setAttribute('aria-busy', 'true');
+    calcStatus.textContent = 'Calculando tu resultado…';
+    STEPS.forEach(function (label, i) {
+      setTimeout(function () {
+        goStep.textContent = label;
+        goStep.classList.remove('is-swap');
+        void goStep.offsetWidth;
+        goStep.classList.add('is-swap');
+      }, i * STEP_MS);
+    });
+    setTimeout(function () {
+      goBtn.classList.remove('is-busy');
+      goBtn.classList.add('is-done');
+      goBtn.removeAttribute('aria-busy');
+      calcStatus.textContent = 'Resultado listo.';
+      showResults(read, true);
+      setTimeout(function () {
+        glideTo(results, function () {
+          results.classList.add('is-in');
+        }, function () {
+          results.focus({ preventScroll: true });
+        });
+      }, 380);
+      setTimeout(function () {
+        goBtn.classList.remove('is-done');
+        busy = false;
+      }, 2600);
+    }, STEPS.length * STEP_MS + 120);
+  }
+
+  // Eased scroll to the results, slower and softer than the browser's own smooth scroll.
+  // Wheel, touch or a key press hands control back to the visitor at once.
+  function glideTo(el, onHalf, onDone) {
+    const offset = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+    const start = window.scrollY;
+    const target = Math.max(0, Math.min(el.getBoundingClientRect().top + start - offset, document.documentElement.scrollHeight - window.innerHeight));
+    const dist = target - start;
+    const dur = Math.min(1200, Math.max(650, Math.abs(dist) * 0.7));
+    const ease = function (t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+    let t0 = null;
+    let half = false;
+    let stopped = false;
+    function stop() { stopped = true; }
+    ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, stop, { once: true, passive: true }); });
+    function cleanup() { ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.removeEventListener(ev, stop); }); }
+    function frame(now) {
+      if (t0 === null) t0 = now;
+      const p = Math.min(1, (now - t0) / dur);
+      if (!half && p >= 0.45) { half = true; onHalf(); }
+      if (stopped) { if (!half) onHalf(); cleanup(); onDone(); return; }
+      window.scrollTo({ top: start + dist * ease(p), behavior: 'instant' });
+      if (p < 1) requestAnimationFrame(frame);
+      else { cleanup(); onDone(); }
+    }
+    if (Math.abs(dist) < 2) { onHalf(); onDone(); return; }
+    requestAnimationFrame(frame);
+  }
+
+  // Copy for the result. The same sentences feed the screen, the printed sheet and the email,
+  // so the three always say the same thing. {x} marks are replaced with figures and units.
+  const COPY = {
+    VEREDICTO_CLARO_TITULO: 'Hay volumen para automatizar',
+    VEREDICTO_CLARO_TEXTO: 'Esta tarea puede liberar {horas_lib} al año ({jornadas} de 8 horas). Con este volumen tiene sentido plantear un piloto.',
+    VEREDICTO_PEQUENO_TITULO: 'Margen ajustado para automatizar',
+    VEREDICTO_PEQUENO_TEXTO: 'Esta tarea puede liberar {horas_lib} al año ({jornadas} de 8 horas). El volumen es moderado, así que conviene mantener el piloto pequeño y vigilar bien el coste.',
+    VEREDICTO_NO_TITULO: 'Aún no compensa automatizar',
+    VEREDICTO_NO_TEXTO: 'Esta tarea liberaría {horas_lib} al año ({jornadas} de 8 horas), así que ninguna justifica todavía un proyecto a medida. Puedes comprobar si has subestimado el volumen o los minutos, juntar tareas parecidas que compartan flujo o mirar si una herramienta estándar ya lo resuelve.',
+    RETORNO_CORTO: 'Con ese coste y ese precio de piloto, la inversión se recupera en {meses}, dentro del primer año.',
+    RETORNO_LARGO: 'El retorno se va a {meses}, un plazo largo para un piloto. Antes de avanzar, conviene recortar alcance o bajar el precio del proyecto.',
+    RETORNO_NO: 'Con un retorno de {meses}, ese precio no compensa aunque la tarea tenga horas.',
+    RETORNO_LIMITES: 'Este cálculo deja fuera licencias, mantenimiento, formación y el tiempo de tu equipo durante el proyecto, y esas horas solo cuentan si luego se dedican a trabajo útil.',
+    SIN_EUROS: 'Falta tu coste por hora para traducir estas horas a euros. Si añades coste por hora y precio orientativo del piloto en el apartado opcional de la calculadora, obtendrás el valor anual y los meses de retorno.',
+    POR_QUE_UNICA: 'Solo has incluido una tarea, así que no hay otra con la que compararla. Si añades más, la calculadora las ordena entre sí para ver por cuál conviene empezar.',
+    POR_QUE_MAS_HORAS: 'Queda primera porque es la tarea que más horas libera de las que has incluido, y ese es el factor que más pesa en la puntuación.',
+    POR_QUE_MAS_SENCILLA: '{otra} libera más tiempo ({horas_otra} al año), pero esta tarea puntúa por delante porque es más sencilla o más segura de automatizar.',
+    ALCANCE_BAJA: 'Con esta complejidad de sistemas y datos, encaja un piloto pequeño de 2 a 4 semanas orientativas.',
+    ALCANCE_MEDIA: 'Con esta complejidad de sistemas y datos, conviene un piloto acotado a una parte del proceso, de 4 a 8 semanas orientativas.',
+    ALCANCE_ALTA: 'Esta complejidad de sistemas y datos lleva a un piloto de 2 a 4 meses orientativos. Antes de empezar, conviene ordenar los datos o recortar el alcance.',
+    ALCANCE_NOTA: 'Estos plazos son orientativos; en OSIX acordamos alcance y precio cerrado antes de empezar.',
+    HORAS: 'Hoy esta tarea ocupa {horas_hoy} al año ({veces} por semana × {minutos} × 48 semanas). Con la revisión elegida puedes liberar {horas_lib}, lo que equivale a {jornadas} de trabajo.',
+    METODO: 'La puntuación ordena tus tareas entre sí y vale solo dentro de este cálculo. Todas las cifras salen de tus estimaciones con los supuestos de la calculadora y pueden variar frente a una medición real en tu empresa.',
+  };
+  const TIER_CLEAR = 250; // liberable hours a year from which a pilot clearly pays
+  const TIER_SMALL = 80; // below this, no task justifies a custom project yet
+  const REVIEW_SHORT = { excepcion: 'Excepciones', breve: 'Breve', completa: 'Completa' };
+  const LEVEL_LABEL = { BAJA: 'Baja', MEDIA: 'Media', ALTA: 'Alta' };
+  const SYSTEMS_LABEL = { 1: 'un sistema', 2: 'dos sistemas', 3: 'tres sistemas o más' };
+
+  function fill(key, vars) {
+    return COPY[key].replace(/\{(\w+)\}/g, function (_, k) { return vars[k] === undefined ? '' : vars[k]; });
+  }
+
+  // A figure with its unit and the right number: "1 hora", "0,4 horas", "490 horas".
+  // One rounding rule for every figure, so the cards, the text and the table agree.
+  function num(n) {
+    return n.toLocaleString('es-ES', { maximumFractionDigits: n < 10 ? 1 : 0 });
+  }
+
+  function qty(n, one, many) {
+    const s = num(n);
+    return s + ' ' + (s === '1' ? one : many);
+  }
+
+  function level(comp) {
+    if (comp >= 65) return 'ALTA';
+    if (comp >= 40) return 'MEDIA';
+    return 'BAJA';
+  }
+
+  // Everything the three outputs say, decided once.
+  function buildReport(read) {
     const tasks = read.tasks;
     const maxLib = Math.max.apply(null, tasks.map(function (t) { return t.liberable; }));
     tasks.forEach(function (t) {
       const value = maxLib > 0 ? (100 * t.liberable) / maxLib : 0;
       const freq = Math.min(100, t.volume / 2.5);
       t.score = Math.round(0.4 * value + 0.15 * freq + 0.25 * (100 - t.comp) + 0.2 * (100 - t.risk));
-      t.band = pilotBand(t.comp, t.risk);
+      t.level = level(t.comp);
     });
     const ranked = tasks.slice().sort(function (a, b) { return b.score - a.score; });
-    const winner = ranked[0];
+    const w = ranked[0];
+
+    const vars = {
+      nombre: w.name,
+      horas_hoy: qty(w.hoursYear, 'hora', 'horas'),
+      horas_lib: qty(w.liberable, 'hora', 'horas'),
+      jornadas: qty(w.liberable / 8, 'jornada', 'jornadas'),
+      veces: qty(w.volume, 'vez', 'veces'),
+      minutos: qty(w.minutes, 'minuto', 'minutos'),
+    };
+
+    const tier = w.liberable >= TIER_CLEAR ? 'CLARO' : w.liberable >= TIER_SMALL ? 'PEQUENO' : 'NO';
+
+    let why;
+    if (ranked.length === 1) why = fill('POR_QUE_UNICA', vars);
+    else if (w.liberable >= maxLib) why = fill('POR_QUE_MAS_HORAS', vars);
+    else {
+      const top = tasks.filter(function (t) { return t.liberable === maxLib; })[0];
+      why = fill('POR_QUE_MAS_SENCILLA', { otra: top.name, horas_otra: qty(top.liberable, 'hora', 'horas') });
+    }
 
     const costHour = parseNum(document.getElementById('cost-hour').value);
     const pilotPrice = parseNum(document.getElementById('pilot-price').value);
-    let paybackHtml = '';
-    let paybackText = '';
-    if (Number.isFinite(costHour) && costHour > 0) {
-      const annualValue = winner.liberable * costHour;
-      if (Number.isFinite(pilotPrice) && pilotPrice > 0) {
-        const months = pilotPrice / (annualValue / 12);
-        paybackHtml =
-          '<p><strong>Retorno simple estimado de tu primer piloto:</strong> unas ' +
-          fmt(winner.liberable) +
-          ' horas liberables al año valoradas a ' +
-          fmt(costHour) +
-          ' € por hora son unos ' +
-          fmt(annualValue) +
-          ' € al año. Con el precio orientativo de ' +
-          fmt(pilotPrice) +
-          ' € que has escrito, el retorno simple sería de unos ' +
-          fmt(months, 1) +
-          ' meses. No incluye licencias, mantenimiento, formación ni tu tiempo durante el proyecto, y las horas solo valen si tu equipo las usa en trabajo útil.</p>';
-        paybackText =
-          'Retorno simple estimado: ' + fmt(winner.liberable) + ' horas liberables al año x ' + fmt(costHour) + ' EUR/hora = unos ' + fmt(annualValue) + ' EUR al año. Con ' + fmt(pilotPrice) + ' EUR de piloto, retorno simple de unos ' + fmt(months, 1) + ' meses, sin licencias ni mantenimiento.';
-      } else {
-        paybackHtml =
-          '<p><strong>Valor anual estimado de tu primer piloto:</strong> unas ' +
-          fmt(winner.liberable) +
-          ' horas liberables al año a ' +
-          fmt(costHour) +
-          ' € por hora son unos ' +
-          fmt(annualValue) +
-          ' € al año, antes de licencias y mantenimiento. Para el plazo de retorno necesitaríamos además un precio orientativo del proyecto, acordado por alcance: no lo inventamos aquí.</p>';
-        paybackText =
-          'Valor anual estimado: ' + fmt(winner.liberable) + ' horas liberables al año x ' + fmt(costHour) + ' EUR/hora = unos ' + fmt(annualValue) + ' EUR al año. Sin precio del proyecto no calculamos meses de retorno.';
-      }
+    const annual = Number.isFinite(costHour) && costHour > 0 ? w.liberable * costHour : 0;
+    const months = annual && Number.isFinite(pilotPrice) && pilotPrice > 0 ? pilotPrice / (annual / 12) : 0;
+    let money;
+    if (months) {
+      const key = months <= 12 ? 'RETORNO_CORTO' : months <= 36 ? 'RETORNO_LARGO' : 'RETORNO_NO';
+      money = fill(key, { meses: qty(months, 'mes', 'meses') }) + ' ' + COPY.RETORNO_LIMITES;
+    } else if (annual) {
+      money = 'Valor anual estimado: ' + fmt(annual) + ' € (' + num(w.liberable) + ' h × ' + fmt(costHour) + ' €/h). ' + COPY.RETORNO_LIMITES;
     } else {
-      paybackHtml =
-        '<p><strong>Sin retorno en euros todavía.</strong> El orden de arriba no necesita precios. Si añades tu coste por hora y un precio orientativo de piloto, la herramienta estima el valor anual y los meses de retorno simple. La cuenta es: horas liberables × coste por hora = valor anual; precio del piloto ÷ valor mensual = meses de retorno.</p>';
-      paybackText = 'Sin retorno en euros: faltan tu coste por hora o el precio orientativo del piloto.';
+      money = COPY.SIN_EUROS;
     }
 
+    const kpis = [
+      ['Horas al año hoy', num(w.hoursYear), 'h'],
+      ['Horas liberables', num(w.liberable), 'h/año'],
+      ['Equivale a', num(w.liberable / 8), vars.jornadas.split(' ')[1]],
+    ];
+    if (annual) kpis.push(['Valor estimado', fmt(annual), '€/año']);
+    if (months) kpis.push(['Retorno simple', num(months), 'meses']);
+
+    return {
+      ranked: ranked,
+      winner: w,
+      tier: tier,
+      tag: tier === 'NO' ? 'Tu tarea con más potencial' : 'Por dónde empezar',
+      title: COPY['VEREDICTO_' + tier + '_TITULO'],
+      verdict: fill('VEREDICTO_' + tier + '_TEXTO', vars),
+      why: why + ' ' + fill('HORAS', vars),
+      start: tier === 'NO' ? '' : (TYPE_HINT[w.type] || '') + ' ' + COPY['ALCANCE_' + w.level] + ' ' + COPY.ALCANCE_NOTA,
+      money: money,
+      kpis: kpis,
+      costHour: costHour,
+      pilotPrice: pilotPrice,
+    };
+  }
+
+  function showResults(read, deferEntrance) {
+    const r = buildReport(read);
+
     let html = '';
-    html += '<p><strong>Tu primer piloto: ' + escapeHtml(winner.name) + '.</strong> Es ' + escapeHtml(TYPE_LABEL[winner.type] || 'una tarea repetitiva') + ', con ' + REVIEW_LABEL[winner.review] + '. ' + escapeHtml(SUGGESTIONS[winner.type] || '') + '</p>';
-    html += '<p>Hoy esa tarea ocupa unas ' + fmt(winner.hoursYear) + ' horas al año con tus números (' + fmt(winner.volume) + ' veces por semana × ' + fmt(winner.minutes, 1) + ' minutos × 48 semanas). Con la revisión elegida, quedarían unas ' + fmt(winner.liberable) + ' horas liberables al año. ' + escapeHtml(winner.band) + '</p>';
-    html += paybackHtml;
+    html +=
+      '<div class="win"><p class="win-tag">' + r.tag + '</p><p class="win-name">' + escapeHtml(r.winner.name) +
+      '</p><p class="win-text"><strong>' + r.title + '.</strong> ' + escapeHtml(r.verdict) + '</p></div>';
+    html += '<dl class="kpis">';
+    r.kpis.forEach(function (k) {
+      html += '<div><dt>' + k[0] + '</dt><dd>' + k[1] + '<small> ' + k[2] + '</small></dd></div>';
+    });
+    html += '</dl>';
+    html += '<h4>Por qué esta tarea</h4><p>' + escapeHtml(r.why) + '</p>';
+    if (r.start) html += '<h4>Cómo empezar</h4><p>' + escapeHtml(r.start) + '</p>';
+    html += '<h4>Retorno</h4><p>' + escapeHtml(r.money) + '</p>';
     html += '<h4>Orden completo de tus tareas</h4><ol class="rank">';
-    ranked.forEach(function (t) {
+    r.ranked.forEach(function (t, i) {
       html +=
-        '<li><div class="rank-head"><strong>' +
-        escapeHtml(t.name) +
-        '</strong><span>Puntuación ' +
-        t.score +
-        ' de 100</span></div>' +
-        '<div class="bar" aria-hidden="true"><span style="transform: scaleX(' +
-        (t.score / 100) +
-        ')"></span></div>' +
-        '<p>Unas ' +
-        fmt(t.liberable) +
-        ' horas liberables al año · complejidad ' +
-        t.comp +
-        ' de 100 · riesgo ' +
-        t.risk +
-        ' de 100 · ' +
-        escapeHtml(t.band) +
-        '</p></li>';
+        '<li' + (i === 0 ? ' class="is-first"' : '') + '><span class="rank-n" aria-hidden="true">' + (i + 1) +
+        '</span><div class="rank-body"><div class="rank-head"><strong>' + escapeHtml(t.name) +
+        '</strong><span>Puntuación ' + t.score + ' de 100</span></div>' +
+        '<div class="bar" aria-hidden="true"><span style="transform: scaleX(' + t.score / 100 + ')"></span></div>' +
+        '<p>' + qty(t.liberable, 'hora liberable', 'horas liberables') + ' al año · complejidad ' +
+        LEVEL_LABEL[t.level].toLowerCase() + ' · revisión: ' + REVIEW_SHORT[t.review].toLowerCase() + '</p></div></li>';
     });
     html += '</ol>';
-    html += '<p class="fine">Puntuación relativa entre tus tareas (40 % horas liberables, 15 % frecuencia, 25 % facilidad y 20 % seguridad), no una nota universal. Son tus estimaciones con los supuestos de esta página, no una medición de tu empresa.</p>';
+    html += '<p class="fine">' + COPY.METODO + '</p>';
     resultsBody.innerHTML = html;
     results.hidden = false;
-    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    results.classList.remove('is-in');
+    void results.offsetWidth; // replay the entrance on every new calculation
+    // With the loading sequence, the entrance waits for the scroll (glideTo adds is-in);
+    // until then is-wait keeps the body invisible so it does not flash in and out.
+    results.classList.toggle('is-wait', !!deferEntrance);
+    if (!deferEntrance) results.classList.add('is-in');
 
     const lines = [];
-    lines.push('Informe: qué proceso automatizar primero (calculadora OSIX Tech, osix.tech/herramientas/que-automatizar-primero/)');
+    lines.push('Resultado de la calculadora «¿Qué proceso deberías automatizar primero?»');
+    lines.push('Enviado desde osix.tech/herramientas/que-automatizar-primero/');
     lines.push('');
-    lines.push('Tu primer piloto: ' + winner.name);
-    lines.push('Hoy ocupa unas ' + fmt(winner.hoursYear) + ' horas al año con tus números. Horas liberables estimadas: ' + fmt(winner.liberable) + ' al año, con ' + REVIEW_LABEL[winner.review] + '.');
-    lines.push(winner.band);
-    lines.push(SUGGESTIONS[winner.type] || '');
-    lines.push(paybackText);
+    lines.push(r.tag.toUpperCase() + ': ' + r.winner.name);
+    lines.push(r.title + '. ' + r.verdict);
     lines.push('');
-    lines.push('Orden completo:');
-    ranked.forEach(function (t, i) {
-      lines.push((i + 1) + '. ' + t.name + ' (puntuación ' + t.score + '/100, unas ' + fmt(t.liberable) + ' horas liberables al año, complejidad ' + t.comp + ', riesgo ' + t.risk + ')');
+    lines.push(r.kpis.map(function (k) { return k[0] + ': ' + k[1] + ' ' + k[2]; }).join(' · '));
+    lines.push('');
+    lines.push('POR QUÉ ESTA TAREA');
+    lines.push(r.why);
+    if (r.start) {
+      lines.push('');
+      lines.push('CÓMO EMPEZAR');
+      lines.push(r.start);
+    }
+    lines.push('');
+    lines.push('RETORNO');
+    lines.push(r.money);
+    lines.push('');
+    lines.push('ORDEN COMPLETO DE TUS TAREAS');
+    r.ranked.forEach(function (t, i) {
+      lines.push((i + 1) + '. ' + t.name + ': ' + qty(t.liberable, 'hora liberable', 'horas liberables') + ' al año, complejidad ' + LEVEL_LABEL[t.level].toLowerCase() + ', revisión ' + REVIEW_SHORT[t.review].toLowerCase() + ', puntuación ' + t.score + '/100.');
     });
     lines.push('');
-    lines.push('Método: 48 semanas laborables; revisión del 15 %, 40 % o 65 % según el tipo de tarea; complejidad por sistemas y datos; riesgo por coste del error y revisión. Estimación con tus números, no ahorro medido.');
+    lines.push('DATOS QUE HA ESCRITO');
+    r.ranked.forEach(function (t, i) {
+      lines.push((i + 1) + '. ' + t.name + ' (' + (TYPE_LABEL[t.type] || t.type) + '): ' + qty(t.volume, 'vez', 'veces') + ' por semana, ' +
+        qty(t.minutes, 'minuto', 'minutos') + ' por caso, revisión ' + REVIEW_SHORT[t.review].toLowerCase() + ', ' +
+        (SYSTEMS_LABEL[t.systems] || t.systems) + ', datos ' + t.data + '.');
+    });
+    lines.push('Coste por hora: ' + (r.costHour > 0 ? fmt(r.costHour) + ' €' : 'no indicado') + '. Precio orientativo del piloto: ' +
+      (r.pilotPrice > 0 ? fmt(r.pilotPrice) + ' €' : 'no indicado') + '.');
+    lines.push('');
+    lines.push(COPY.METODO);
     lastReportText = lines.join('\n');
+
+    renderPrintSheet(r);
+  }
+
+  const printSheet = document.getElementById('print-sheet');
+  if (printSheet) document.body.appendChild(printSheet);
+
+  function renderPrintSheet(r) {
+    if (!printSheet) return;
+    const date = new Date().toLocaleDateString('es-ES', { dateStyle: 'long' });
+    let h = '';
+    h +=
+      '<header class="ps-head"><img src="/full_logo.png" alt="OSIX Tech" width="449" height="77" />' +
+      '<div class="ps-meta"><span class="ps-title">¿Qué proceso deberías automatizar primero?</span>' +
+      '<span>Informe de la calculadora · ' + escapeHtml(date) + '</span></div></header>';
+    h +=
+      '<section class="ps-win"><span class="ps-tag">' + r.tag + '</span><span class="ps-name">' +
+      escapeHtml(r.winner.name) + '</span><span class="ps-text"><strong>' + r.title + '.</strong> ' +
+      escapeHtml(r.verdict) + '</span></section>';
+    h += '<dl class="ps-kpis" style="--n:' + r.kpis.length + '">';
+    r.kpis.forEach(function (k) {
+      h += '<div><dt>' + k[0] + '</dt><dd>' + k[1] + '<small> ' + k[2] + '</small></dd></div>';
+    });
+    h += '</dl>';
+    h += '<div class="ps-sec"><h2>Por qué esta tarea</h2><p>' + escapeHtml(r.why) + '</p></div>';
+    if (r.start) h += '<div class="ps-sec"><h2>Cómo empezar</h2><p>' + escapeHtml(r.start) + '</p></div>';
+    h += '<div class="ps-sec"><h2>Retorno</h2><p>' + escapeHtml(r.money) + '</p></div>';
+    h +=
+      '<div class="ps-sec ps-wide"><h2>Orden completo de tus tareas</h2><table class="ps-rank"><thead><tr>' +
+      '<th>#</th><th>Tarea</th><th>Horas liberables</th><th>Complejidad</th><th>Revisión</th><th>Puntuación</th>' +
+      '</tr></thead><tbody>';
+    r.ranked.forEach(function (t, i) {
+      h +=
+        '<tr' + (i === 0 ? ' class="is-first"' : '') + '><td>' + (i + 1) + '</td><td>' + escapeHtml(t.name) +
+        '</td><td>' + num(t.liberable) + ' h/año</td><td>' + LEVEL_LABEL[t.level] + '</td><td>' +
+        REVIEW_SHORT[t.review] + '</td><td><span class="ps-bar"><span style="width:' + t.score + '%"></span></span>' +
+        t.score + '</td></tr>';
+    });
+    h += '</tbody></table></div>';
+    h += '<p class="ps-fine">' + COPY.METODO + '</p>';
+    h +=
+      '<footer class="ps-foot"><span>osix.tech/herramientas/que-automatizar-primero/</span><span>info@osix.tech</span>' +
+      '<span>© ' + new Date().getFullYear() + ' OSIX Tech Development S.L.</span></footer>';
+    printSheet.innerHTML = h;
+    document.documentElement.classList.add('has-report');
   }
 
   if (form) form.addEventListener('submit', calculate);
@@ -680,381 +1040,918 @@ const webApp: Record<string, unknown> = {
   const printBtn = document.getElementById('print-report');
   if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
 
+  // Invisible reCAPTCHA, loaded on first focus of the report form, as on /contacto/.
+  const captchaBox = document.getElementById('report-captcha');
+  let captchaPending = null;
+  let captchaWidget = null;
+  function loadCaptcha() {
+    if (captchaWidget) return captchaWidget;
+    captchaWidget = new Promise(function (resolve, reject) {
+      const sitekey = captchaBox && captchaBox.dataset.sitekey;
+      if (!sitekey) return reject(new Error('captcha not configured'));
+      window.osixCaptchaReady = function () {
+        resolve(window.grecaptcha.render(captchaBox, {
+          sitekey: sitekey,
+          size: 'invisible',
+          badge: 'inline',
+          callback: function (token) { if (captchaPending) captchaPending.resolve(token); },
+          'expired-callback': function () { if (captchaPending) captchaPending.reject(new Error('captcha expired')); },
+          'error-callback': function () { if (captchaPending) captchaPending.reject(new Error('captcha error')); },
+        }));
+      };
+      const script = document.createElement('script');
+      script.src = 'https://www.google.com/recaptcha/api.js?onload=osixCaptchaReady&render=explicit&hl=es';
+      script.async = true;
+      script.onerror = function () { captchaWidget = null; script.remove(); reject(new Error('captcha failed to load')); };
+      document.head.append(script);
+    });
+    return captchaWidget;
+  }
+  async function getCaptchaToken() {
+    const id = await loadCaptcha();
+    window.grecaptcha.reset(id);
+    const token = await new Promise(function (resolve, reject) {
+      captchaPending = { resolve: resolve, reject: reject };
+      window.grecaptcha.execute(id);
+    });
+    return { id: id, token: token };
+  }
+
+  function showMailto() {
+    const subject = encodeURIComponent('Resultado de la calculadora: qué proceso automatizar primero');
+    const body = encodeURIComponent(lastReportText.slice(0, 1800));
+    mailtoBox.hidden = false;
+    mailtoBox.innerHTML =
+      'No hemos podido enviar el resultado desde la página, pero puedes abrir tu correo con el resultado ya escrito para info@osix.tech. <a href="mailto:info@osix.tech?subject=' +
+      subject + '&body=' + body + '">Enviarnos el resultado por correo</a>';
+    reportStatus.textContent = 'No hemos podido enviarlo; puedes mandárnoslo directamente por correo.';
+  }
+
   if (reportForm) {
+    reportForm.addEventListener('focusin', function () {
+      import('@emailjs/browser').catch(function () {});
+      if (captchaBox) loadCaptcha().catch(function () {});
+    }, { once: true });
+
     reportForm.addEventListener('submit', async function (event) {
       event.preventDefault();
       mailtoBox.hidden = true;
       mailtoBox.textContent = '';
       if (!lastReportText) {
-        reportStatus.textContent = 'Primero calcula tu resultado arriba y luego pide el informe.';
+        reportStatus.textContent = 'Calcula primero el resultado antes de enviárnoslo.';
         return;
       }
       if (!reportForm.reportValidity()) return;
       const data = new FormData(reportForm);
+      const name = String(data.get('user_name') || '').trim();
       const email = String(data.get('user_email') || '').trim();
       // Honeypot: pretend it worked and send nothing.
       if (data.get('website')) {
-        reportStatus.textContent = 'Informe enviado. Revisa tu bandeja de entrada.';
+        reportStatus.textContent = 'Hemos recibido tu resultado y te responderemos personalmente por correo.';
         reportForm.reset();
         return;
       }
+      // The result goes to OSIX through the contact form's template (to info@osix.tech,
+      // reCAPTCHA required). Its body keeps line breaks, so the plain-text report reads well.
       const serviceId = import.meta.env.PUBLIC_EMAILJS_SERVICE_ID;
       const templateId = import.meta.env.PUBLIC_EMAILJS_TEMPLATE_ID;
       const publicKey = import.meta.env.PUBLIC_EMAILJS_PUBLIC_KEY;
-      reportStatus.textContent = 'Preparando tu informe…';
-      try {
-        if (serviceId && templateId && publicKey) {
-          const mod = await import('@emailjs/browser');
-          await mod.default.send(
-            serviceId,
-            templateId,
-            {
-              user_email: email,
-              to_email: email,
-              message: lastReportText,
-              subject: 'Tu informe: qué proceso automatizar primero',
-              date: new Date().toLocaleString('es-ES', { dateStyle: 'long', timeStyle: 'short' }),
-            },
-            { publicKey: publicKey },
-          );
-          reportStatus.textContent = 'Informe enviado. Revisa tu bandeja de entrada.';
-          reportForm.reset();
-        } else {
-          throw new Error('email not configured');
+      if (!serviceId || !templateId || !publicKey) return showMailto();
+
+      const submit = reportForm.querySelector('button[type="submit"]');
+      let widget = null;
+      let token = '';
+      if (captchaBox) {
+        reportStatus.textContent = 'Verificando…';
+        try {
+          const got = await getCaptchaToken();
+          widget = got.id;
+          token = got.token;
+        } catch (e) {
+          reportStatus.textContent = 'No hemos podido comprobar que no eres un robot; inténtalo de nuevo.';
+          return;
         }
+      }
+      submit.disabled = true;
+      reportStatus.textContent = 'Enviando tu resultado a OSIX…';
+      try {
+        const mod = await import('@emailjs/browser');
+        // The contact template's subject is "New contact from {{user_name}}": the tag tells
+        // the inbox this one comes from the calculator.
+        const params = {
+          user_name: name + ' · Calculadora',
+          user_email: email,
+          service: 'Calculadora: qué proceso automatizar primero',
+          message: lastReportText,
+          date: new Date().toLocaleString('es-ES', { dateStyle: 'long', timeStyle: 'short' }),
+        };
+        if (token) params['g-recaptcha-response'] = token;
+        await mod.default.send(serviceId, templateId, params, { publicKey: publicKey });
+        reportStatus.textContent = 'Hemos recibido tu resultado y te responderemos personalmente por correo.';
+        reportForm.reset();
       } catch (e) {
-        const subject = encodeURIComponent('Tu informe: qué proceso automatizar primero');
-        const body = encodeURIComponent(lastReportText.slice(0, 1800));
-        mailtoBox.hidden = false;
-        mailtoBox.innerHTML =
-          'Tu navegador no pudo enviar el correo desde aquí. Abre este enlace con el informe ya escrito: <a href="mailto:' +
-          escapeHtml(email) +
-          '?subject=' +
-          subject +
-          '&body=' +
-          body +
-          '">Enviarme el informe por correo</a>, o escríbenos a info@osix.tech.';
-        reportStatus.textContent = 'Casi listo: usa el enlace de correo de esta página para enviártelo.';
+        showMailto();
+      } finally {
+        submit.disabled = false;
+        // A token is valid for one request only.
+        if (widget !== null) window.grecaptcha.reset(widget);
       }
     });
   }
 </script>
 
 <style>
-  .tool-head {
-    padding-block: clamp(2.5rem, 6vw, 4.5rem) 1.5rem;
-    max-width: 52rem;
+  /* The page reads like a guide: DocLayout's 46rem column, with the calculator inside it.
+     Everything in the calculator lines up on one inner padding, --pad, so its edges, the
+     task rules and the grey optional block share the same left and right lines. */
+  .tool {
+    margin-bottom: 3.5rem;
   }
 
-  .crumbs ol {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-    list-style: none;
-    padding: 0;
-    font-size: 0.8125rem;
-    font-weight: 500;
-    color: var(--muted);
-  }
-
-  .crumbs li + li::before {
-    content: '/';
-    margin-right: 0.35rem;
-    color: var(--line-strong);
-  }
-
-  .tool-head h1 {
-    margin-top: 0.9rem;
-    font-size: clamp(2.1rem, 5vw, 3.4rem);
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 1.04;
-  }
-
-  .lead {
-    margin-top: 1.25rem;
-    font-size: 1.2rem;
-    line-height: 1.55;
-    color: var(--muted);
-    max-width: 62ch;
-  }
-
-  .head-note {
-    margin-top: 1rem;
+  .tool-note {
+    margin-bottom: 1.75rem;
     font-size: 0.9375rem;
     line-height: 1.6;
     color: var(--muted);
-    max-width: 62ch;
   }
 
-  .tool {
-    border: 1px solid var(--ink);
-    padding: clamp(1.25rem, 3vw, 2.25rem);
-    margin-bottom: 2rem;
+  .calc {
+    --pad: clamp(1.1rem, 3.2vw, 2rem);
+    border: 2px solid var(--ink);
+    background: var(--paper);
+    scroll-margin-top: calc(var(--header-h) + 1rem);
   }
 
-  .tool h2 {
-    font-size: 1.625rem;
-    letter-spacing: -0.03em;
+  .calc-head {
+    padding: var(--pad) var(--pad) 1.5rem;
   }
 
-  .tool-intro {
+  .calc-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.6rem 0.3rem 0.5rem;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .calc-head h2 {
+    margin-top: 1rem;
+    font-size: clamp(1.6rem, 3.4vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+  }
+
+  .calc-intro {
     margin-top: 0.6rem;
     color: var(--muted);
-    max-width: 68ch;
+    line-height: 1.6;
   }
 
+  /* ----- Tasks ----- */
   .task {
-    border: 0;
-    border-top: 1px solid var(--line-strong);
-    margin-top: 1.75rem;
-    padding: 1.25rem 0 0;
+    position: relative;
+    display: grid;
+    gap: 1.25rem;
     min-width: 0;
+    margin: 0;
+    padding: 1.5rem var(--pad) 1.75rem;
+    border: 0;
   }
 
   .task-title {
-    font-size: 1.125rem;
+    float: left;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0;
+    font-size: 1.0625rem;
     font-weight: 800;
     letter-spacing: -0.02em;
-    padding: 0;
   }
 
-  .task-grid {
+  .task-n {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.1rem 1.25rem;
-    margin-top: 1rem;
-  }
-
-  .field {
-    display: grid;
-    gap: 0.4rem;
-    min-width: 0;
-  }
-
-  label {
-    font-size: 0.875rem;
-    font-weight: 600;
-    line-height: 1.4;
-  }
-
-  input:not([type='checkbox']),
-  select {
-    width: 100%;
-    min-height: 2.75rem;
-    padding: 0.65rem 0.8rem;
-    background: var(--paper);
-    border: 1px solid var(--line-strong);
-    border-radius: 0;
-    transition: border-color var(--t-fast) var(--ease);
-  }
-
-  input:focus,
-  select:focus {
-    outline: none;
-    border-color: var(--ink);
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 0.8125rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0;
   }
 
   .remove-task {
-    margin-top: 1rem;
-    padding: 0;
+    position: absolute;
+    top: 1.5rem;
+    right: var(--pad);
+    min-height: 1.75rem;
+    padding: 0 0.1rem;
     border: 0;
     background: none;
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: var(--muted);
     cursor: pointer;
+    transition: color var(--t-fast) var(--ease);
   }
 
   .remove-task:hover {
     color: var(--ink);
   }
 
-  .calc-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.9rem;
-    margin-top: 1.75rem;
-  }
-
-  .calc-error {
-    margin-top: 1rem;
-    font-size: 0.9375rem;
-    font-weight: 600;
-  }
-
-  .opt-box {
-    border: 1px solid var(--line);
-    margin-top: 2rem;
-    padding: 1.25rem;
+  /* ----- Fields ----- */
+  .field {
+    display: grid;
+    gap: 0.45rem;
     min-width: 0;
   }
 
-  .opt-box legend {
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1rem;
+  }
+
+  .field > label,
+  .choice legend {
+    padding: 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  input:not([type='checkbox'], [type='radio']),
+  select {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.7rem 0.85rem;
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: 0;
+    font-size: 1rem;
+    transition: border-color var(--t-fast) var(--ease);
+  }
+
+  input::placeholder {
+    color: #9a9a9a;
+  }
+
+  input:not([type='checkbox'], [type='radio']):hover,
+  select:hover {
+    border-color: rgba(0, 0, 0, 0.45);
+  }
+
+  input:focus-visible,
+  select:focus-visible {
+    outline: none;
+    border-color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--ink);
+  }
+
+  select {
+    appearance: none;
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.9rem center;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+
+  /* A unit printed inside the input, on the right. */
+  .unit {
+    position: relative;
+  }
+
+  .unit input {
+    padding-right: 4.25rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .unit span {
+    position: absolute;
+    top: 50%;
+    right: 0.85rem;
+    transform: translateY(-50%);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--muted);
+    pointer-events: none;
+  }
+
+  .live {
+    margin-top: -0.5rem;
+    padding: 0.6rem 0.85rem;
+    background: var(--surface);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .live.is-on {
+    color: var(--ink);
+  }
+
+  .live :global(.odo) {
+    display: inline-flex;
+  }
+
+  /* One-line window over the 0–9 strip. */
+  .live :global(.odo-d) {
+    display: inline-block;
+    height: 1.45em;
+    overflow: hidden;
+    vertical-align: top;
+  }
+
+  .live :global(.odo-s) {
+    display: block;
+  }
+
+  .live :global(.odo-s > span) {
+    display: block;
+    height: 1.45em;
+    line-height: 1.45em;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .live.is-on :global(.live-v) {
+      display: inline-block;
+      animation: live-in 0.45s var(--ease-out) both;
+    }
+
+    .live :global(.odo-s) {
+      transition: transform 0.7s var(--ease-out);
+    }
+  }
+
+  @keyframes live-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.5rem);
+    }
+  }
+
+  /* ----- Choice cards (radios) ----- */
+  .choice {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .choice legend {
+    margin-bottom: 0.45rem;
+  }
+
+  .opts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .opt {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.7rem 0.8rem 0.75rem;
+    border: 1px solid var(--line-strong);
+    cursor: pointer;
+    transition:
+      border-color var(--t-fast) var(--ease),
+      background-color var(--t-fast) var(--ease),
+      color var(--t-fast) var(--ease);
+  }
+
+  .opt input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .opt-t {
+    font-size: 0.9375rem;
     font-weight: 700;
-    padding: 0 0.4rem;
+    line-height: 1.3;
+  }
+
+  .opt-d {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--muted);
+    transition: color var(--t-fast) var(--ease);
+  }
+
+  .opt:hover {
+    border-color: var(--ink);
+  }
+
+  .opt:has(input:checked) {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+
+  .opt:has(input:checked) .opt-d {
+    color: var(--muted-on-ink);
+  }
+
+  .opt:has(input:focus-visible) {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  /* ----- Add, optional block, submit ----- */
+  .calc-pad {
+    padding: 0 var(--pad) var(--pad);
+  }
+
+  .add-task {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    min-height: 3rem;
+    border: 1px dashed rgba(0, 0, 0, 0.4);
+    background: none;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      border-color var(--t-fast) var(--ease),
+      background-color var(--t-fast) var(--ease);
+  }
+
+  .add-task:hover:not(:disabled) {
+    border-color: var(--ink);
+    border-style: solid;
+  }
+
+  .add-task:disabled {
+    color: var(--muted);
+    cursor: default;
+  }
+
+  .opt-wrap {
+    padding: 1.5rem var(--pad) var(--pad);
+    background: var(--surface);
+  }
+
+  .opt-box {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .opt-box legend {
+    float: left;
+    width: 100%;
+    padding: 0;
+    font-size: 1.0625rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
   }
 
   .opt-help {
-    color: var(--muted);
+    margin-top: -0.5rem;
     font-size: 0.9375rem;
-    max-width: 68ch;
+    line-height: 1.55;
+    color: var(--muted);
   }
 
-  .opt-grid {
+  .calc-submit {
+    padding: var(--pad);
+  }
+
+  .calc-go {
+    --pad-x: 1.75rem;
+    --pad-icon: 1.5rem;
+    position: relative;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.1rem 1.25rem;
-    margin-top: 1rem;
+    overflow: hidden;
+    width: 100%;
+    min-height: 3.5rem;
+    font-size: 0.875rem;
   }
 
-  .nojs {
-    margin-top: 1.25rem;
+  /* Three faces share one grid cell, so the button keeps its size while it swaps. */
+  .go-face {
+    grid-area: 1 / 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    white-space: nowrap;
+    transition:
+      opacity var(--t-fast) var(--ease),
+      transform var(--t-fast) var(--ease);
+  }
+
+  .go-busy,
+  .go-done {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+
+  .calc-go.is-busy .go-idle,
+  .calc-go.is-done .go-idle {
+    opacity: 0;
+    transform: translateY(-0.6rem);
+  }
+
+  .calc-go.is-busy .go-busy,
+  .calc-go.is-done .go-done {
+    opacity: 1;
+    transform: none;
+  }
+
+  .calc-go.is-done .go-busy {
+    opacity: 0;
+    transform: translateY(-0.6rem);
+  }
+
+  /* While it works the button stays black and ignores hover and clicks. */
+  .calc-go.is-busy,
+  .calc-go.is-done {
+    background: var(--ink);
+    color: var(--paper);
+    cursor: progress;
+    pointer-events: none;
+  }
+
+  .go-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.18);
+    opacity: 0;
+    transition: opacity var(--t-fast) var(--ease);
+  }
+
+  .go-bar span {
+    display: block;
+    height: 100%;
+    background: var(--paper);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .calc-go.is-busy .go-bar,
+  .calc-go.is-done .go-bar {
+    opacity: 1;
+  }
+
+  .calc-go.is-busy .go-bar span {
+    transform: scaleX(1);
+    transition: transform 1.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .calc-go.is-done .go-bar span {
+    transform: scaleX(1);
+  }
+
+  .go-step.is-swap {
+    animation: go-step 0.28s var(--ease-out) both;
+  }
+
+  @keyframes go-step {
+    from {
+      opacity: 0;
+      transform: translateY(0.4rem);
+    }
+  }
+
+  .calc-error {
+    margin-top: 0.9rem;
+    padding: 0.7rem 0.85rem;
+    border-left: 3px solid var(--ink);
+    background: var(--surface);
+    font-size: 0.9375rem;
     font-weight: 600;
   }
 
-  .results {
-    margin-top: 2.25rem;
-    border-top: 2px solid var(--ink);
-    padding-top: 1.5rem;
+  .nojs {
+    padding: 0 var(--pad) var(--pad);
+    font-weight: 600;
   }
 
-  .results h3 {
-    font-size: 1.5rem;
+  /* ----- Results ----- */
+  .results {
+    margin-top: 2.5rem;
+    scroll-margin-top: calc(var(--header-h) + 1rem);
+  }
+
+  .results:focus {
+    outline: none;
+  }
+
+  .results > h3 {
+    font-size: 1.75rem;
+    font-weight: 800;
     letter-spacing: -0.03em;
   }
 
-  .results h4 {
-    margin-top: 1.5rem;
-    font-size: 1.125rem;
+  #results-body {
+    margin-top: 1rem;
+    line-height: 1.7;
   }
 
-  #results-body p {
-    margin-top: 0.9em;
-    line-height: 1.65;
-    max-width: 68ch;
-  }
-
-  .rank {
-    list-style: decimal;
-    padding-left: 1.4rem;
-    padding: 0;
+  #results-body > :global(p) {
     margin-top: 1rem;
   }
 
-  .rank li {
-    border-top: 1px solid var(--line);
-    padding: 1rem 0;
+  #results-body :global(.win) {
+    padding: clamp(1.25rem, 3.2vw, 2rem);
+    background: var(--ink);
+    color: var(--paper);
   }
 
-  .rank-head {
+  #results-body :global(.win-tag) {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted-on-ink);
+  }
+
+  #results-body :global(.win-name) {
+    margin-top: 0.4rem;
+    font-size: clamp(1.5rem, 3.6vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+
+  #results-body :global(.win-text) {
+    margin-top: 0.75rem;
+    color: var(--muted-on-ink);
+    line-height: 1.6;
+  }
+
+  #results-body :global(.kpis) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7.75rem, 1fr));
+    border: 1px solid var(--line-strong);
+    border-top: 0;
+  }
+
+  #results-body :global(.kpis > div) {
+    padding: 0.9rem 1rem;
+    box-shadow: -1px 0 0 var(--line-strong);
+  }
+
+  #results-body :global(.kpis dt) {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  #results-body :global(.kpis dd) {
+    margin-top: 0.2rem;
+    font-size: 1.625rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  #results-body :global(.kpis small) {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  #results-body :global(.kpis .is-dark) {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  #results-body :global(.kpis .is-dark dt) {
+    color: var(--muted-on-ink);
+  }
+
+  #results-body :global(h4) {
+    margin-top: 2.25rem;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+  }
+
+  #results-body :global(.rank) {
+    margin-top: 0.75rem;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--line);
+  }
+
+  #results-body :global(.rank li) {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 1.1rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  #results-body :global(.rank-n) {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--line-strong);
+    font-size: 0.875rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #results-body :global(.is-first .rank-n) {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+  }
+
+  #results-body :global(.rank-head) {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.3rem 1.25rem;
     justify-content: space-between;
     align-items: baseline;
+    gap: 0.2rem 1.25rem;
   }
 
-  .rank-head span {
+  #results-body :global(.rank-head strong) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #results-body :global(.rank-head span) {
+    flex-shrink: 0;
     font-size: 0.8125rem;
     font-weight: 700;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
   }
 
-  .bar {
+  #results-body :global(.bar) {
     height: 0.5rem;
-    background: var(--surface);
-    border: 1px solid var(--line);
     margin-top: 0.6rem;
+    background: var(--surface);
     overflow: hidden;
   }
 
-  .bar span {
+  #results-body :global(.bar span) {
     display: block;
     height: 100%;
-    background: var(--ink);
+    background: #a3a3a3;
     transform-origin: left center;
   }
 
-  .rank-head strong { min-width: 0; overflow-wrap: anywhere; }
+  #results-body :global(.is-first .bar span) {
+    background: var(--ink);
+  }
 
-  .rank-head span { flex-shrink: 0; }
-
-  .rank li p {
+  #results-body :global(.rank-body p) {
     margin-top: 0.55rem;
     font-size: 0.9375rem;
+    line-height: 1.55;
     color: var(--muted);
   }
 
-  .fine {
+  #results-body :global(.fine) {
+    margin-top: 1rem;
     font-size: 0.875rem;
+    line-height: 1.55;
     color: var(--muted);
   }
 
+  @media (prefers-reduced-motion: no-preference) {
+    .results.is-wait:not(.is-in) #results-body {
+      opacity: 0;
+    }
+
+    .results.is-in #results-body > :global(*) {
+      animation: res-in 0.5s var(--ease-out) both;
+    }
+
+    .results.is-in #results-body > :global(*:nth-child(2)) { animation-delay: 0.07s; }
+    .results.is-in #results-body > :global(*:nth-child(3)) { animation-delay: 0.14s; }
+    .results.is-in #results-body > :global(*:nth-child(4)) { animation-delay: 0.21s; }
+    .results.is-in #results-body > :global(*:nth-child(n + 5)) { animation-delay: 0.28s; }
+
+    .results.is-in #results-body :global(.bar span) {
+      animation: res-bar 0.8s var(--ease-out) both;
+      animation-delay: 0.4s;
+    }
+  }
+
+  @keyframes res-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+
+  @keyframes res-bar {
+    from {
+      transform: scaleX(0);
+    }
+  }
+
+  /* ----- Report ----- */
   .report {
-    margin-top: 2rem;
-    background: var(--ink);
-    color: var(--paper);
-    padding: clamp(1.25rem, 3vw, 2rem);
     display: grid;
     gap: 1rem;
+    margin-top: 2.25rem;
+    padding: clamp(1.25rem, 3.2vw, 2rem);
+    background: var(--ink);
+    color: var(--paper);
   }
 
   .report h4 {
-    margin-top: 0;
     font-size: 1.25rem;
+    letter-spacing: -0.02em;
   }
 
   .report p {
     color: var(--muted-on-ink);
-    max-width: 62ch;
     line-height: 1.6;
+  }
+
+  .report label {
+    font-size: 0.875rem;
+    font-weight: 600;
   }
 
   .report input:not([type='checkbox']) {
     background: transparent;
-    border-color: rgba(255, 255, 255, 0.28);
+    border-color: rgba(255, 255, 255, 0.3);
     color: var(--paper);
   }
 
-  .report input:focus {
+  .report input:not([type='checkbox']):hover {
+    border-color: rgba(255, 255, 255, 0.55);
+  }
+
+  .report input:focus-visible {
     border-color: var(--paper);
+    box-shadow: inset 0 0 0 1px var(--paper);
   }
 
   .report a {
     color: var(--paper);
   }
 
+  .report :focus-visible {
+    outline-color: var(--paper);
+  }
+
   .check {
     display: flex;
     gap: 0.6rem;
     align-items: flex-start;
-    font-weight: 400;
-    font-size: 0.9375rem;
+    font-weight: 400 !important;
+    font-size: 0.9375rem !important;
     line-height: 1.5;
     color: var(--muted-on-ink);
-    max-width: 62ch;
   }
 
   .check input {
-    margin-top: 0.2rem;
+    margin-top: 0.25rem;
     flex-shrink: 0;
+    accent-color: var(--paper);
   }
 
   .report-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.9rem;
+    gap: 0.75rem;
   }
 
   .report .btn-outline {
-    border-color: var(--muted-on-ink);
+    border-color: rgba(255, 255, 255, 0.45);
     color: var(--paper);
   }
 
   .report .btn-outline:hover {
     background: var(--paper);
+    border-color: var(--paper);
     color: var(--ink);
   }
 
@@ -1064,8 +1961,30 @@ const webApp: Record<string, unknown> = {
     font-weight: 600;
   }
 
+  .status:empty {
+    display: none;
+  }
+
   .mailto-box a {
     font-weight: 700;
+  }
+
+  .captcha {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+
+  .captcha-note {
+    margin-top: 0;
+    font-size: 0.75rem;
+    color: var(--muted-on-ink);
+  }
+
+  .captcha-note a {
+    color: inherit;
   }
 
   .hp {
@@ -1076,34 +1995,299 @@ const webApp: Record<string, unknown> = {
     overflow: hidden;
   }
 
-  .read {
-    max-width: 46rem;
-    padding-bottom: 1rem;
+  .tool-faq {
+    margin-top: 3.5rem;
   }
 
-  .faq-wrap {
-    max-width: 46rem;
-    padding-block: 1rem 3.5rem;
-  }
-
-  @media (max-width: 720px) {
-    .task-grid,
-    .opt-grid {
-      grid-template-columns: 1fr;
+  @media (max-width: 640px) {
+    .opts {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.4rem;
     }
 
-    .calc-actions .btn,
+    .opt {
+      padding: 0.65rem 0.85rem;
+    }
+
     .report-actions .btn {
       width: 100%;
     }
   }
 
+  @media (max-width: 420px) {
+    .pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
   @media print {
-    .site-header,
-    .site-footer,
-    .report,
-    .calc-actions {
+    :global(.whatsapp),
+    :global(.site-header),
+    :global(.site-footer),
+    :global(.doc-toc),
+    :global(.toc-mobile),
+    :global(.cta-band),
+    .calc,
+    .tool-note,
+    .report {
       display: none !important;
+    }
+  }
+</style>
+
+<style is:global>
+  /* Printed report: one A4 sheet with the result only. Screen never shows it.
+     Sizes in pt and every cell free to wrap, so no browser's print scaling can push a
+     value past the page edge. */
+  .print-sheet {
+    display: none;
+  }
+
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+
+  @media print {
+    html.has-report body > *:not(#print-sheet) {
+      display: none !important;
+    }
+
+    /* The site clips horizontal overflow on <html>; in print that clip can shave the
+       1pt right border off the boxes when the browser's page width is fractional. */
+    html.has-report,
+    html.has-report body {
+      display: block !important;
+      overflow: visible !important;
+      background: #fff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      min-width: 0 !important;
+    }
+
+    html.has-report .print-sheet {
+      display: block;
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+      padding: 0 1.5pt;
+      color: #000;
+      font-size: 9pt;
+      line-height: 1.45;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .print-sheet *,
+    .print-sheet *::before,
+    .print-sheet *::after {
+      box-sizing: border-box;
+    }
+
+    .print-sheet p,
+    .print-sheet dl,
+    .print-sheet dd,
+    .print-sheet h2 {
+      margin: 0;
+      max-width: none;
+      font-size: inherit;
+    }
+
+    .print-sheet .ps-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 6mm;
+      padding-bottom: 3mm;
+      border-bottom: 1.5pt solid #000;
+    }
+
+    .print-sheet .ps-head img {
+      flex: none;
+      width: 32mm;
+      height: auto;
+    }
+
+    .print-sheet .ps-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      min-width: 0;
+      text-align: right;
+      color: #555;
+      font-size: 8pt;
+    }
+
+    .print-sheet .ps-title {
+      color: #000;
+      font-size: 10.5pt;
+      font-weight: 600;
+    }
+
+    .print-sheet .ps-win {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+      margin-top: 6mm;
+      padding: 5mm 6mm;
+      background: #000;
+      color: #fff;
+    }
+
+    .print-sheet .ps-tag {
+      font-size: 7pt;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #bbb;
+    }
+
+    .print-sheet .ps-name {
+      font-size: 16pt;
+      font-weight: 600;
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+    }
+
+    .print-sheet .ps-text {
+      color: #ddd;
+    }
+
+    .print-sheet .ps-text strong {
+      color: #fff;
+    }
+
+    .print-sheet .ps-kpis {
+      display: grid;
+      grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
+      border: 1pt solid #000;
+      border-top: 0;
+    }
+
+    .print-sheet .ps-kpis > div {
+      min-width: 0;
+      padding: 2.5mm 3mm;
+      border-left: 0.75pt solid #ccc;
+    }
+
+    .print-sheet .ps-kpis > div:first-child {
+      border-left: 0;
+    }
+
+    .print-sheet .ps-kpis dt {
+      color: #555;
+      font-size: 7.5pt;
+    }
+
+    .print-sheet .ps-kpis dd {
+      margin-top: 0.5mm;
+      font-size: 12pt;
+      font-weight: 600;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .print-sheet .ps-kpis small {
+      font-size: 7.5pt;
+      font-weight: 500;
+    }
+
+    .print-sheet .ps-sec {
+      display: grid;
+      grid-template-columns: 30mm minmax(0, 1fr);
+      gap: 4mm;
+      margin-top: 4.5mm;
+    }
+
+    .print-sheet .ps-wide {
+      display: block;
+    }
+
+    .print-sheet .ps-wide h2 {
+      margin-bottom: 2mm;
+    }
+
+    .print-sheet .ps-sec h2 {
+      font-size: 9pt;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .print-sheet .ps-rank {
+      width: 100%;
+      border: 1pt solid #000;
+      border-collapse: collapse;
+      table-layout: auto;
+      font-size: 8.5pt;
+    }
+
+    .print-sheet .ps-rank th {
+      padding: 1.5mm 2mm;
+      background: #000;
+      color: #fff;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .print-sheet .ps-rank td {
+      padding: 1.5mm 2mm;
+      border-bottom: 0.75pt solid #ccc;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    /* Only the task name wraps; figures and labels stay whole. */
+    .print-sheet .ps-rank td:nth-child(2) {
+      width: 100%;
+      white-space: normal;
+      overflow-wrap: break-word;
+    }
+
+    .print-sheet .ps-rank tr {
+      break-inside: avoid;
+    }
+
+    .print-sheet .ps-rank td:first-child,
+    .print-sheet .ps-rank th:first-child {
+      width: 5mm;
+      text-align: center;
+    }
+
+    .print-sheet .ps-rank .is-first td {
+      font-weight: 600;
+    }
+
+    .print-sheet .ps-bar {
+      display: inline-block;
+      width: 10mm;
+      height: 1.5mm;
+      margin-right: 1.5mm;
+      background: #e5e5e5;
+      vertical-align: middle;
+    }
+
+    .print-sheet .ps-bar > span {
+      display: block;
+      height: 100%;
+      background: #000;
+    }
+
+    .print-sheet .ps-fine {
+      margin-top: 4mm;
+      color: #666;
+      font-size: 7.5pt;
+    }
+
+    .print-sheet .ps-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1mm 4mm;
+      margin-top: 6mm;
+      padding-top: 2.5mm;
+      border-top: 0.75pt solid #ccc;
+      color: #666;
+      font-size: 7.5pt;
     }
   }
 </style>
