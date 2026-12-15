@@ -244,6 +244,14 @@ Editorial rules for cases (binding):
   the H1 or above-the-fold content, nothing moves under `prefers-reduced-motion`. List
   transition properties explicitly, never `transition: all`. Hovers brighten text or draw
   an underline (`.t-link`); nothing scales and nothing casts a shadow.
+- Icons inside a link or button animate on hover, and only their parts move: the icon box
+  never shifts. Give the link `.icon-hover` and the moving paths an `i-*` class in
+  `src/components/Icon.astro`; the rules are in `global.css` ("Icon hover"). A new icon
+  used in an interactive element ships with its hover. Arrows that point onward are the
+  one exception: the whole arrow slides 3 px.
+- Buttons with a trailing icon keep less padding on the icon side (`--pad-icon`) than on
+  the text side (`--pad-x`), and icons are drawn in a box that is the glyph itself, so
+  padding centres what the eye sees.
 - The home is the only page that is allowed to be heavy: marquee, scroll reveals and the
   3D logo (`src/scripts/logo3d.ts`, loaded on the visitor's first interaction). Do not
   import Three.js anywhere else.
