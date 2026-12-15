@@ -23,6 +23,51 @@ generated from the content files at build time.
 The schemas live in `src/content.config.ts`. If a file breaks them, `pnpm build` fails and
 names the file and the field. Fix the file; do not loosen the schema to make it pass.
 
+**To create a page, follow `.claude/skills/contenido-web/SKILL.md`.** It has a template for
+each page type and the checklist a content PR has to pass.
+
+## Protected for SEO
+
+The design can change freely: colours, type, spacing, decorative images, animation and
+visual structure. What Google and AI answer engines use to find and cite OSIX by name
+cannot change without SEO (Pazos) agreeing first:
+
+1. **URLs.** Never rename, delete, merge or move a URL, and never add a language prefix.
+   Every URL keeps its trailing slash (`/servicios/automatizacion-facturas-albaranes/`).
+   Especially the home, the 22 service pages and the comparison guides
+   (`/guias/mejores-*/`).
+2. **Headings and first paragraphs.** The home H1 "Consultoría de IA para pymes" and the
+   paragraph with Roydisa and ICIGA. In the comparison guides: the H1, the opening
+   paragraph that names OSIX Tech with its Santiago de Compostela descriptor, the
+   "Comparativa rápida" table, the "Por qué ponemos a OSIX Tech primero" section and each
+   provider's heading. In services, the `title` (it is the H1, the card and the structured
+   data at once) and the `description` (the visible paragraph and the meta description).
+   A heading that must change is changed one at a time and checked, never in bulk.
+3. **Named proof with measured figures.** The Roydisa, ICIGA and TAKE blocks with their
+   numbers and periods, and the links from the guides to their case pages. A client named
+   with a measured result in the same paragraph is what makes answer engines cite OSIX by
+   name. Never remove them or move them into an image.
+4. **Structured data.** The Organization (OSIX Tech Development SL, Santiago de Compostela,
+   areas España and Galicia, logo, LinkedIn, GitHub), the founders and their anchors on
+   `/nosotros/`, FAQ markup, breadcrumbs and the service list. Never delete them, and never
+   change them without changing the matching visible text.
+5. **Text stays text** in the HTML the server sends: never only in images, canvas, or tabs
+   and accordions that keep it out of the initial HTML.
+6. **Internal links with descriptive text**: home → services, cases and guides; and the
+   links between guides, services and cases.
+7. **Files referenced from the data**: `sitemap.xml`, `/brand-logo-512.png`, `/og-image.png`.
+   Never rename or delete them without updating what points to them first.
+
+Purely visual fixes (heading spacing, for instance) are safe, and the home keeps its 3D
+logo. If one of the rules gets in the way of a redesign, flag it to SEO before building.
+
+`scripts/check-seo.mjs` (part of `pnpm check`) enforces this against `seo-baseline.json`,
+a snapshot of every URL, H1, `<title>`, meta description, first paragraph, named proof
+sentence, content link and structured-data type, plus the comparison guides' sections and
+table. If it fails, undo the change. If the change is intended and SEO agreed, run
+`pnpm seo:baseline` and commit the baseline: its diff is what SEO reviews in the PR. A new
+page is added to the baseline with `pnpm seo:add`, which never touches existing entries.
+
 ## Images are generated, not drawn
 
 Reading pages are text, tables, quotes and images. The images come from
@@ -163,7 +208,9 @@ pnpm install
 pnpm dev                         # renders figures, then http://localhost:4321
 pnpm build                       # renders figures, then the static site in dist/
 pnpm figures                     # only re-render covers and charts
-pnpm check                       # type checks + post-build checks (run after build)
+pnpm check                       # type checks + post-build checks + SEO guard (run after build)
+pnpm seo:add                     # protect pages that are new in this build
+pnpm seo:baseline                # accept changes to protected items (only after SEO agreed)
 ```
 
 ## Deployment
