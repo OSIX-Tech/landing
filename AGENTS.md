@@ -75,7 +75,8 @@ Reading pages are text, tables, quotes and images. The images come from
 `pnpm figures`) and writes PNGs to `src/assets/figures/` (not committed):
 
 - **Every case gets a cover** at `src/assets/figures/casos/<slug>/cover.png`: black, with
-  its `metrics` and `status`. It is the image on cards, at the top of the page and in
+  its `metrics` (values and labels, no notes), drawn in the style its `coverStyle` picks (see "Case covers"
+  below). It is the image on cards, at the top of the page and in
   social previews. To use a real photo or illustration instead, add
   `cover: "../../assets/covers/<file>.png"` (16:9) to the frontmatter.
 - **Guides show no images.** Their cards and pages are text. The build still renders
@@ -90,6 +91,55 @@ Reading pages are text, tables, quotes and images. The images come from
 
 The Markdown twins (`/casos/<slug>.md`) replace each chart with its numbers as a list, so
 AI agents read the data instead of a picture.
+
+### Case covers
+
+Each case cover centres on one headline figure: the figure in the case title, or else the first entry in `metrics`. Choose the style in frontmatter with `coverStyle`, and set `metric` (`1` to `4`, default `1`) to say which item of `metrics` supplies the headline figure.
+
+Order matters: walk down the table and take the first row that fits the headline figure.
+
+| What the headline figure measures | `type` | Extra fields |
+| --- | --- | --- |
+| A before/after comparison of the same thing | `before-after` | `before: { value, label }` (the old value; the headline is the new one) |
+| The time of a whole process, end to end ("from X to Y") | `flow` | `steps`: 2 to 4 items `{ label, icon }`, `label` at most 14 characters |
+| The time of a single task | `stopwatch` | `seconds`, `scale` (seconds in one turn of the dial, default `60`) |
+| A frequency or a lead time in days or weeks | `calendar` | `every` (days between events now), `before` (days before, optional), `period` (default `90`), `periodLabel` |
+| Access to information (documents searchable, sources connected) | `graph` | None |
+| Reliability: a hit rate or coverage of 95% or more, or an error rate of 1% or less | `gauge` | `percent` |
+| A percentage of people | `people` | `percent` |
+| A percentage of things (emails, documents, records) | `mosaic` | `percent`, `part` (legend of the lit share), `remainder` (legend of the rest) |
+| A change between two dates | `slope` | `figure` (id of a `figures:` entry with exactly 2 items) |
+| A split between 3 and 5 categories | `bars` | `figure` (id of a `figures:` entry with at most 5 items) |
+| A cumulative volume ("+30.000 ficheros") | `board` | None (the cover shows every metric as a departure board) |
+| A cost per unit | `icons` | `icons`: one icon name per metric, same count as `metrics` |
+| None of the above | `counters` | None (also what a case gets with no `coverStyle`) |
+
+Example frontmatter for a `flow` cover where the headline figure is the second entry in `metrics`:
+
+```yaml
+coverStyle:
+  type: "flow"
+  metric: 2
+  steps:
+    - { label: "Foto", icon: "camera" }
+    - { label: "Lectura", icon: "scan" }
+    - { label: "Excel", icon: "sheet" }
+```
+
+Icon names must match the keys of `COVER_ICONS` in `src/lib/cover.mjs`. The schema in `src/content.config.ts` validates names and counts, so the build fails on a wrong value, a `metric` beyond the number of items in `metrics`, or a missing `figure`.
+
+The same frontmatter data produces two outputs. On the case page, `src/components/cover/CaseCover.astro` renders HTML and SVG animated with CSS only (styles in `src/styles/cover.css`), so the page still ships no JavaScript. For cards and social previews, `scripts/cover-png.mjs` draws the same cover as a static PNG. The PNG is the last frame of the animation. Figures and text are visible from the first frame, and only the graphics move: transform and opacity run once with no loops, except for the two pulses on `graph`. Nothing moves under `prefers-reduced-motion`. A `cover:` image in the frontmatter still replaces both the HTML and the PNG cover.
+
+Current assignments:
+
+- Roydisa and ICIGA: `flow`
+- TAKE: `people`
+- Avalagro: `before-after`
+- Nessie: `graph`
+- Xeracion21: `icons`
+- ALIA: `counters` (no `coverStyle`)
+
+To add a style, add it to the `coverStyle` union in `src/content.config.ts`, write a renderer in `scripts/cover-png.mjs`, add the markup in `CaseCover.astro` and the styles in `cover.css`, and add a row to the table above. Never add a style without a row in this table.
 
 ## Adding a guide
 
@@ -134,8 +184,8 @@ author: "mateo"                                    # optional, id from src/conte
 Copy an existing file in `src/content/casos/` and replace the values. The frontmatter
 holds only what the cover and the cards need: `title`, `description`, `lead`, `category`,
 `services`, `order`, `status`, dates, `metrics` (1–4 headline figures, drawn on the cover),
-`metricsNote` (one or two sentences shown under the cover), optional `figures` and
-`relatedGuides`.
+`metricsNote` (one or two sentences shown under the cover), `coverStyle` (the cover's
+style, from the table in "Case covers"), optional `figures` and `relatedGuides`.
 
 Everything else is the body, in this order, all plain Markdown:
 

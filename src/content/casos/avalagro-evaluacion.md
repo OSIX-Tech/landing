@@ -33,6 +33,9 @@ figures:
       - label: "Septiembre de 2026"
         value: 8.16
         display: "8,16"
+coverStyle:
+  type: "before-after"
+  before: { value: "1 trimestre", label: "entre evaluaciones" }
 ---
 
 ## La evaluación existía, pero vivía en una hoja de cálculo

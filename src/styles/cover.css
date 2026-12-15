@@ -1,0 +1,1079 @@
+/* Case covers in HTML (src/components/cover/CaseCover.astro). Same geometry as the PNG
+   that scripts/cover-png.mjs draws: px on a 1600 px canvas divided by 16, in cqw.
+   The default styles are the final frame; the animations only add a `from` state, so
+   with reduced motion the cover is simply the PNG's frame.
+   Type scale (px on the canvas): headline label 44, other labels 38, uppercase tags 30,
+   secondary values 64. Nothing smaller: the PNG is seen at card size. */
+
+.cc-figure {
+  margin: 0 0 2.5rem;
+}
+
+.cc-figure figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.cc {
+  --lab: 2.75cqw;
+  --lab-s: 2.375cqw;
+  --caps: 1.875cqw;
+  --mini-v: 4cqw;
+  --muted: #b3b3b3;
+  --dim: #6b6b6b;
+  --line: rgba(255, 255, 255, 0.22);
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  container-type: inline-size;
+  background: #000;
+  color: #fff;
+}
+
+.cc-top {
+  position: absolute;
+  top: 4.5cqw;
+  left: 4.5cqw;
+  height: 4cqw;
+  display: flex;
+  align-items: center;
+}
+
+.cc-logo {
+  display: block;
+  width: auto;
+  height: 3.25cqw;
+}
+
+.cc-mid {
+  position: absolute;
+  top: 12.5cqw;
+  left: 4.5cqw;
+  width: 91cqw;
+  height: 39.25cqw;
+  display: flex;
+}
+
+/* ----- shared text ----- */
+.cc-val {
+  display: block;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cc-lab {
+  display: block;
+  margin-top: 1.25cqw;
+  font-size: var(--lab);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.cc-caption {
+  display: block;
+  margin-bottom: 0.5cqw;
+  font-size: calc(var(--lab-s) - 0.25cqw);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.cc-mini {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2.75cqw;
+}
+
+.cc-mini-row {
+  display: flex;
+  align-items: baseline;
+  padding-top: 1.125cqw;
+  border-top: 0.125cqw solid var(--line);
+}
+
+.cc-mini-row + .cc-mini-row {
+  margin-top: 1.375cqw;
+}
+
+.cc-mini-val {
+  flex: none;
+  width: var(--vw);
+  font-size: var(--mini-v);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cc-mini-lab {
+  flex: 1;
+  font-size: var(--lab-s);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.cc-mini-stacked .cc-mini-row {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cc-mini-stacked .cc-mini-val {
+  width: auto;
+}
+
+.cc-mini-stacked .cc-mini-lab {
+  margin-top: 0.5cqw;
+}
+
+.cc-row {
+  display: flex;
+  align-items: center;
+  gap: 5.5cqw;
+  width: 100%;
+}
+
+.cc-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.cc-icon {
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ----- counters ----- */
+.cc-cols {
+  display: flex;
+  align-self: center;
+  align-items: flex-start;
+  gap: 3.5cqw;
+  width: 100%;
+}
+
+.cc-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding-top: 2.25cqw;
+}
+
+.cc-rule {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 0.25cqw;
+  background: var(--line);
+  transform-origin: left;
+}
+
+.cc-col:first-child .cc-rule {
+  background: #fff;
+}
+
+.cc-cols .cc-val {
+  font-size: var(--size);
+}
+
+.cc-cols .cc-lab {
+  margin-top: 1.5cqw;
+}
+
+.cc-cols-4 .cc-lab {
+  font-size: var(--lab-s);
+}
+
+/* ----- flow ----- */
+.cc-flow {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.cc-track {
+  position: relative;
+  height: 13.125cqw;
+}
+
+.cc-line,
+.cc-line-fill,
+.cc-doc-lane {
+  position: absolute;
+  left: var(--x0);
+  width: calc(var(--x1) - var(--x0));
+}
+
+.cc-line,
+.cc-line-fill {
+  top: 4cqw;
+  height: 0.25cqw;
+  background: #262626;
+}
+
+.cc-line-fill {
+  background: #fff;
+  transform-origin: left;
+}
+
+.cc-doc-lane {
+  top: 3cqw;
+  height: 2.2cqw;
+  opacity: 0;
+}
+
+.cc-doc {
+  position: absolute;
+  top: 0;
+  left: -0.85cqw;
+  width: 1.7cqw;
+  height: 2.2cqw;
+  background: #fff;
+}
+
+.cc-step {
+  position: absolute;
+  top: 0;
+  z-index: 1;
+  width: 17.5cqw;
+  margin-left: -8.75cqw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cc-step-box {
+  position: relative;
+  width: 8.25cqw;
+  height: 8.25cqw;
+  display: grid;
+  place-items: center;
+  background: #000;
+  border: 0.25cqw solid #333;
+}
+
+.cc-step-box .cc-icon {
+  width: 4cqw;
+  height: 4cqw;
+  stroke: var(--dim);
+}
+
+.cc-step-lit {
+  position: absolute;
+  inset: -0.25cqw;
+  display: grid;
+  place-items: center;
+  background: #fff;
+}
+
+.cc-step-lit .cc-icon {
+  stroke: #000;
+}
+
+.cc-step-label {
+  margin-top: 1.375cqw;
+  font-size: var(--caps);
+  font-weight: 700;
+  letter-spacing: 0.1875cqw;
+  text-transform: uppercase;
+}
+
+.cc-readout {
+  display: flex;
+  align-items: flex-end;
+  gap: 3cqw;
+}
+
+.cc-readout-head {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  width: 47.5cqw;
+}
+
+.cc-readout-head .cc-val {
+  line-height: 0.9;
+}
+
+.cc-readout-head .cc-lab {
+  margin-top: 1.375cqw;
+}
+
+.cc-readout .cc-mini {
+  flex: 1;
+  margin-top: 0;
+}
+
+/* ----- stopwatch ----- */
+.cc-dial {
+  flex: none;
+  width: 33.75cqw;
+  height: 33.75cqw;
+}
+
+.cc-dial-track {
+  fill: none;
+  stroke: #262626;
+  stroke-width: 2;
+}
+
+.cc-tick {
+  stroke: #3a3a3a;
+  stroke-width: 1.4;
+}
+
+.cc-tick-long {
+  stroke-width: 2.4;
+}
+
+.cc-tick-on {
+  stroke: #fff;
+}
+
+.cc-hand {
+  transform: rotate(var(--deg));
+  transform-origin: 100px 100px;
+}
+
+.cc-hand line {
+  stroke: #fff;
+  stroke-width: 3.5;
+  stroke-linecap: square;
+}
+
+.cc-pin {
+  fill: #fff;
+}
+
+/* ----- calendar ----- */
+.cc-cal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5cqw;
+  width: 100%;
+}
+
+.cc-cal-head {
+  display: flex;
+  align-items: baseline;
+  gap: 2.5cqw;
+  margin-bottom: 0.5cqw;
+}
+
+.cc-cal-head .cc-lab {
+  margin-top: 0;
+}
+
+.cc-cal-row,
+.cc-cal-axis {
+  display: grid;
+  grid-template-columns: 10.625cqw 1fr 7.5cqw;
+  align-items: center;
+  gap: 2cqw;
+}
+
+.cc-cal-label {
+  font-size: var(--caps);
+  font-weight: 700;
+  letter-spacing: 0.1875cqw;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cc-strip {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.125cqw;
+  height: 4.75cqw;
+}
+
+.cc-day {
+  flex: 1;
+  height: 58%;
+  background: #3d3d3d;
+}
+
+.cc-day-on {
+  height: 100%;
+  background: #fff;
+  transform-origin: bottom;
+}
+
+.cc-cal-count {
+  text-align: right;
+  font-size: var(--mini-v);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.cc-cal-axis {
+  margin-top: -1cqw;
+}
+
+.cc-cal-axis-mid {
+  text-align: right;
+  font-size: var(--caps);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* ----- before / after ----- */
+.cc-ba {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.cc-ba-pair {
+  display: flex;
+  align-items: stretch;
+  flex: 1;
+}
+
+.cc-ba-rest .cc-ba-pair {
+  flex: none;
+  height: 26.875cqw;
+}
+
+.cc-ba-half {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: calc((100% - 0.25cqw) / 2);
+}
+
+.cc-ba-before {
+  align-items: flex-start;
+  padding-right: 4.5cqw;
+}
+
+.cc-ba-after {
+  align-items: flex-end;
+  padding-left: 4.5cqw;
+  text-align: right;
+}
+
+.cc-tag {
+  font-size: var(--caps);
+  font-weight: 700;
+  letter-spacing: 0.25cqw;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cc-ba-after .cc-tag {
+  color: #fff;
+}
+
+.cc-ba .cc-val {
+  margin-top: 1.5cqw;
+}
+
+.cc-ba-before .cc-val {
+  color: var(--dim);
+}
+
+.cc-ba-before .cc-lab {
+  color: var(--muted);
+}
+
+.cc-ba-rule {
+  flex: none;
+  width: 0.25cqw;
+  background: #fff;
+  transform-origin: top;
+}
+
+.cc-ba-foot {
+  display: flex;
+  gap: 3.5cqw;
+}
+
+.cc-ba-foot .cc-mini-row {
+  flex: 1;
+  gap: 1.75cqw;
+  margin-top: 0;
+}
+
+.cc-ba-foot .cc-mini-val {
+  width: auto;
+}
+
+/* ----- graph ----- */
+.cc-row-graph {
+  gap: 2.25cqw;
+}
+
+.cc-side-graph {
+  flex: none;
+  width: 37.5cqw;
+}
+
+.cc-graph {
+  flex: none;
+  width: 51.25cqw;
+  height: auto;
+}
+
+.cc-link {
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.cc-node {
+  fill: #3a3a3a;
+}
+
+.cc-node-on,
+.cc-hub {
+  fill: #fff;
+}
+
+.cc-hub-icon {
+  fill: none;
+  stroke: #000;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cc-pulse {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.5;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* ----- gauge ----- */
+.cc-gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: none;
+  width: 37.5cqw;
+}
+
+.cc-gauge svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cc-gauge .cc-val {
+  margin-top: 1.25cqw;
+}
+
+.cc-gtick {
+  stroke: #5c5c5c;
+  stroke-width: 2;
+}
+
+.cc-gtrack,
+.cc-gfill {
+  fill: none;
+  stroke: #262626;
+  stroke-width: 16;
+}
+
+.cc-gfill {
+  stroke: #fff;
+}
+
+.cc-gfill,
+.cc-needle {
+  transform: rotate(var(--deg));
+  transform-origin: 120px 120px;
+}
+
+.cc-needle line {
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.cc-lab-strong {
+  margin-top: 0;
+  font-size: 3.25cqw;
+  font-weight: 600;
+}
+
+/* ----- people ----- */
+.cc-people {
+  display: grid;
+  grid-template-columns: repeat(10, 3.5cqw);
+  gap: 1.125cqw 0.875cqw;
+  flex: none;
+}
+
+.cc-person {
+  display: block;
+  width: 100%;
+  height: auto;
+  fill: #262626;
+}
+
+.cc-person-on {
+  fill: #fff;
+}
+
+/* ----- mosaic ----- */
+.cc-mosaic {
+  display: grid;
+  grid-template-columns: repeat(10, 3.125cqw);
+  gap: 0.5cqw;
+  flex: none;
+}
+
+.cc-cell {
+  display: block;
+  aspect-ratio: 1;
+  background: #2e2e2e;
+}
+
+.cc-cell-on {
+  background: #fff;
+}
+
+.cc-legend {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.125cqw;
+}
+
+.cc-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 1.125cqw;
+  margin-top: 0.875cqw;
+  font-size: calc(var(--lab-s) - 0.25cqw);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.cc-key {
+  flex: none;
+  width: 1.875cqw;
+  height: 1.875cqw;
+  background: #2e2e2e;
+}
+
+.cc-key-on {
+  background: #fff;
+}
+
+.cc-mosaic + .cc-side .cc-mini {
+  margin-top: 2.25cqw;
+}
+
+/* ----- slope ----- */
+.cc-row-slope {
+  gap: 4cqw;
+}
+
+.cc-slope {
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  width: 47.5cqw;
+}
+
+.cc-slope-chart {
+  position: relative;
+  display: block;
+  padding-bottom: 1.25cqw;
+}
+
+.cc-slope-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cc-grid {
+  stroke: #262626;
+  stroke-width: 1;
+  stroke-dasharray: 3 5;
+}
+
+.cc-axis {
+  stroke: #444;
+  stroke-width: 1.5;
+}
+
+.cc-slope-line {
+  stroke: #fff;
+  stroke-width: 4;
+  transform-origin: 0 0;
+}
+
+.cc-dot {
+  fill: #fff;
+}
+
+.cc-slope-val,
+.cc-slope-x {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.cc-slope-val {
+  font-size: 3.75cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.cc-slope-x {
+  font-size: var(--caps);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* ----- bars ----- */
+.cc-bars {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.875cqw;
+  width: 100%;
+}
+
+.cc-caption-bars {
+  margin-bottom: 0.625cqw;
+  font-size: calc(var(--lab-s) - 0.125cqw);
+}
+
+.cc-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 2.25cqw;
+}
+
+.cc-bar-label {
+  flex: none;
+  width: 28.75cqw;
+  font-size: var(--lab-s);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.cc-bar {
+  display: block;
+  flex: 1;
+  height: 4cqw;
+  background: #161616;
+}
+
+.cc-bar-fill {
+  display: block;
+  height: 100%;
+  background: var(--dim);
+  transform-origin: left;
+}
+
+.cc-bar-max {
+  background: #fff;
+}
+
+.cc-bar-val {
+  flex: none;
+  width: 11.25cqw;
+  text-align: right;
+  font-size: 3.5cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* ----- board ----- */
+.cc-board {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.75cqw;
+  width: 100%;
+}
+
+.cc-board-row {
+  display: flex;
+  align-items: center;
+  gap: 3cqw;
+}
+
+.cc-tiles {
+  display: flex;
+  flex: none;
+  gap: 0.375cqw;
+}
+
+.cc-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--w);
+  height: var(--h);
+  background: #181818;
+  font-size: var(--f);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.cc-tile::before {
+  content: attr(data-c);
+}
+
+.cc-tile::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.09cqw);
+  height: 0.1875cqw;
+  background: #000;
+}
+
+.cc-board-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cc-board-text .cc-lab {
+  margin-top: 0;
+  font-size: calc(var(--lab-s) + 0.125cqw);
+}
+
+/* ----- icons ----- */
+.cc-icons {
+  display: flex;
+  gap: 2cqw;
+  width: 100%;
+}
+
+.cc-icon-tile {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: 2.5cqw 1.625cqw 0;
+  border-top: 0.25cqw solid #3a3a3a;
+}
+
+.cc-icon-big {
+  width: 6.5cqw;
+  height: 6.5cqw;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+
+.cc-icons .cc-val {
+  margin-top: 3.75cqw;
+  font-size: var(--size);
+}
+
+.cc-icons .cc-lab {
+  font-size: var(--lab-s);
+}
+
+/* ----- motion: only transform and opacity, once, never under reduced motion ----- */
+@media (prefers-reduced-motion: no-preference) {
+  .cc-rule {
+    animation: cc-grow-x 400ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-line-fill {
+    animation: cc-grow-x 1200ms linear 150ms both;
+  }
+
+  .cc-doc-lane {
+    animation: cc-travel 1200ms linear 150ms both;
+  }
+
+  .cc-step-lit {
+    animation: cc-fade 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-step-label {
+    animation: cc-dim 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-tick-on {
+    animation: cc-fade 250ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-hand {
+    animation: cc-turn 800ms var(--ease-out) 100ms both;
+  }
+
+  .cc-day {
+    animation: cc-fade 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-day-on {
+    animation-name: cc-mark;
+  }
+
+  .cc-ba-rule {
+    animation: cc-grow-y 400ms var(--ease-out) both;
+  }
+
+  .cc-ba-before {
+    animation: cc-fade 400ms var(--ease-out) 150ms both;
+  }
+
+  .cc-link {
+    animation: cc-fade 400ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-node-on {
+    animation: cc-light 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-pulse {
+    animation: cc-pulse 1400ms var(--ease-out) 200ms 2 both;
+  }
+
+  .cc-gfill,
+  .cc-needle {
+    animation: cc-turn 900ms var(--ease-out) 150ms both;
+  }
+
+  .cc-person-on {
+    animation: cc-light 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-cell {
+    animation: cc-fade 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-cell-on {
+    animation-name: cc-light;
+  }
+
+  .cc-slope-line {
+    animation: cc-grow-x 900ms var(--ease-out) 150ms both;
+  }
+
+  .cc-dot {
+    animation: cc-fade 300ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-bar-fill {
+    animation: cc-grow-x 600ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-tile {
+    animation: cc-flip 400ms var(--ease-out) var(--d, 0ms) both;
+  }
+
+  .cc-icon-big {
+    animation: cc-rise 400ms var(--ease-out) var(--d, 0ms) both;
+  }
+}
+
+@keyframes cc-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes cc-light {
+  from {
+    opacity: 0.18;
+  }
+}
+
+@keyframes cc-dim {
+  from {
+    opacity: 0.35;
+  }
+}
+
+@keyframes cc-rise {
+  from {
+    opacity: 0;
+    transform: translateY(1cqw);
+  }
+}
+
+@keyframes cc-grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes cc-grow-y {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes cc-turn {
+  from {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes cc-mark {
+  from {
+    opacity: 0;
+    transform: scaleY(0.6);
+  }
+}
+
+@keyframes cc-pulse {
+  from {
+    opacity: 0.6;
+    transform: scale(0.25);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes cc-travel {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes cc-flip {
+  from {
+    opacity: 0;
+    transform: perspective(30cqw) rotateX(-80deg);
+  }
+}

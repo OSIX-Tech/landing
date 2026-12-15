@@ -4,6 +4,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { COVER_ICONS } from './lib/cover.mjs';
 
 /** Sidebar groups on /guias/. Order here is the order on the page. */
 export const GUIDE_SECTIONS = {
@@ -55,6 +56,47 @@ const figure = z.object({
     .min(2)
     .max(8),
 });
+
+/** How the case cover draws its headline figure. Which type to use is an editorial rule
+ *  (AGENTS.md, "Case covers"); src/lib/cover.mjs and the two renderers do the rest. */
+const coverIcon = z.enum(Object.keys(COVER_ICONS) as [string, ...string[]]);
+/** Position of the headline figure in `metrics`, counting from 1. Defaults to the first. */
+const headlineMetric = z.number().int().min(1).max(4).optional();
+const coverStyle = z.discriminatedUnion('type', [
+  z.object({ type: z.literal('before-after'), metric: headlineMetric, before: z.object({ value: z.string().min(1), label: z.string().min(1) }) }),
+  z.object({
+    type: z.literal('flow'),
+    metric: headlineMetric,
+    steps: z.array(z.object({ label: z.string().min(1).max(14), icon: coverIcon })).min(2).max(4),
+  }),
+  z.object({ type: z.literal('stopwatch'), metric: headlineMetric, seconds: z.number().positive(), scale: z.number().positive().default(60) }),
+  z.object({
+    type: z.literal('calendar'),
+    metric: headlineMetric,
+    /** Days between events now, e.g. 15. */
+    every: z.number().int().positive(),
+    /** Days between events before, when the figure is a change. */
+    before: z.number().int().positive().optional(),
+    period: z.number().int().positive().default(90),
+    periodLabel: z.string().default('Un trimestre · 90 días'),
+  }),
+  z.object({ type: z.literal('graph'), metric: headlineMetric }),
+  z.object({ type: z.literal('gauge'), metric: headlineMetric, percent: z.number().min(0).max(100) }),
+  z.object({ type: z.literal('people'), metric: headlineMetric, percent: z.number().min(0).max(100) }),
+  z.object({
+    type: z.literal('mosaic'),
+    metric: headlineMetric,
+    percent: z.number().min(0).max(100),
+    /** Legend: what the lit squares are and what the rest are. */
+    part: z.string().min(1),
+    remainder: z.string().min(1),
+  }),
+  z.object({ type: z.literal('slope'), metric: headlineMetric, figure: z.string() }),
+  z.object({ type: z.literal('bars'), metric: headlineMetric, figure: z.string() }),
+  z.object({ type: z.literal('board') }),
+  z.object({ type: z.literal('icons'), icons: z.array(coverIcon).min(1).max(4) }),
+  z.object({ type: z.literal('counters') }),
+]);
 
 const guias = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/guias' }),
@@ -123,9 +165,24 @@ const casos = defineCollection({
       metricsNote: z.string().optional(),
       /** Own cover instead of the generated one. */
       cover: image().optional(),
+      /** How the cover draws the headline figure. Without it: the counters cover. */
+      coverStyle: coverStyle.optional(),
       figures: z.array(figure).default([]),
       relatedGuides: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
+    })
+    .superRefine((d, ctx) => {
+      const s = d.coverStyle;
+      if (!s) return;
+      const fail = (message: string) => ctx.addIssue({ code: 'custom', path: ['coverStyle'], message });
+      if ('metric' in s && s.metric && s.metric > d.metrics.length) fail(`"metric: ${s.metric}" no existe: metrics tiene ${d.metrics.length} cifras.`);
+      if (s.type === 'icons' && s.icons.length !== d.metrics.length) fail(`"icons" necesita un icono por cifra de metrics (${d.metrics.length}).`);
+      if (s.type === 'slope' || s.type === 'bars') {
+        const f = d.figures.find((x) => x.id === s.figure);
+        if (!f) fail(`La figura "${s.figure}" no está definida en "figures".`);
+        else if (s.type === 'slope' && f.items.length !== 2) fail(`"slope" necesita una figura de exactamente dos puntos; "${s.figure}" tiene ${f.items.length}.`);
+        else if (s.type === 'bars' && f.items.length > 5) fail(`"bars" dibuja como mucho cinco barras; "${s.figure}" tiene ${f.items.length}.`);
+      }
     }),
 });
 

@@ -42,6 +42,9 @@ figures:
       - label: "Notificaciones activas"
         value: 55
         display: "55 %"
+coverStyle:
+  type: "people"
+  percent: 90.3
 ---
 
 ## Una cafetería, una app y un año de datos

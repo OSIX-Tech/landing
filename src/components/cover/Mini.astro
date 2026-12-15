@@ -1,0 +1,25 @@
+---
+// Secondary figures next to a cover's headline, one per row: inline (label beside the
+// value, values lined up) or stacked (label under the value) for a narrow column.
+import { miniValueWidth } from '../../lib/cover.mjs';
+interface Props {
+  list: { value: string; label: string }[];
+  max?: number;
+  stacked?: boolean;
+}
+const { list, max = 2, stacked = false } = Astro.props;
+const rows = list.slice(0, max);
+---
+
+{
+  rows.length > 0 && (
+    <span class:list={['cc-mini', { 'cc-mini-stacked': stacked }]} style={`--vw:${(miniValueWidth(rows) / 16).toFixed(3)}cqw`}>
+      {rows.map((x) => (
+        <span class="cc-mini-row">
+          <span class="cc-mini-val">{x.value}</span>
+          <span class="cc-mini-lab">{x.label}</span>
+        </span>
+      ))}
+    </span>
+  )
+}
