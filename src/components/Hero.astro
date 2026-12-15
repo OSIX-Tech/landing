@@ -1,7 +1,8 @@
 ---
 // Home hero. The 3D mark floats alone on the first screen; scrolling pulls it apart and
 // the headline comes through the gap. GSAP ScrollTrigger scrubs the whole sequence.
-//   - first paint: the poster (a still of the same scene) and nothing else;
+//   - first paint: the poster (a still of the same scene, decoded in the first frame),
+//     already floating in step with the live mark;
 //   - after load (or the first interaction): the live mark replaces the poster;
 //   - without JavaScript, with reduced motion or Save-Data: a static hero, mark above copy.
 import Icon from './Icon.astro';
@@ -12,6 +13,40 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
 ---
 
 <section class="hero" id="hero" aria-labelledby="hero-title">
+  <!-- Runs while the page is parsed, before the first paint: the module script below comes
+       too late, so every load painted the static hero (title visible) for a few frames.
+       A reload also starts at the top, with the mark, instead of where the visitor had
+       scrolled to; back and forward keep the browser's own restoration. -->
+  <script is:inline>
+    (function () {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.currentScript.parentElement.classList.add('is-scrolly');
+      var nav = performance.getEntriesByType('navigation')[0];
+      if (nav && nav.type === 'reload' && !location.hash) {
+        // Chrome restores the old position before this runs, so `scrollRestoration` alone
+        // is too late: go back to the top now, again just before the first paint, and once
+        // more on load unless the visitor has started scrolling by then.
+        var moved = false;
+        var top = function () {
+          // `instant`: the site sets scroll-behavior: smooth, which would glide up through the title.
+          if (!moved) scrollTo({ top: 0, behavior: 'instant' });
+        };
+        ['wheel', 'touchstart', 'keydown'].forEach(function (e) {
+          addEventListener(e, function () { moved = true; }, { once: true, passive: true });
+        });
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        top();
+        requestAnimationFrame(top);
+        addEventListener('load', top);
+        // Back to the browser's own restoration when leaving, so back and forward still
+        // return to where the visitor was. Switching back on load made Chrome apply the
+        // pending restore and jump down again.
+        addEventListener('pagehide', function () {
+          if ('scrollRestoration' in history) history.scrollRestoration = 'auto';
+        });
+      }
+    })();
+  </script>
   <div class="pin">
     <div class="stage" id="logo-stage">
       <picture>
@@ -25,7 +60,7 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
           height="800"
           alt=""
           fetchpriority="high"
-          decoding="async"
+          decoding="sync"
         />
       </picture>
     </div>
@@ -107,7 +142,10 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
         cleanup();
         try {
           const { mountLogo } = await import('../scripts/logo3d');
-          logo = mountLogo(stage, { driven: true });
+          // Where the poster is in its float, so the live mark carries on from there.
+          const float = stage.querySelector('.poster')?.getAnimations()[0];
+          const elapsed = float && typeof float.currentTime === 'number' ? float.currentTime / 1000 : 0;
+          logo = mountLogo(stage, { driven: true, elapsed });
           logo.explode(progress);
           stage.classList.add('is-live');
         } catch {
@@ -118,9 +156,12 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
       const cleanup = () => intent.forEach((e) => window.removeEventListener(e, start));
       intent.forEach((e) => window.addEventListener(e, start, { once: true, passive: true }));
       if (window.matchMedia('(pointer: fine)').matches) {
-        // Desktop: also once idle, so the mark is alive before the scroll begins.
-        const idle = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 3000 }) : setTimeout(start, 2000));
-        window.addEventListener('load', () => setTimeout(idle, 1500), { once: true });
+        // Desktop: as soon as the page has loaded, at the first idle moment. Waiting longer
+        // left the poster (a still of the mark) on screen for ~2 s, which read as a frozen
+        // animation; the mount itself is one ~50 ms task.
+        const idle = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 300 }) : setTimeout(start, 50));
+        if (document.readyState === 'complete') idle();
+        else window.addEventListener('load', idle, { once: true });
       }
     }
   }
@@ -168,12 +209,47 @@ const lines = hero.lines.map((line) => line.split(' ').map((word) => ({ word, i:
     height: 100%;
     cursor: grab;
     opacity: 0;
-    animation: canvas-in 0.6s var(--ease) 0.1s forwards;
+    animation: canvas-in 0.3s var(--ease) forwards;
   }
 
+  /* The poster floats exactly as the live mark does (logo3d.ts: y = 0.12 · sin(1.5 t), up
+     first), so the mark moves from the first paint and the canvas takes over mid-float.
+     0.12 world units are 2.145 % of the poster's height at every breakpoint (the camera
+     distance and the poster's scale change together). Period 2π / 1.5 = 4.189 s; each
+     quarter uses the sine-shaped curve for that quarter. */
+  @media (prefers-reduced-motion: no-preference) {
+    .poster {
+      animation: poster-float 4.189s infinite;
+    }
+  }
+
+  @keyframes poster-float {
+    0% {
+      translate: 0 0;
+      animation-timing-function: cubic-bezier(0.39, 0.575, 0.565, 1);
+    }
+    25% {
+      translate: 0 -2.145%;
+      animation-timing-function: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+    }
+    75% {
+      translate: 0 2.145%;
+      animation-timing-function: cubic-bezier(0.47, 0, 0.745, 0.715);
+    }
+    100% {
+      translate: 0 0;
+    }
+  }
+
+  /* Hand-over: the canvas fades in over the poster, which stays fully drawn underneath
+     (same scene, same pose) and only then goes. Hiding the poster at once made the mark
+     blink to grey while the canvas was still transparent. */
   .stage.is-live .poster {
     opacity: 0;
     visibility: hidden;
+    transition:
+      opacity 0.2s var(--ease) 0.3s,
+      visibility 0s linear 0.5s;
   }
 
   .copy {

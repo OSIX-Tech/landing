@@ -72,6 +72,8 @@ export interface LogoOptions {
   still?: boolean;
   /** The explode effect is driven from outside (scroll) instead of toggled by a click. */
   driven?: boolean;
+  /** Seconds the poster has been floating, so the live float continues from that point. */
+  elapsed?: number;
 }
 
 export function mountLogo(container: HTMLElement, options: LogoOptions = {}) {
@@ -180,19 +182,26 @@ export function mountLogo(container: HTMLElement, options: LogoOptions = {}) {
   let progress = 0;
   // Scroll-driven mode: `target` is set from outside and the meshes ease towards it.
   let target = 0;
-  let floatTime = 0;
+  let floatTime = (options.elapsed ?? 0) * 1.5;
   let dragging = false;
   let downAt = 0;
 
   let last = 0;
   let frame = 0;
   let running = false;
+  // The canvas fades in over the poster, which floats in step (Hero.astro), so the float
+  // carries on from where the poster is. The poster cannot spin, so the spin starts from
+  // still and eases up to speed: the two never drift apart and nothing jumps.
+  const mountedAt = performance.now();
+  const SPIN_IN = 1000;
 
   const tick = () => {
     frame = requestAnimationFrame(tick);
     const now = performance.now();
     const delta = Math.min((now - last) / 1000, 0.1);
     last = now;
+    const r = Math.min(1, (now - mountedAt) / SPIN_IN);
+    const spinUp = r * r * (3 - 2 * r);
     floatTime += delta * 1.5;
     if (options.driven) progress += (target - progress) * Math.min(1, delta * 10);
     else progress = exploded ? Math.min(progress + delta * 0.4, 1) : Math.max(progress - delta * 0.4, 0);
@@ -203,7 +212,7 @@ export function mountLogo(container: HTMLElement, options: LogoOptions = {}) {
     leftMesh.rotation.set(0, spin * Math.PI * 2, 0);
     rightMesh.rotation.set(0, -spin * Math.PI * 2, 0);
     logo.position.y = Math.sin(floatTime) * 0.12;
-    if (!dragging) logo.rotation.y += delta * 0.2;
+    if (!dragging) logo.rotation.y += delta * 0.2 * spinUp;
     controls.update();
     renderer.render(scene, camera);
   };
