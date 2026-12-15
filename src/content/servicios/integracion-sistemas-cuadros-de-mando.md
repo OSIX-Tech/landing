@@ -1,14 +1,14 @@
 ---
 title: "Integración de sistemas y cuadros de mando para pymes"
 shortTitle: "Integración y paneles"
-tagline: "Tu ERP, tu CRM, tu web y tus hojas de cálculo conectados, y un panel con los números de la empresa sin rehacer el Excel cada semana."
+tagline: "¿Quién puede hacer que el ERP y la web se hablen entre ellos? OSIX Tech conecta tu ERP con tu web para que el catálogo, el stock, los precios y los pedidos dejen de teclearse dos veces: normalmente manda el ERP en catálogo, precios y stock, y la web manda en el cliente y el pedido que nacen en ella. Empezamos por revisar qué permite tu ERP (API, exportaciones o carpetas), qué datos tienen que viajar y en qué sentido, y construimos un primer flujo acotado con registro de lo que falla. No hace falta cambiar de ERP ni de web: se integra lo que ya tienes, y cada movimiento deja registro de qué entró, qué salió y qué no cuadró."
 summary: "OSIX Tech conecta el ERP, el CRM, la web, el correo y las hojas de cálculo que ya usas, define qué sistema manda sobre cada dato y monta un panel actualizado solo. Sin cambiar de sistemas y con cada sincronización registrada."
 description: "OSIX Tech conecta tu ERP, tu CRM, tu web y tus hojas de cálculo y monta un panel con los números de la empresa sin Excel manual. Desde Santiago, en remoto en toda España."
 seoTitle: "Integración de sistemas y cuadros de mando para pymes | OSIX Tech"
 order: 14
 icon: "code"
 serviceType: "Systems Integration and Business Dashboards"
-updated: "2026-12-13"
+updated: "2026-12-15"
 problem:
   title: "Tus datos están en todas partes y nadie ve la foto completa"
   body: "El ERP registra pedidos y stock, la web vende sin enterarse, el CRM guarda las oportunidades y medio equipo trabaja con su propio Excel. Cada sistema tiene una parte de la verdad y alguien pasa la mañana copiando de uno a otro, rehaciendo el informe del lunes y descubriendo los descuadres cuando ya han pasado."
