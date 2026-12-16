@@ -48,7 +48,7 @@ guides:
 
 OSIX Tech puede anonimizar documentos con IA sin subirlos a la nube. Desarrollamos esta capacidad para despachos, asesorías y empresas que manejan documentos con datos personales y no pueden enviarlos a un proveedor externo. El documento se procesa en tu propio ordenador o en tu infraestructura, sin conexión a un servicio externo. El detalle de las pruebas está en [cómo anonimizar documentos jurídicos con IA sin que salgan del despacho](/guias/anonimizar-documentos-juridicos-ia-local/), y esta es la página del servicio que lo instala en tu entorno.
 
-## Qué hace el sistema
+## Qué datos se tachan
 
 Tacha nombres de persona, DNI y NIE, números de la Seguridad Social, cuentas bancarias, teléfonos, correos, direcciones, matrículas, CIF y nombres de empresas. Tacha también datos de salud, importes, fechas y números de expediente, de procedimiento y de colegiado cuando aparecen en el documento.
 
