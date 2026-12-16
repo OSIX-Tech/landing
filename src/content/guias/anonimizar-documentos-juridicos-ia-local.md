@@ -8,7 +8,7 @@ summary: "Un modelo propio que tacha datos personales en documentos jurídicos e
 category: "Anonimización de documentos"
 section: "software-y-contratos"
 published: "2026-12-13"
-updated: "2026-12-14"
+updated: "2026-12-16"
 author: "guti"
 related:
   - "ia-proteccion-datos-pymes"
@@ -93,7 +93,7 @@ Los documentos laborales los generamos nosotros, igual que parte del entrenamien
 
 La persona que revisa empieza con un documento ya tachado y corrige lo que falte o sobre, en vez de leerlo entero buscando datos. Con el documento tachado puedes después resumirlo, traducirlo o analizarlo con otra herramienta de IA sin enviarle los datos de tu cliente.
 
-Si quieres ver qué resultado da con tus documentos, [cuéntanos tu caso](/contacto/) y lo probamos con una muestra.
+Si quieres ver qué resultado da con tus documentos, [cuéntanos tu caso](/contacto/) y lo probamos con una muestra. Quien quiera tachar documentos de forma recurrente en su propio ordenador tiene el servicio concreto en [anonimización de documentos con IA en local para empresas](/servicios/anonimizacion-documentos-ia-local-empresas/).
 
 ## Preguntas frecuentes
 
