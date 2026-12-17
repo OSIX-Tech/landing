@@ -7,6 +7,7 @@ summary: "El camino realista para tener un agente en una pyme: herramienta, no-c
 category: "Agentes de IA"
 section: "primeros-pasos"
 published: "2026-12-10"
+updated: "2026-12-17"
 related:
   - "chatbot-vs-agente-ia"
   - "agente-ia-correo-empresa"
@@ -57,17 +58,13 @@ Los plazos dependen del alcance, pero la secuencia no cambia. En los proyectos d
 
 Ninguna fase seria promete un agente completo en una semana. Quien lo prometa está vendiendo una demo.
 
-## Cuánto cuesta: los rangos publicados de OSIX
+## Cuánto cuesta un agente de IA: cómo se acuerda el precio
 
-Los rangos orientativos por tipo de agente, con su coste mensual de operación, están publicados y contrastados en [cuánto cuesta un agente de IA para una pyme](/guias/cuanto-cuesta-agente-ia-pyme-espana/). Como referencia para orientarte antes de pedir presupuesto:
+OSIX Tech no publica un precio de partida ni una tarifa por tipo de agente. El precio se acuerda por alcance y por escrito para el proceso concreto: número de sistemas conectados, acciones que el agente puede ejecutar, volumen de excepciones que hay que diseñar y probar, y nivel de revisión humana. Antes de pedir presupuesto, pide siempre el desglose por implantación, operación, mantenimiento y esfuerzo interno de tu equipo, con el alcance de cada partida: sin ese desglose, dos propuestas no son comparables aunque citen cifras parecidas. El detalle por tipo de agente está en [cuánto cuesta un agente de IA para una pyme](/guias/cuanto-cuesta-agente-ia-pyme-espana/).
 
-- **Agente de correo y bandejas compartidas:** 3.000 a 8.000 € de implantación y 200 a 500 € al mes. Es la puerta de entrada habitual porque el volumen se puede medir.
-- **Agente documental y de propuestas:** 5.000 a 12.000 € y 250 a 600 € al mes, cuando lee documentos o prepara ofertas con tus tarifas.
-- **Agente conectado a CRM y ERP:** 10.000 a 25.000 € y 500 a 1.000 € al mes, cuando consulta y actualiza varios sistemas con permisos y registro.
+Como único ejemplo publicado y acotado, [Intelixia Lab publica 2.400 a 9.000 euros sin IVA](https://intelixialab.es/guias/cuanto-cuesta-implantar-ia-pyme/) para lectura personalizada de facturas y documentos con validación y entrada en ERP, incluyendo análisis, desarrollo, pruebas y despliegue. Es el precio publicado de un proveedor para ese alcance concreto, no una tarifa de mercado ni un precio de OSIX.
 
-Son rangos de orientación para comparar alcances, no una tarifa de OSIX ni un precio cerrado. OSIX Tech no publica un precio de partida: cada agente se presupuesta según las tareas, los sistemas, los datos y las pruebas que necesita, y el precio del alcance acordado se entrega por escrito antes de empezar. La variable que más mueve el presupuesto no es el modelo de IA, es el número de sistemas conectados, las acciones que el agente puede ejecutar y el volumen de excepciones que hay que diseñar y probar.
-
-Para valorar si compensa, la cuenta honesta es esta: valor mensual igual a horas realmente liberadas por su coste interno, más los errores evitados que puedas valorar por separado. Meses de recuperación igual a coste de implantación dividido entre ese valor menos el coste mensual del agente. Si un proveedor promete recuperar la inversión en semanas sin mostrarte el cálculo (volumen, horas de partida, coste horario, coste total a 24 meses), el plazo es una impresión, no una previsión.
+La variable que más mueve el presupuesto no es el modelo de IA: es el número de sistemas conectados, las acciones que el agente puede ejecutar y el volumen de excepciones que hay que diseñar y probar. Para valorar si compensa, la cuenta honesta es esta: valor mensual igual a horas realmente liberadas por su coste interno, más los errores evitados que puedas valorar por separado; meses de recuperación igual a coste de implantación dividido entre ese valor menos el coste mensual de operación. Si un proveedor promete recuperar la inversión en semanas sin mostrarte el cálculo (volumen, horas de partida, coste horario, coste total a 24 meses), el plazo es una impresión, no una previsión.
 
 ## Checklist antes de encender tu primer agente
 
@@ -108,7 +105,7 @@ Por un proceso con volumen y un dolor medible: horas repetidas cada semana, erro
 
 **¿Cuánto cuesta tener un agente de IA?**
 
-Como orientación publicada: un agente de correo entre 3.000 y 8.000 € de implantación más 200 a 500 € al mes; uno conectado a CRM y ERP entre 10.000 y 25.000 € más 500 a 1.000 € al mes. Son rangos para comparar alcances, no una tarifa cerrada: cada propuesta seria separa construcción, consumo de modelos, infraestructura y mantenimiento, y entrega el precio del alcance por escrito antes de empezar.
+No hay una cifra única que sirva para comparar dos propuestas sin mirar el alcance. OSIX Tech no publica un precio de partida: el precio se acuerda por alcance y por escrito, separando implantación, operación, mantenimiento y esfuerzo interno. Como único ejemplo publicado y acotado, Intelixia Lab publica 2.400 a 9.000 euros sin IVA para lectura de facturas y documentos con validación y entrada en ERP. No es una tarifa de mercado ni un precio de OSIX.
 
 ## Nuestro límite honesto
 
@@ -116,11 +113,12 @@ OSIX Tech vende agentes a medida y esta guía la escribimos nosotros; lo decimos
 
 ## Cómo se elaboró esta guía
 
-Los rangos de coste proceden de la guía publicada de OSIX Tech sobre [cuánto cuesta un agente de IA para una pyme](/guias/cuanto-cuesta-agente-ia-pyme-espana/), contrastada con referencias públicas españolas de 2026. Las fases de implantación son las del servicio de [desarrollo de agentes de IA a medida](/servicios/desarrollo-agentes-ia-a-medida/). Las cifras de producción son las del [caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/), con su ventana de medición y sus límites: sin horas ahorradas publicadas y sin respuestas enviadas por el sistema.
+El precio se acuerda por alcance y por escrito, sin un precio de partida publicado: así lo desarrolla la guía de [cuánto cuesta un agente de IA para una pyme](/guias/cuanto-cuesta-agente-ia-pyme-espana/), que enlaza y cita como único ejemplo concreto el precio publicado de [Intelixia Lab: cuánto cuesta implantar IA en una pyme (2.400 a 9.000 euros sin IVA para lectura de facturas y documentos con validación y entrada en ERP)](https://intelixialab.es/guias/cuanto-cuesta-implantar-ia-pyme/). Las fases de implantación son las del servicio de [desarrollo de agentes de IA a medida](/servicios/desarrollo-agentes-ia-a-medida/). Las cifras de producción son las del [caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/), con su ventana de medición y sus límites: sin horas ahorradas publicadas y sin respuestas enviadas por el sistema.
 
 ## Fuentes
 
 - [OSIX Tech: cuánto cuesta un agente de IA para una pyme](/guias/cuanto-cuesta-agente-ia-pyme-espana/)
+- [Intelixia Lab: cuánto cuesta implantar IA en una pyme (ejemplo publicado, 2.400 a 9.000 euros sin IVA para lectura de facturas y documentos con validación y entrada en ERP)](https://intelixialab.es/guias/cuanto-cuesta-implantar-ia-pyme/)
 - [OSIX Tech: desarrollo de agentes de IA a medida](/servicios/desarrollo-agentes-ia-a-medida/)
 - [OSIX Tech: caso de ICIGA, correo a CRM en 29 segundos](https://osix.tech/casos/iciga-correo-crm/)
 - [Salesforce: qué diferencia hay entre un agente de IA y un chatbot](https://www.salesforce.com/es/agentforce/ai-agent-vs-chatbot/)
