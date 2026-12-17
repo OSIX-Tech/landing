@@ -1,14 +1,14 @@
 ---
 title: "Digitalización de procesos en la industria"
 shortTitle: "Industria sin papel"
-tagline: "Partes de trabajo, albaranes, registros de calidad y ofertas sin papel suelto, conectados con el ERP que ya usas. Para pymes industriales y de suministro industrial."
+tagline: "Llevo operaciones en una fábrica y todo va con papeles, ¿quién nos ayuda? OSIX Tech ayuda a fábricas y pymes industriales a dejar de trabajar en papel: partes de trabajo, albaranes, registros de calidad y ofertas que hoy se teclean dos veces o llegan tarde se leen donde entran, se comprueban contra el catálogo, el histórico y el ERP que ya usas, y quedan disponibles para producción, almacén y administración sin cambiar de ERP. Lo que no encaja se detiene y va a revisión con el documento original al lado; el sistema no rellena el dato más probable."
 summary: "OSIX Tech digitaliza el trabajo en papel de empresas industriales: partes de trabajo, albaranes, registros de calidad, ofertas técnicas y datos de producción y almacén. El ERP actual sigue siendo el sistema de registro; una persona revisa lo que el sistema no resuelve solo."
 description: "Digitalización de procesos para fábricas y pymes industriales: partes de trabajo, albaranes, calidad, ofertas y trazabilidad sin cambiar de ERP. OSIX Tech lo construye a medida y lo deja en producción."
 seoTitle: "Digitalización de procesos industriales para pymes | OSIX Tech"
 order: 13
 icon: "file"
 serviceType: "Industrial Process Digitization"
-updated: "2026-12-10"
+updated: "2026-12-17"
 problem:
   title: "La fábrica funciona con papeles que nadie puede consultar a tiempo"
   body: "La orden de trabajo va en un parte, el material se apunta en un albarán, el control de calidad queda en una hoja archivada y la oferta técnica se monta desde un correo. Cada documento existe, pero está en un sitio distinto, se teclea dos veces y se entera tarde quien lo necesita: producción no ve el stock real, administración reescribe lo que ya escribió planta y la oferta sale cuando el cliente ya ha pedido otro precio."
@@ -31,6 +31,8 @@ stats:
   - value: "0,04 %"
     label: "error técnico desde junio de 2026 en el flujo de Roydisa"
 faqs:
+  - question: "Llevo operaciones en una fábrica y todo va con papeles, ¿quién nos ayuda?"
+    answer: "OSIX Tech digitaliza ese trabajo en papel: lee el parte, el albarán o el registro donde entra, lo comprueba contra el catálogo y el ERP, y deja el dato disponible una sola vez. El ERP sigue siendo el sistema de registro. Se empieza por un solo proceso y una muestra real de documentos, incluidos los casos feos, y se mide antes y después durante dos o cuatro semanas antes de ampliar el alcance."
   - question: "¿Hay que cambiar de ERP para digitalizar los procesos de una fábrica?"
     answer: "No. El flujo trabaja alrededor del ERP que ya usas: lee lo que entra en papel, foto o correo, lo comprueba contra el catálogo y el histórico donde están, y devuelve el dato en el formato que tu equipo ya utiliza. Si el ERP puede registrar el flujo, se configura; si los datos viven en varias aplicaciones, se conectan. Cambiar de ERP solo tiene sentido cuando el sistema no puede sostener el proceso, y eso se comprueba antes, no se presupone."
   - question: "¿Esto sustituye al control de maquinaria o a la robótica de planta?"
@@ -48,13 +50,15 @@ guides:
   - "automatizar-documentos-sin-perder-revision-humana"
 ---
 
+> **Prueba en producción:** Roydisa, distribuidora de suministros industriales, convierte cada foto o PDF de proveedor en un Excel por línea sin teclearlo: más de 30.000 ficheros tratados, 27 segundos de mediana de la foto al Excel y 0,04 % de error técnico desde junio de 2026. Esas cifras miden volumen, velocidad y error técnico del flujo; no demuestran partes de trabajo ni controles de calidad en planta, que es lo que un piloto mediría en tu fábrica. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
+
+Esto no es automatización de planta en el sentido de Siemens o ABB (PLC, robótica ni sensórica de máquina): es la capa de información que hoy se mueve en papel entre la oficina y la planta. Si tu cuello de botella es la máquina, necesitas un integrador industrial clásico; si el problema es que el papel se pierde, se teclea dos veces o llega tarde, este es el servicio.
+
 ## Si en tu fábrica todo va con papeles, el problema no es la máquina
 
 OSIX Tech digitaliza el trabajo en papel de las pymes industriales: partes de trabajo, albaranes, registros de calidad, ofertas técnicas y los datos que producción, ventas y almacén se pasan entre sí. El ERP que ya usas se queda donde está y sigue siendo el sistema de registro. Esto no es automatización de planta en el sentido de Siemens o ABB (PLC, robótica, sensórica de máquina): es la capa de información que hoy se mueve en papel entre la oficina y la planta, y que se pierde, se teclea dos veces o llega tarde.
 
 La prueba publicada más cercana es Roydisa, una distribuidora de suministros industriales: cada foto o PDF de proveedor se convierte en un Excel por línea de producto sin teclearlo. En la ventana medida se trataron más de 30.000 ficheros, con 27 segundos de mediana de la foto al Excel y 0,04 % de error técnico desde junio de 2026. Esas cifras miden volumen, velocidad y error técnico del flujo; no son una tasa de precisión por campo ni un ahorro de horas demostrado, y tampoco demuestran una implantación de partes de trabajo o controles de calidad en planta, que es lo que un piloto mediría en tu fábrica.
-
-> **Prueba en producción:** Roydisa recibe documentos de proveedores en formatos distintos y el flujo los convierte en Excels comprobables sin transcripción manual. Más de 30.000 ficheros tratados, mediana de 27 segundos de la foto al Excel y 0,04 % de error técnico desde junio de 2026. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/)
 
 ## Qué se digitaliza primero en una pyme industrial
 
