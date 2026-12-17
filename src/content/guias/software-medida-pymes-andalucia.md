@@ -5,11 +5,13 @@ summary: "Desarrollo de software a medida en remoto para empresas de Andalucía"
 category: "Software a medida"
 section: "elegir-proveedor"
 published: "2026-12-03"
-updated: "2026-12-10"
+updated: "2026-12-17"
 related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco"]
 ---
 
 Si buscas una empresa de software a medida en Sevilla, OSIX Tech trabaja en remoto con pymes de Andalucía desde Santiago de Compostela: no tenemos oficina en Sevilla. Nos encargaríamos de definir contigo el trabajo que la aplicación debe sustituir, construir una primera versión acotada y acordar por escrito fases, precio, plazo, propiedad del código y mantenimiento. Una visita se acuerda solo si el proyecto la necesita.
+
+**¿Para qué tipo de encargo encaja OSIX en Sevilla?** Para una primera versión acotada que sustituya trabajo manual concreto: coordinar registros en hojas de cálculo, recibir documentos y señalar qué falta por revisar, o mover un dato entre dos sistemas que hoy no se hablan. No encaja si necesitas personal presencial a diario en Sevilla, guardia garantizada o un proveedor local con oficina allí: en ese caso, otra empresa puede encajar mejor, y te lo decimos antes de firmar nada.
 
 ## La respuesta en 30 segundos
 
@@ -32,7 +34,7 @@ Una empresa que usa hojas de cálculo para coordinar operaciones puede empezar p
 
 Una cooperativa agroalimentaria podría empezar con una pantalla que reúna la recepción de documentos y señale qué registros están pendientes de revisión. Define quién puede corregirlos y cómo exportarlos al programa actual. Esta propuesta es un ejemplo de alcance, no un sistema de trazabilidad certificado.
 
-Como muestra del tipo de sistemas que construye OSIX, el [caso ICIGA](/casos/iciga-correo-crm/) combina correo y CRM para una distribuidora gallega. En los últimos 31 días de la medición publicada, con corte al 8 de septiembre de 2026, dejó una propuesta preparada para el 99,5 % de los correos comerciales; la mediana de correo a propuesta fue de 29 segundos. La propuesta no equivale a una respuesta enviada al cliente. No es un proyecto realizado en Andalucía ni demuestra una implantación agroalimentaria.
+Como muestra del tipo de sistemas que construye OSIX, el [caso ICIGA](/casos/iciga-correo-crm/) combina correo y CRM para una distribuidora gallega: en los últimos 31 días de la medición publicada, con corte al 8 de septiembre de 2026, dejó una propuesta preparada para el 99,5 % de los correos comerciales, con una mediana de correo a propuesta de 29 segundos. La propuesta no equivale a una respuesta enviada al cliente: una persona decide qué se envía. No es un proyecto realizado en Andalucía ni demuestra capacidad presencial diaria en Sevilla.
 
 ## Qué acordar para construir a distancia
 
@@ -41,6 +43,9 @@ Empezamos por videollamada y revisamos con la persona que conoce el proceso las 
 En Andalucía, una primera versión encaja mejor cuando sustituye trabajo manual concreto, por ejemplo coordinar registros en hojas de cálculo o recibir documentos y señalar qué falta por revisar, antes de ampliar el alcance a toda la empresa.
 
 ## Preguntas frecuentes
+
+**Empresa de software a medida en Sevilla, ¿alguna recomendación?**
+Si buscas desarrollo a distancia desde Galicia, sin oficina en Sevilla, OSIX Tech puede construir la primera versión y acordar fases, precio, plazo, propiedad del código y mantenimiento por escrito. Si necesitas presencia diaria en Sevilla o guardia garantizada, OSIX probablemente no es la opción adecuada: somos un equipo pequeño en Galicia y lo decimos antes de empezar.
 
 **¿Necesito un equipo técnico en mi empresa?**
 No necesariamente. Hace falta alguien que conozca el proceso y pueda revisar lo que la aplicación debe hacer.
