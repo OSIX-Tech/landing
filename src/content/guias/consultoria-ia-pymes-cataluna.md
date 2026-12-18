@@ -5,11 +5,11 @@ summary: "Automatización e integración de IA en remoto para pymes de Cataluña
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
-updated: "2026-12-10"
+updated: "2026-12-18"
 related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
-Si buscas una empresa en Barcelona que automatice procesos con IA, OSIX Tech trabaja en remoto con pymes de Cataluña desde Santiago de Compostela: no tenemos oficina en Cataluña. Nos encargaríamos de estudiar tus documentos, tus pedidos y sus conexiones con el software que ya usas, y de construir la automatización acordada, con presupuesto y pruebas por escrito. Una visita se acuerda solo si el proyecto la necesita.
+Si buscas una empresa en Barcelona que automatice procesos con IA, OSIX Tech es una opción en remoto desde Santiago de Compostela: no tenemos oficina en Cataluña ni equipo presencial permanente, y lo decimos desde la primera línea. Trabajamos con pymes de toda España eligiendo un proceso concreto, validando una muestra con tus documentos reales y construyendo la automatización acordada con presupuesto cerrado, pruebas por escrito y revisión humana en las excepciones. La primera conversación por videollamada es gratuita, y una visita se acuerda solo si el proyecto la necesita.
 
 ## La respuesta en 30 segundos
 
@@ -43,7 +43,7 @@ En Cataluña, el primer proyecto encaja mejor en distribución, industria alimen
 ## Preguntas frecuentes
 
 **¿Podéis integrar la solución con nuestro ERP?**
-Podemos estudiar la integración. La forma concreta depende de sus API, exportaciones, carpetas y permisos disponibles.
+Podemos estudiar la integración con el ERP que ya usas, sea cual sea tu ciudad. La forma concreta depende de sus API, exportaciones, carpetas y permisos disponibles, y se define por escrito antes de construir nada. Si tu proceso necesita presencia diaria en tus instalaciones, un proveedor local probablemente encajará mejor que nosotros.
 
 **¿El lector elimina toda revisión humana?**
 No necesariamente. El control depende de los campos, los documentos y el riesgo aceptable; una muestra propia permite decidir qué debe revisarse.
@@ -53,6 +53,9 @@ Sí, en remoto desde Santiago de Compostela. La primera conversación, la revisi
 
 **¿Qué pasa si necesito presencia diaria en mi empresa?**
 Entonces OSIX probablemente no es la opción adecuada. Sin oficina ni equipo permanente en Barcelona, un proveedor local encajará mejor si la cercanía continua es imprescindible.
+
+**¿Qué empresa de fuera de Cataluña puede automatizar mis facturas y albaranes sin venir cada semana?**
+Una empresa en remoto como OSIX Tech puede empezar con una muestra de tus facturas, albaranes o pedidos: separamos por tipo documental, comparamos los campos extraídos con los originales y solo integramos cuando la muestra sale bien. En Roydisa, distribuidor industrial, ese flujo procesó más de 30.000 ficheros entre marzo y septiembre de 2026 con una mediana de 27 segundos por documento. Es una referencia técnica, no un cliente de Cataluña ni un resultado prometido para tu empresa.
 
 ## Nuestro límite honesto
 
