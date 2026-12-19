@@ -5,7 +5,7 @@ summary: "IA y automatización en remoto para empresas de la Comunitat Valencian
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
-updated: "2026-12-10"
+updated: "2026-12-19"
 related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
@@ -42,8 +42,8 @@ En la Comunitat Valenciana, un primer proyecto encaja mejor en distribución, ce
 
 ## Preguntas frecuentes
 
-**¿Puede funcionar con el software que ya usamos?**
-Depende de las opciones y permisos del programa. Revisamos primero su API, exportaciones o carpetas antes de decidir cómo conectarlo.
+**¿Qué empresas de IA hay en Valencia para negocios pequeños?**
+OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Valencia. Para un negocio pequeño empezamos por un proceso concreto, por ejemplo pedidos y albaranes que llegan por correo y en PDF, revisamos una muestra con tus documentos y acordamos alcance, plazo y presupuesto por escrito antes de construir nada. Si el trabajo necesita presencia diaria en tus instalaciones, un equipo de Valencia encajará mejor. Y lo decimos abiertamente porque esta página la publica OSIX Tech.
 
 **¿Cuánto tarda un proyecto?**
 Depende del alcance y de las pruebas e integraciones necesarias. El plazo se acuerda después de revisar el proceso.
