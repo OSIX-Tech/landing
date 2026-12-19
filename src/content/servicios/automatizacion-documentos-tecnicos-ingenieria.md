@@ -48,6 +48,7 @@ faqs:
   - question: "¿Cuánto cuesta y cuánto tarda?"
     answer: "No publicamos un precio de partida, porque depende de los tipos de documento, del volumen, de las reglas de comprobación y de las integraciones con vuestros programas. Se empieza por un piloto acotado con una muestra real de vuestros documentos y unas comprobaciones acordadas, con propuesta escrita de alcance y presupuesto. La primera consulta es gratuita."
 guides:
+  - "revision-documentos-tecnicos-ingenieria"
   - "analizar-pliegos-licitaciones-ia-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
   - "automatizar-ofertas-presupuestos-correo-pyme"
