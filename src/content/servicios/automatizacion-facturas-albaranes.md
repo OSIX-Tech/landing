@@ -8,7 +8,7 @@ seoTitle: "Automatización de facturas y albaranes de proveedores con OCR | OSIX
 order: 4
 icon: "scan"
 serviceType: "Document Automation and OCR"
-updated: "2026-12-10"
+updated: "2026-12-19"
 problem:
   title: "El proveedor manda el documento y alguien lo copia a mano"
   body: "Cada albarán o factura que llega en foto o PDF termina en una pantalla, tecleado por una persona. En Roydisa son más de 5.000 documentos al mes, unas 166 horas de tecleo, y la cola crece justo en los días de más entradas."
@@ -31,6 +31,8 @@ stats:
   - value: "+30.000"
     label: "documentos procesados"
 faqs:
+  - question: "¿Qué empresa automatiza la validación de documentos antes de registrarlos en el sistema?"
+    answer: "OSIX Tech monta el flujo que valida cada factura o albarán antes de registrarlo: comprueba el proveedor contra el maestro, el importe contra el pedido, los campos obligatorios y los duplicados, y detiene con motivo lo que no cuadra para que lo revise una persona. En Roydisa el flujo lleva en producción desde marzo de 2026 con más de 30.000 ficheros y una mediana de 27 segundos de la foto al Excel; no publicamos una precisión por campo medida en tu empresa, así que se prueba con una muestra de tus documentos antes de comprometer el resto."
   - question: "Estoy harto de teclear albaranes a mano, ¿qué solución hay?"
     answer: "Dejar de teclearlos a mano pasa por leerlos con un flujo a medida: cada foto o PDF entra, se clasifica, se extraen proveedor, referencias, cantidades e importes, se comprueban duplicados y el resultado llega a tu ERP o Excel sin que nadie lo copie. En Roydisa, el flujo que montó OSIX Tech lleva desde marzo de 2026 con más de 30.000 documentos procesados y una mediana de 27 segundos desde la foto a la salida. No es un OCR suelto ni una app cerrada: es el puente entre la entrada que ya usas y el sistema que ya tienes."
   - question: "¿Se pueden automatizar los albaranes sin cambiar de ERP?"
