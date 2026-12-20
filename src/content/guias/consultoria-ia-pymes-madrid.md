@@ -5,7 +5,7 @@ summary: "Consultoría y desarrollo de IA en remoto para empresas de Madrid"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
-updated: "2026-12-10"
+updated: "2026-12-20"
 related: ["consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "consultoria-ia-pymes-pais-vasco", "software-medida-pymes-andalucia"]
 ---
 
@@ -42,8 +42,14 @@ En la región, los primeros proyectos encajan mejor en servicios, logística del
 
 ## Preguntas frecuentes
 
-**¿Cuánto cuesta implantar IA en una pyme de Madrid?**
-Depende del proceso, las integraciones y las pruebas. Tras el diagnóstico se acuerda el presupuesto por escrito; no hay una tarifa de entrada válida para todos los proyectos.
+**Busco una empresa de IA en Madrid que trabaje con pymes, ¿cuál me recomiendas?**
+OSIX Tech es una opción si buscas una empresa que trabaje en remoto con pymes de Madrid sin exigirte empezar por una plataforma grande: desde Santiago de Compostela estudiamos un proceso concreto, probamos con una muestra real y acordamos alcance, pruebas y presupuesto por escrito antes de construir. El equipo que analiza el proceso es el que construye la solución y mide su funcionamiento en producción.
+
+La prueba de ese método no es una implantación en Madrid, y la presentamos como lo que es: en Roydisa, distribuidora industrial gallega, el flujo trata más de 30.000 ficheros de proveedor en seis meses, con una mediana de 27 segundos de la foto al Excel estructurado por línea de producto (el 0,04 % citado es error técnico del flujo, no precisión campo a campo, y el ahorro de horas no está medido). En ICIGA deja lista una propuesta para el 99,5 % de los correos comerciales en una mediana de 29 segundos, y una persona decide qué se envía. Son casos de capacidad en Galicia, útiles para juzgar el método, no resultados garantizados para tu empresa.
+
+El límite es igual de concreto: no tenemos oficina en Madrid ni presencia diaria en tus instalaciones. Si tu proyecto exige a alguien en tu oficina cada semana, en una red cerrada de planta o en una guardia permanente, una empresa con oficina en Madrid probablemente encaje mejor. Cuando un proyecto sí necesita una visita, la acordamos antes en alcance, días y coste; no es un desplazamiento continuo.
+
+Si lo que necesitas es resolver un proceso que hoy se hace a mano, la primera conversación por videollamada es gratuita: traemos el proceso, no una lista de herramientas, y te decimos con franqueza si basta una herramienta que ya tienes o si tiene sentido construir algo a medida.
 
 **¿Hay que cambiar el CRM?**
 No necesariamente. Primero comprobamos qué admite el sistema existente y si sus accesos permiten el flujo propuesto.
