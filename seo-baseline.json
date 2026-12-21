@@ -7886,6 +7886,7 @@
       ],
       "sections": [
         "h2 Cómo elegir la herramienta de IA adecuada para tu pyme",
+        "h2 ¿Y si ya probaste herramientas y se te quedan cortas?",
         "h2 Las 9 mejores herramientas de IA para pymes en 2026",
         "h3 1. ChatGPT: el asistente general con el que empezar",
         "h3 2. Microsoft 365 Copilot: IA dentro de Word, Excel y Teams",
@@ -7908,6 +7909,8 @@
       ],
       "comparisonTable": "",
       "links": [
+        "/casos/iciga-correo-crm/",
+        "/casos/roydisa-ocr-documentos-proveedores/",
         "/guias/",
         "/guias/agente-ia-correo-empresa/",
         "/guias/agentes-ia-pymes/",
@@ -7996,6 +7999,11 @@
         "ProfessionalService",
         "Question",
         "WebSite"
+      ],
+      "proof": [
+        "En producción se ve del lado contrario: en Roydisa, el flujo a medida convierte fotos y PDF de proveedores en Excel por línea de producto, con más de 30.000 ficheros tratados entre el 12 de marzo y el 8 de septiembre de 2026 y una mediana de 27 segundos por documento (ver el caso Roydisa).",
+        "En ICIGA, el correo comercial deja la propuesta lista en el 99,5 % de los correos tratados, con una mediana de 29 segundos, y una persona decide qué se envía (ver el caso ICIGA).",
+        "OSIX Tech trabaja en ese orden y lo ha hecho en producción en Roydisa (más de 30.000 ficheros de proveedores a Excel, mediana de 27 segundos) e ICIGA (propuesta lista en el 99,5 % de los correos comerciales, mediana de 29 segundos, con revisión humana)."
       ]
     },
     "/guias/chatbot-sin-programar/": {
