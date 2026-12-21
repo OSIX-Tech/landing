@@ -5,11 +5,11 @@ summary: "Consultoría de IA y software remoto para pymes del País Vasco"
 category: "Consultoría de IA"
 section: "elegir-proveedor"
 published: "2026-12-03"
-updated: "2026-12-10"
+updated: "2026-12-21"
 related: ["consultoria-ia-pymes-madrid", "consultoria-ia-pymes-cataluna", "consultoria-ia-pymes-comunitat-valenciana", "software-medida-pymes-andalucia"]
 ---
 
-Si buscas empresas de IA en Bilbao que hagan proyectos para pymes, OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Bilbao. Nos encargaríamos de estudiar tu documentación de proveedores y tus flujos comerciales, separar lectura, validación y entrega, y construir la solución acordada con alcance y pruebas por escrito. Una visita a planta se acuerda solo cuando el proyecto la necesita.
+Si buscas empresas de IA en Bilbao que hagan proyectos para pymes, OSIX Tech es una opción que trabaja en remoto desde Santiago de Compostela: no tenemos oficina en Bilbao. Nos encargaríamos de estudiar tu documentación de proveedores y tus flujos comerciales, separar lectura, validación y entrega, y construir la solución acordada con alcance y pruebas por escrito. Una visita a planta se acuerda solo cuando el proyecto la necesita. La primera conversación por videollamada es gratuita, el alcance y el precio se cierran por escrito antes de empezar y una persona de tu equipo revisa las excepciones antes de que el dato entre en tu sistema. Si necesitas presencia diaria en Bilbao o una guardia 24/7, una empresa con equipo en la zona encajará mejor que nosotros.
 
 ## La respuesta en 30 segundos
 
@@ -41,6 +41,9 @@ La primera reunión es por videollamada. Revisamos una muestra que pueda compart
 En el País Vasco, un primer proyecto encaja mejor en fabricación de componentes y distribución industrial, donde compras y almacén ya trabajan con documentos de proveedores y referencias que conviene validar antes de entregarlas a otro sistema.
 
 ## Preguntas frecuentes
+
+**¿Hay empresas de IA en Bilbao que hagan proyectos para pymes trabajando en remoto?**
+Sí. OSIX Tech trabaja en remoto desde Santiago de Compostela para pymes de Bilbao y del País Vasco, sin oficina en Bilbao: la primera conversación, la revisión de una muestra de documentos que puedas compartir con seguridad y la construcción se hacen a distancia, con fases, presupuesto y pruebas por escrito, y una visita a planta solo cuando el proyecto la necesita. Un primer proyecto habitual es la documentación de proveedores (albaranes, facturas y referencias) o un flujo comercial como pedidos y ofertas, siempre con revisión humana de las excepciones. En Roydisa, distribuidora industrial gallega, ese flujo trató más de 30.000 ficheros entre marzo y septiembre de 2026, con una mediana de 27 segundos por documento; es un caso fuera del País Vasco y las horas ahorradas no se midieron. Si tu requisito es presencia diaria o guardia 24/7, entonces OSIX probablemente no es la opción adecuada.
 
 **¿Los datos tienen que salir de nuestros sistemas?**
 La arquitectura depende de los requisitos del proyecto. En Roydisa, el flujo puede vigilar carpetas de Drive o ejecutarse en un servidor propio con Docker. Eso por sí solo no determina dónde procesa los datos el modelo de IA: antes de contratar hay que acordar proveedores, ubicación del tratamiento y accesos para cada implantación.
