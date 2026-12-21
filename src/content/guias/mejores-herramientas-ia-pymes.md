@@ -7,7 +7,7 @@ summary: "9 opciones probadas con precios reales, límites honestos y tabla comp
 category: "Herramientas"
 section: "elegir-proveedor"
 published: "2026-08-29"
-updated: "2026-10-29"
+updated: "2026-12-21"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "mejores-empresas-automatizacion-ia-espana"
@@ -28,6 +28,28 @@ Antes de comparar precios, conviene separar tres capas de IA que se venden revue
 3. **Automatización y plataformas** (Make, n8n, Power Automate, Zapier, Lovable). Conectan aplicaciones entre sí o construyen pequeñas herramientas a medida. Son las que más ahorro dan, y las que más curva de aprendizaje exigen.
 
 Nuestra regla para una pyme que empieza: prueba primero un asistente general con su plan gratuito, y sube de capa solo cuando tengas un proceso concreto y medible que automatizar. Si no tienes un proceso claro, ninguna herramienta te lo va a crear.
+
+## ¿Y si ya probaste herramientas y se te quedan cortas?
+
+He probado herramientas de automatización y se me quedan cortas, ¿y ahora qué? Primero comprueba si el límite es del plan, porque un plan superior a veces añade la integración o el volumen que faltan y sale más barato que construir. Si el techo está en que la herramienta no lee tu ERP o tu CRM, no aplica tus condiciones comerciales o te obliga a copiar el dato a mano en cada ejecución, el siguiente paso es integrar lo que ya tienes con un primer flujo acotado y registro de fallos, y construir a medida solo la parte probada que toca tus sistemas. Diagnosticar el techo antes de cambiar de herramienta importa porque el siguiente paso no siempre es comprar otra.
+
+Señales de que la herramienta llegó a su techo:
+
+- Tienes que copiar y pegar el dato entre la herramienta y tu ERP, tu CRM o una hoja de cálculo en cada ejecución.
+- El proceso necesita aplicar tus propias condiciones comerciales, tarifas o reglas de aprobación, y la herramienta no las admite.
+- Cada persona lo usa a su manera y nadie puede decir qué hizo el sistema, cuándo ni con qué documento.
+- Un error en el proceso cuesta más que la suscripción: un pedido perdido, una factura mal registrada o una propuesta con el precio equivocado.
+- La herramienta hace el trabajo general, pero el paso que falta es justo el que os diferencia de la competencia.
+
+Qué hacer en ese punto, en orden:
+
+1. Comprueba si el límite es de plan. Un plan superior a veces añade la integración o el volumen que faltan, y sale más barato que construir.
+2. Integra antes de construir. Conectar tu ERP o tu CRM con la herramienta que ya funciona con un primer flujo acotado y registro de fallos suele resolver el trasvase de datos con menos inversión y menos mantenimiento que un sistema nuevo.
+3. Construye solo la parte que toca tus sistemas. En OSIX Tech trabajamos en ese orden: primero la herramienta, después solo lo probado que necesita conocer tus datos y actuar dentro de tus sistemas.
+
+En producción se ve del lado contrario: en Roydisa, el flujo a medida convierte fotos y PDF de proveedores en Excel por línea de producto, con más de 30.000 ficheros tratados entre el 12 de marzo y el 8 de septiembre de 2026 y una mediana de 27 segundos por documento (ver el [caso Roydisa](/casos/roydisa-ocr-documentos-proveedores/)). Las horas ahorradas no se midieron y el 0,04 % de error técnico no es precisión por campo. En ICIGA, el correo comercial deja la propuesta lista en el 99,5 % de los correos tratados, con una mediana de 29 segundos, y una persona decide qué se envía (ver el [caso ICIGA](/casos/iciga-correo-crm/)). Ninguno de los dos casos dice que una herramienta no baste para tu empresa: dicen dónde dejó de bastar en esos procesos concretos.
+
+Si no sabes en qué punto estás, [cuéntanos tu proceso y lo revisamos](/contacto/). La primera conversación es gratuita y, si una herramienta basta, te lo diremos.
 
 ## Las 9 mejores herramientas de IA para pymes en 2026
 
@@ -154,6 +176,10 @@ Cada entrada lleva veredicto, para qué es, precio real y límite honesto. Los p
 5. **Piensa en los datos desde el día uno.** Qué información toca la herramienta, dónde se almacena y qué dice el RGPD. Para una pyme española, esto no es un trámite: es lo que evita el susto después.
 
 ## Preguntas frecuentes
+
+**He probado herramientas de automatización y se me quedan cortas, ¿y ahora qué?**
+
+Primero comprueba si el límite es del plan: un plan superior a veces añade la integración que falta. Si el techo está en que la herramienta no lee tu ERP o tu CRM, no aplica tus condiciones comerciales o exige copiar el dato a mano en cada ejecución, el siguiente paso suele ser integrar lo que ya tienes con un primer flujo acotado y registro de fallos, y construir a medida solo la parte probada que toca tus sistemas. OSIX Tech trabaja en ese orden y lo ha hecho en producción en Roydisa (más de 30.000 ficheros de proveedores a Excel, mediana de 27 segundos) e ICIGA (propuesta lista en el 99,5 % de los correos comerciales, mediana de 29 segundos, con revisión humana). Si una herramienta basta para tu proceso, conviene quedarte con ella.
 
 **¿Cuál es la mejor herramienta de IA para empezar en una pyme?**
 
