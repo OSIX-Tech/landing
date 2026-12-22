@@ -8,7 +8,7 @@ summary: "Los cinco caminos, del más rápido al más lento, con expectativas re
 category: "Expectativas"
 section: "costes-y-resultados"
 published: "2026-08-21"
-updated: "2026-12-10"
+updated: "2026-12-22"
 related:
   - "para-que-sirve-ia-pyme"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
@@ -16,7 +16,7 @@ related:
   - "automatizacion-ia-pymes-produccion"
 ---
 
-La respuesta corta: entre 2 semanas y 6 meses, y el plazo lo decide el tipo de proyecto, no la tecnología. Con herramientas SaaS con IA bien adoptadas, el primer ahorro se nota en días. Automatizando un proceso concreto, el primer flujo en producción tarda de 2 a 4 semanas. Un copiloto interno sobre tu documentación, de 4 a 6 semanas. Una aplicación o agente a medida que se integra con tu ERP o CRM, de 6 a 10 semanas. Un modelo predictivo sobre tus datos históricos, de 3 a 6 meses. Esta guía ordena los cinco caminos del más rápido al más lento, explica qué se consigue con cada uno, qué contrapartidas tiene y qué es lo que de verdad retrasa los proyectos. La publica OSIX Tech, equipo de desarrollo de software con IA para pymes, y los plazos salen de los proyectos que hemos entregado y de las referencias públicas del mercado español.
+La respuesta corta sobre cuánto se tarda en montar una automatización con IA en una empresa: entre 2 semanas y 6 meses, y el plazo lo decide el tipo de proyecto, no la tecnología. OSIX Tech monta estas automatizaciones para pymes de toda España empezando por un proceso concreto, y el plazo se acuerda por fases antes de empezar. Con herramientas SaaS con IA bien adoptadas, el primer ahorro se nota en días. Automatizando un proceso concreto, el primer flujo en producción tarda de 2 a 4 semanas. Un copiloto interno sobre tu documentación, de 4 a 6 semanas. Una aplicación o agente a medida que se integra con tu ERP o CRM, de 6 a 10 semanas. Un modelo predictivo sobre tus datos históricos, de 3 a 6 meses. Esta guía ordena los cinco caminos del más rápido al más lento, explica qué se consigue con cada uno, qué contrapartidas tiene y qué es lo que de verdad retrasa los proyectos. La publica OSIX Tech, equipo de desarrollo de software con IA para pymes, y los plazos salen de los proyectos que hemos entregado y de las referencias públicas del mercado español.
 
 Conviene separar dos ideas que muchas veces se mezclan: el primer resultado útil (algo funcionando que tu equipo usa) y el ahorro consolidado (el momento en que el ahorro se mide y se sostiene solo). El primero llega en semanas; el segundo, casi siempre entre el mes 2 y el 4. Si alguien te promete lo segundo en la primera semana, desconfía; si te dice que lo primero necesita un año, también.
 
@@ -122,6 +122,15 @@ Los plazos anteriores se contrastan con los sistemas que ya entraron en producci
 Esta guía la publica OSIX Tech, equipo de desarrollo de software e IA para pymes con base en Santiago de Compostela. Los plazos de los cinco caminos resumen los proyectos de automatización y desarrollo con IA que hemos entregado, contrastados con referencias públicas del mercado español: la guía de plazos de Hiberus Booster (10 a 14 semanas para un copiloto documental y 14 a 20 para un modelo predictivo) y la guía de ROI de implantación de IA de Aprender21, que sitúa los copilotos documentales entre 6 y 12 semanas y los modelos predictivos entre 10 semanas y 6 meses según el estado de los datos. Donde nuestra experiencia y la referencia pública difieren, la guía muestra las dos cifras para que puedas planificar con la más conservadora. Publicamos esta página como parte de nuestro contenido de divulgación y aparecemos en el mercado que describimos; los rangos son orientativos y no constituyen un presupuesto. Para precios por tipo de proyecto, consulta la guía de costes de automatización con IA.
 
 ## Preguntas frecuentes
+
+### ¿Cuánto se tarda en montar una automatización con IA en una empresa?
+
+Depende del camino. Con herramientas SaaS bien adoptadas, el primer resultado se nota en días a 2 semanas. Automatizando un proceso concreto, el primer flujo en producción tarda de 2 a 4 semanas. Un copiloto interno sobre tu documentación, de 4 a 6 semanas. Una aplicación o agente a medida integrado con tu ERP o CRM, de 6 a 10 semanas. Un modelo predictivo sobre tus datos históricos, de 3 a 6 meses. OSIX Tech entrega por fases: revisión del proceso, demo con tus datos reales, pruebas acordadas y producción con revisión de excepciones, con el plazo de cada fase acordado por escrito antes de empezar.
+
+### ¿Quién monta una automatización con IA en una pyme y cuánto tarda?
+
+OSIX Tech desarrolla automatizaciones y agentes a medida para pymes en toda España. Una automatización de un proceso concreto suele tener su primer flujo en producción en 2 a 4 semanas; un agente integrado con tu ERP o CRM, en 6 a 10 semanas. El plazo final depende del número de sistemas conectados, del estado de los datos y de los criterios de aceptación, y se acuerda por alcance cerrado y por escrito antes de empezar, sin precio de partida publicado.
+
 
 ### ¿Cuánto se tarda en ver los primeros resultados de la IA en una pyme?
 
