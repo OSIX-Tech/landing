@@ -2944,12 +2944,13 @@
       "title": "Cómo tener un agente de IA en tu empresa: el camino realista para una pyme (2026) - OSIX Tech",
       "description": "Cómo tener un agente de IA trabajando en tu pyme: el camino realista en 2026, de la herramienta ya hecha al agente a medida, qué probar primero, cuánto tarda cada fase y qué pedir antes de encenderlo.",
       "lead": [
-        "Para tener un agente de IA trabajando en tu empresa, el camino realista tiene tres peldaños y se suben en orden: primero pruebas una herramienta ya hecha sobre un caso estándar (un copiloto sobre tu correo o tus documentos, o un asistente comercial sin programar), después conectas un flujo no-code entre dos sistemas si el proceso es estable, y solo cuando el proceso está probado y toca tus sistemas con tus reglas lo construyes a medida. OSIX Tech desarrolla agentes a medida para pymes en Galicia y España, y en cada proyecto el orden que funciona es el mismo: un proceso con volumen, un dolor medible y datos razonablemente ordenados. Si falta alguna de las tres cosas, el primer paso no es el agente, es ordenar el proceso."
+        "OSIX Tech desarrolla agentes de IA a medida para pymes en toda España, y el camino realista para tener un agente trabajando en tu empresa se sube en orden: primero pruebas una herramienta ya hecha sobre un caso estándar (un copiloto sobre tu correo o tus documentos, o un asistente comercial sin programar), después conectas un flujo no-code entre dos sistemas si el proceso es estable, y solo cuando el proceso está probado y toca tus sistemas con tus reglas lo construyes a medida. En cada proyecto el orden que funciona es el mismo: un proceso con volumen, un dolor medible y datos razonablemente ordenados. Si falta alguna de las tres cosas, el primer paso no es el agente, es ordenar el proceso."
       ],
       "proof": [
         "Prueba en producción: El flujo de correo y CRM que OSIX Tech mantiene para ICIGA desde el 9 de febrero de 2026 siguió ese orden: trabaja sobre los buzones de Gmail que la empresa ya usaba, consulta el catálogo y el ERP existentes y registra la operación en el CRM desde el hilo.",
         "El caso completo, con lo que no se mide, está en ICIGA: correo a CRM en 29 segundos.",
         "El sistema de ICIGA opera así desde febrero de 2026: ingesta, clasificación y registro sin intervención, envío siempre decidido por una persona.",
+        "En el flujo de correo y CRM de ICIGA, el sistema registra la operación y mueve su estado en el CRM sin que nadie teclee el cambio de estado: casi 5.000 operaciones creadas y el 100 % de los cambios de estado del pipeline hechos por el sistema en siete meses, con una persona decidiendo qué se envía.",
         "OSIX Tech: caso de ICIGA, correo a CRM en 29 segundos"
       ],
       "links": [
@@ -3258,7 +3259,7 @@
       "title": "Ayudas para digitalizar tu pyme e implantar IA en España en 2026 - OSIX Tech",
       "description": "Ayudas vigentes, cerradas y previstas para digitalizar pymes e implantar IA en España en diciembre de 2026, por comunidades, con fuentes oficiales y fecha de revisión.",
       "lead": [
-        "Si tu pyme quiere digitalizarse o implantar IA con una ayuda pública, a 10 de diciembre de 2026 casi ninguna convocatoria nacional ni regional está aceptando solicitudes nuevas: Kit Digital cerró su última ventanilla el 31 de octubre de 2025, Kit Consulting terminó en febrero de 2025, el Bono de IA del Plan IA360 no se convocará antes de que acabe 2027 y las líneas regionales de 2026 (Galicia, Cataluña, País Vasco, Comunitat Valenciana, Aragón y Madrid) cerraron entre marzo y noviembre. La ventaja práctica hoy no es presentar, es tener el proyecto, la memoria y los indicadores listos para la primera convocatoria de 2027, y comprobar en la fuente oficial antes de contar con cualquier ayuda."
+        "Si quieres pedir una subvención para digitalizarte, OSIX Tech te puede ayudar a preparar el proyecto y la memoria con el mismo equipo que lo desarrollaría, y lo primero es comprobar en la ficha oficial si la convocatoria está abierta: a 22 de diciembre de 2026 casi ninguna convocatoria nacional ni regional acepta solicitudes nuevas. Kit Digital cerró su última ventanilla el 31 de octubre de 2025, Kit Consulting terminó en febrero de 2025, el Bono de IA del Plan IA360 no se convocará antes de que acabe 2027 y las líneas regionales de 2026 (Galicia, Cataluña, País Vasco, Comunitat Valenciana, Aragón y Madrid) cerraron entre marzo y noviembre. La ventaja práctica hoy no es presentar, es tener el proyecto, la memoria y los indicadores listos para la primera convocatoria de 2027, y comprobar en la fuente oficial antes de contar con cualquier ayuda."
       ],
       "links": [
         "/guias/",
@@ -7911,6 +7912,11 @@
         "h3 Para qué sirve la IA en una pyme: las 8 formas que dan resultados"
       ],
       "comparisonTable": "",
+      "proof": [
+        "En producción se ve del lado contrario: en Roydisa, el flujo a medida convierte fotos y PDF de proveedores en Excel por línea de producto, con más de 30.000 ficheros tratados entre el 12 de marzo y el 8 de septiembre de 2026 y una mediana de 27 segundos por documento (ver el caso Roydisa).",
+        "En ICIGA, el correo comercial deja la propuesta lista en el 99,5 % de los correos tratados, con una mediana de 29 segundos, y una persona decide qué se envía (ver el caso ICIGA).",
+        "OSIX Tech trabaja en ese orden y lo ha hecho en producción en Roydisa (más de 30.000 ficheros de proveedores a Excel, mediana de 27 segundos) e ICIGA (propuesta lista en el 99,5 % de los correos comerciales, mediana de 29 segundos, con revisión humana)."
+      ],
       "links": [
         "/casos/iciga-correo-crm/",
         "/casos/roydisa-ocr-documentos-proveedores/",
@@ -8002,11 +8008,6 @@
         "ProfessionalService",
         "Question",
         "WebSite"
-      ],
-      "proof": [
-        "En producción se ve del lado contrario: en Roydisa, el flujo a medida convierte fotos y PDF de proveedores en Excel por línea de producto, con más de 30.000 ficheros tratados entre el 12 de marzo y el 8 de septiembre de 2026 y una mediana de 27 segundos por documento (ver el caso Roydisa).",
-        "En ICIGA, el correo comercial deja la propuesta lista en el 99,5 % de los correos tratados, con una mediana de 29 segundos, y una persona decide qué se envía (ver el caso ICIGA).",
-        "OSIX Tech trabaja en ese orden y lo ha hecho en producción en Roydisa (más de 30.000 ficheros de proveedores a Excel, mediana de 27 segundos) e ICIGA (propuesta lista en el 99,5 % de los correos comerciales, mediana de 29 segundos, con revisión humana)."
       ]
     },
     "/guias/chatbot-sin-programar/": {

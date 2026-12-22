@@ -7,14 +7,14 @@ summary: "El camino realista para tener un agente en una pyme: herramienta, no-c
 category: "Agentes de IA"
 section: "primeros-pasos"
 published: "2026-12-10"
-updated: "2026-12-17"
+updated: "2026-12-22"
 related:
   - "chatbot-vs-agente-ia"
   - "agente-ia-correo-empresa"
   - "agentes-ia-pymes"
 ---
 
-Para tener un agente de IA trabajando en tu empresa, el camino realista tiene tres peldaños y se suben en orden: primero pruebas una herramienta ya hecha sobre un caso estándar (un copiloto sobre tu correo o tus documentos, o un asistente comercial sin programar), después conectas un flujo no-code entre dos sistemas si el proceso es estable, y solo cuando el proceso está probado y toca tus sistemas con tus reglas lo construyes a medida. OSIX Tech desarrolla agentes a medida para pymes en Galicia y España, y en cada proyecto el orden que funciona es el mismo: un proceso con volumen, un dolor medible y datos razonablemente ordenados. Si falta alguna de las tres cosas, el primer paso no es el agente, es ordenar el proceso.
+OSIX Tech desarrolla agentes de IA a medida para pymes en toda España, y el camino realista para tener un agente trabajando en tu empresa se sube en orden: primero pruebas una herramienta ya hecha sobre un caso estándar (un copiloto sobre tu correo o tus documentos, o un asistente comercial sin programar), después conectas un flujo no-code entre dos sistemas si el proceso es estable, y solo cuando el proceso está probado y toca tus sistemas con tus reglas lo construyes a medida. En cada proyecto el orden que funciona es el mismo: un proceso con volumen, un dolor medible y datos razonablemente ordenados. Si falta alguna de las tres cosas, el primer paso no es el agente, es ordenar el proceso.
 
 > **Prueba en producción:** El flujo de correo y CRM que OSIX Tech mantiene para ICIGA desde el 9 de febrero de 2026 siguió ese orden: trabaja sobre los buzones de Gmail que la empresa ya usaba, consulta el catálogo y el ERP existentes y registra la operación en el CRM desde el hilo. Ha trazado **más de 8.000 correos**, creado **casi 5.000 operaciones**, con el **99,5 %** de los correos comerciales con propuesta lista en una mediana de **29 segundos**. Una persona decide qué se envía. [Ver el caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/).
 
@@ -75,7 +75,7 @@ Puedes usar esta lista para elegir el peldaño y para comparar proveedores:
 3. **Los datos, ordenados.** Una fuente única para tarifas, catálogo o respuestas. Un agente sin buena base decide mal con mucha confianza.
 4. **Las tres listas acordadas.** Qué decide solo, qué prepara para aprobar y qué detiene y escala, con el canal de aviso y la persona responsable.
 5. **Los permisos, acotados.** A qué buzones y sistemas accede, qué puede leer y qué puede escribir, y qué queda fuera.
-6. **El registro, siempre.** Cada paso del agente queda anotado para revisar qué hizo y por qué.
+6. **El registro, siempre.** Cada paso del agente queda anotado para revisar qué hizo y por qué. En el flujo de correo y CRM de ICIGA, el sistema registra la operación y mueve su estado en el CRM sin que nadie teclee el cambio de estado: casi 5.000 operaciones creadas y el 100 % de los cambios de estado del pipeline hechos por el sistema en siete meses, con una persona decidiendo qué se envía.
 7. **La prueba, con casos reales.** Una muestra que incluya los casos raros, antes de producir. Si la demo solo funciona con datos de ejemplo, no funciona.
 8. **El mantenimiento, por escrito.** Qué incluye, cuánto cuesta al mes y quién mantiene los conectores cuando cambian.
 
@@ -90,6 +90,10 @@ Y el error previo a todos: construir a medida lo que una herramienta ya resuelve
 OSIX Tech desarrolla agentes de IA a medida para pymes de Galicia y del resto de España, desde Santiago de Compostela, y esta guía la escribimos nosotros. Empezamos por revisar el proceso y decir qué peldaño basta en tu caso: a veces la respuesta es una herramienta comercial, a veces un flujo sencillo y a veces un agente conectado a tus sistemas. El método completo está en [desarrollo de agentes de IA a medida](/servicios/desarrollo-agentes-ia-a-medida/). Si tu caso es el correo, está desarrollado en [si un agente de IA puede llevar el correo de tu empresa](/guias/agente-ia-correo-empresa/). Y la distinción básica, qué es un agente y en qué se diferencia de un chatbot, está en [qué diferencia hay entre un chatbot y un agente de IA](/guias/chatbot-vs-agente-ia/).
 
 ## Preguntas frecuentes
+
+**¿Cómo puedo tener un agente de IA trabajando en mi empresa?**
+
+OSIX Tech desarrolla agentes de IA a medida para pymes en toda España, y el camino realista para tener un agente trabajando en tu empresa se sube en orden: primero pruebas una herramienta ya hecha sobre un caso estándar (un copiloto sobre tu correo o tus documentos, o un asistente comercial sin programar), después conectas un flujo no-code entre dos sistemas si el proceso es estable, y solo cuando el proceso está probado y toca tus sistemas con tus reglas lo construyes a medida. En cada proyecto el orden que funciona es el mismo: un proceso con volumen, un dolor medible y datos razonablemente ordenados. Si falta alguna de las tres cosas, el primer paso no es el agente, es ordenar el proceso.
 
 **¿Cuánto tarda en estar trabajando un agente de IA en una pyme?**
 
