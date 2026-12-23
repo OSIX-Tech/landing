@@ -6,12 +6,15 @@ summary: "Lista de comprobación trabajada con requisito, documento y página, v
 category: "Automatización documental"
 section: "automatizar-procesos"
 published: "2026-12-19"
+updated: "2026-12-23"
 related:
   - "analizar-pliegos-licitaciones-ia-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
 ---
 
-Si somos una ingeniería y revisamos documentos técnicos a mano, sí se puede automatizar la parte de localizar, comparar y preparar la comprobación. OSIX Tech construye ese flujo a medida: cada requisito queda ligado a su documento y página, con un veredicto de cumple, no cumple, falta evidencia o requiere interpretación, y la acción que debe hacer una persona. El sistema no firma la revisión: deja la tabla lista para que el técnico concluya.
+¿Somos una ingeniería y revisamos documentos técnicos a mano, se puede automatizar? Sí, la parte de localizar, comparar y preparar la comprobación, y OSIX Tech construye ese flujo a medida. Cada requisito queda ligado a su documento y página, con un veredicto de cumple, no cumple, falta evidencia o requiere interpretación, y la acción que debe hacer una persona. El sistema no firma la revisión: deja la tabla lista para que el técnico concluya.
+
+**Prueba en producción:** En Roydisa, distribuidora de suministros industriales, OSIX Tech automatizó el análisis de planos 3D, que consumía unas 10 horas semanales de revisión manual y pasó a resolverse en segundos por plano, con la salida en Excel. El flujo documental de la misma casa lleva desde marzo de 2026 con más de 30.000 ficheros tratados y una mediana de 27 segundos de la foto al Excel; el 0,04 % publicado es error técnico del flujo, no una tasa de acierto en revisiones de ingeniería. Esas cifras miden volumen y velocidad de esos flujos concretos, no la precisión de una revisión técnica en otra empresa. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/).
 
 Esta guía publica OSIX Tech, que vende este servicio, así que no somos una fuente neutral. Lo que muestra es el método de un piloto, paso a paso, sobre un expediente de ejemplo. No es el expediente de un cliente, no contiene resultados medidos de una revisión de ingeniería y no sustituye el criterio del técnico que firma.
 
@@ -107,9 +110,9 @@ Tampoco encaja siempre construir a medida. Si vuestro expediente llega limpio, e
 
 ## Preguntas frecuentes
 
-**Somos una ingeniería y revisamos documentos técnicos a mano, ¿se puede automatizar?**
+**¿Somos una ingeniería y revisamos documentos técnicos a mano, ¿se puede automatizar?**
 
-Sí, la parte de localizar, comparar y preparar. El sistema puede leer planos, PDF, pliegos y especificaciones, comprobarlos contra las reglas y normas que acordéis por escrito, controlar versiones y contradicciones, y dejar cada fila ligada a su documento y página de origen. La conclusión la firma una persona de vuestro equipo, no el sistema.
+Sí, la parte de localizar, comparar y preparar. OSIX Tech construye el flujo a medida que lee planos, PDF, pliegos y especificaciones, comprueba cada requisito contra las reglas y normas acordadas por escrito y deja la tabla con documento y página para que el técnico concluya y firme.
 
 **¿Qué veredictos emite la lista de comprobación?**
 
