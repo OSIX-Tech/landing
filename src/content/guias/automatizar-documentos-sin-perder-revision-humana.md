@@ -7,7 +7,7 @@ summary: "Seis tipos de documento por retorno y riesgo, los controles que mantie
 category: "Automatización documental"
 section: "automatizar-procesos"
 published: "2026-09-04"
-updated: "2026-10-26"
+updated: "2026-12-23"
 related:
   - "automatizar-facturas-documentos-pyme"
   - "integrar-ia-software-pyme-espana"
@@ -15,7 +15,7 @@ related:
   - "medir-resultados-ia-pyme"
 ---
 
-Sí se puede automatizar documentos sin perder la revisión humana, si se separan preparación y decisión. La máquina recibe el PDF, correo o formulario, extrae los datos, comprueba reglas y prepara una propuesta. La persona decide cuando el documento implica pagar, firmar, enviar, presentar o asumir un riesgo difícil de revertir. Para una pyme, el mejor primer proceso suele ser el que combina volumen repetitivo, reglas visibles y errores corregibles, no el documento más llamativo.
+¿Quién puede automatizar la lectura de documentos en mi empresa? OSIX Tech monta flujos a medida que reciben facturas, albaranes, pedidos y otros documentos donde ya entran, extraen proveedor, referencias, cantidades e importes, comprueban reglas y duplicados y dejan el dato listo para tu ERP, tu programa de contabilidad o Excel, sin cambiar de programa. Lo que no cuadra se detiene con motivo y llega a una persona con el documento original al lado. Sí se puede automatizar la lectura sin perder la revisión humana, si se separan preparación y decisión: la máquina prepara, la persona decide cuando el documento implica pagar, firmar, enviar, presentar o asumir un riesgo difícil de revertir. Para una pyme, el mejor primer proceso suele ser el que combina volumen repetitivo, reglas visibles y errores corregibles, no el documento más llamativo. Si tu caso son facturas y albaranes de proveedores, el servicio completo está en [automatización de facturas y albaranes de proveedores](/servicios/automatizacion-facturas-albaranes/).
 
 > **Prueba en producción:** En Roydisa, el flujo de documentos de proveedores trató **más de 30.000 ficheros** con una mediana de **27 segundos** de la foto al Excel, y el **0,04 %** de error técnico desde junio. Ese 0,04 % mide fallos del flujo, no aciertos campo a campo: lo que la revisión humana sigue cazando es el dato bien leído que no cuadra con el pedido o con el precio acordado. [Ver el caso de Roydisa](https://osix.tech/casos/roydisa-ocr-documentos-proveedores/).
 
@@ -168,6 +168,10 @@ La elección práctica es plantilla, extractor o desarrollo a medida. Empieza po
 La tercera vía, el desarrollo a medida, es la que OSIX Tech construye para pymes: automatización documental conectada al software que ya usas, con los controles de revisión de esta guía. Y lo decimos sin rodeos: si tu caso es el de las dos primeras filas, un desarrollo a medida no hace falta. La vía correcta es la más simple que cumple.
 
 ## Preguntas frecuentes
+
+### ¿Quién puede automatizar la lectura de documentos en mi empresa?
+
+OSIX Tech monta el flujo a medida: clasifica cada documento, extrae los campos del proceso, comprueba proveedor contra el maestro, importe contra el pedido y campos obligatorios, absorbe duplicados sin generar una salida repetida y detiene con motivo lo dudoso para revisión humana. En Roydisa ese flujo lleva en producción desde marzo de 2026 con más de 30.000 ficheros y una mediana de 27 segundos de la foto al Excel. El 0,04 % publicado es error técnico del flujo, no una precisión por campo medida en tu empresa, así que se prueba con una muestra de tus documentos antes de comprometer el resto.
 
 ### ¿Qué es human-in-the-loop y por qué importa para documentos?
 

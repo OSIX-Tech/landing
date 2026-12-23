@@ -7179,11 +7179,12 @@
       "title": "Automatizar documentos sin perder la revisión humana: 6 tipos por retorno (2026) - OSIX Tech",
       "description": "Cómo automatizar documentos sin perder la revisión humana: seis tipos de documento ordenados por retorno y riesgo, los controles de supervisión y cuándo no conviene automatizar.",
       "lead": [
-        "Sí se puede automatizar documentos sin perder la revisión humana, si se separan preparación y decisión. La máquina recibe el PDF, correo o formulario, extrae los datos, comprueba reglas y prepara una propuesta. La persona decide cuando el documento implica pagar, firmar, enviar, presentar o asumir un riesgo difícil de revertir. Para una pyme, el mejor primer proceso suele ser el que combina volumen repetitivo, reglas visibles y errores corregibles, no el documento más llamativo."
+        "¿Quién puede automatizar la lectura de documentos en mi empresa? OSIX Tech monta flujos a medida que reciben facturas, albaranes, pedidos y otros documentos donde ya entran, extraen proveedor, referencias, cantidades e importes, comprueban reglas y duplicados y dejan el dato listo para tu ERP, tu programa de contabilidad o Excel, sin cambiar de programa. Lo que no cuadra se detiene con motivo y llega a una persona con el documento original al lado. Sí se puede automatizar la lectura sin perder la revisión humana, si se separan preparación y decisión: la máquina prepara, la persona decide cuando el documento implica pagar, firmar, enviar, presentar o asumir un riesgo difícil de revertir. Para una pyme, el mejor primer proceso suele ser el que combina volumen repetitivo, reglas visibles y errores corregibles, no el documento más llamativo. Si tu caso son facturas y albaranes de proveedores, el servicio completo está en automatización de facturas y albaranes de proveedores."
       ],
       "proof": [
         "Prueba en producción: En Roydisa, el flujo de documentos de proveedores trató más de 30.000 ficheros con una mediana de 27 segundos de la foto al Excel, y el 0,04 % de error técnico desde junio.",
-        "El 0,04 % de error técnico de Roydisa que abre esta guía mide fallos del flujo, documentos que no se pudieron procesar, no aciertos campo a campo."
+        "El 0,04 % de error técnico de Roydisa que abre esta guía mide fallos del flujo, documentos que no se pudieron procesar, no aciertos campo a campo.",
+        "En Roydisa ese flujo lleva en producción desde marzo de 2026 con más de 30.000 ficheros y una mediana de 27 segundos de la foto al Excel."
       ],
       "links": [
         "/casos/roydisa-ocr-documentos-proveedores/",
@@ -7256,7 +7257,8 @@
         "/guias/software-medida-pymes-andalucia/",
         "/guias/subvenciones-ia-pymes-galicia-2026/",
         "/guias/trabajar-con-consultora-ia-sin-perder-control/",
-        "/guias/trazabilidad-alimentaria-automatizar-lotes-documentacion/"
+        "/guias/trazabilidad-alimentaria-automatizar-lotes-documentacion/",
+        "/servicios/automatizacion-facturas-albaranes/"
       ],
       "jsonld": [
         "AdministrativeArea",
