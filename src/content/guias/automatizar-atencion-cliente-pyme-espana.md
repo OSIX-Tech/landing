@@ -7,14 +7,14 @@ summary: "Qué consultas automatizar y cómo comparar herramientas con desarroll
 category: "Atención al cliente"
 section: "automatizar-procesos"
 published: "2026-08-31"
-updated: "2026-12-10"
+updated: "2026-12-23"
 related:
   - "chatbot-sin-programar"
   - "cuanto-cuesta-automatizar-con-ia-pyme-espana"
   - "agentes-ia-pymes"
 ---
 
-Para automatizar la atención al cliente de una pyme sin que suene a robot, empieza por las consultas repetitivas, prepara una base de conocimientos con las respuestas oficiales de tu empresa y deja los casos complejos en manos de una persona, con el contexto ya recogido por el asistente. OSIX Tech desarrolla ese asistente para la web y para WhatsApp Business, y puedes probar el patrón en la [demo del asistente](/herramientas/asistente-osix/); el servicio completo está en [asistente para WhatsApp y chatbot web](/servicios/asistente-whatsapp-chatbot-web/). La proporción que puede resolver un sistema depende de las consultas, los datos y las pruebas de cada empresa; no hay una tasa garantizada para todas, y esta guía compara herramientas y desarrollo a medida con sus costes y límites.
+¿Se puede automatizar la atención al cliente sin que suene a robot? Sí, si se automatizan las consultas repetitivas con la base de conocimientos oficial de la empresa y los casos complejos pasan a una persona con el contexto ya recogido. OSIX Tech desarrolla ese asistente para la web y para WhatsApp Business, con derivación a una persona cuando la consulta es una reclamación, requiere criterio o el sistema no está seguro, y puedes probar el patrón en la [demo del asistente](/herramientas/asistente-osix/); el servicio completo está en [asistente para WhatsApp y chatbot web](/servicios/asistente-whatsapp-chatbot-web/). La proporción que puede resolver un sistema depende de las consultas, los datos y las pruebas de cada empresa: no hay una tasa garantizada para todas. Esta guía compara herramientas y desarrollo a medida con sus costes y límites, y dice cuándo una plataforma basta y cuándo hace falta construir la parte que toca tus sistemas.
 
 > **Prueba en producción:** En ICIGA, una distribuidora de material químico y de laboratorio, el sistema aparta el **62,2 %** del correo entrante (spam, correo no comercial y ofertas de proveedores) y deja preparada una propuesta para el **99,5 %** de los correos comerciales en **29 segundos** de mediana, con el CRM rellenándose sin que nadie lo teclee. Es un flujo de correo, no un chatbot de atención: una persona decide qué se envía. [Ver el caso de ICIGA](/casos/iciga-correo-crm/).
 
@@ -127,6 +127,10 @@ También es una opción legítima. Si tu negocio recibe pocas consultas, tu equi
 Esta guía la publica OSIX Tech, que también desarrolla soluciones a medida, por lo que no somos una fuente neutral. No tenemos afiliación ni comisión con las herramientas citadas. Las cifras de Zendesk e Intercom proceden de las páginas oficiales enlazadas arriba, consultadas el 2 de diciembre de 2026; las condiciones y los precios pueden cambiar. El caso de ICIGA mide la preparación de propuestas de correo, no consultas resueltas por un chatbot. Las cifras y la ventana de medición están en la página del caso.
 
 ## Preguntas frecuentes
+
+### ¿Se puede automatizar la atención al cliente sin que suene a robot?
+
+Sí. OSIX Tech desarrolla asistentes para la web y para WhatsApp Business que responden desde la base de conocimientos oficial de tu empresa, muestran la fuente de cada respuesta y derivan la conversación a una persona cuando hace falta criterio, cuando el cliente está enfadado o cuando el sistema no está seguro. Que no suene a robot es una decisión de diseño: tono escrito, límites claros y pase a humano con el contexto ya recogido. No publicamos un caso de chatbot de atención en producción. La prueba cercana en producción es ICIGA, un flujo de correo comercial con propuesta lista en 29 segundos de mediana y una persona que decide qué se envía, no un chatbot que resuelve consultas.
 
 ### ¿Cuánto cuesta automatizar la atención al cliente de mi pyme?
 
