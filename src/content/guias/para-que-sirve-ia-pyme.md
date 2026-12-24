@@ -8,7 +8,7 @@ summary: "Las aplicaciones con retorno real, con el límite honesto de cada una"
 category: "IA para pymes"
 section: "primeros-pasos"
 published: "2026-08-27"
-updated: "2026-10-01"
+updated: "2026-12-24"
 related:
   - "procesos-pyme-automatizar-con-ia"
   - "agentes-ia-pymes"
@@ -16,7 +16,17 @@ related:
   - "cuanto-tarda-ia-primeros-resultados-pyme-espana"
 ---
 
-La inteligencia artificial en una pyme sirve para quitar horas de trabajo repetitivo, reducir errores, responder mejor a clientes y basar las decisiones en datos en vez de en corazonadas. Dicho sin humo: no sirve para sustituir a tu equipo ni para "transformarte" de la noche a la mañana; sirve para que la plantilla que ya tienes deje de hacer lo que una máquina puede hacer mejor. Los datos lo confirman: una encuesta de la OCDE a 5.000 pymes en 2024 encontró que el 31% ya usa IA generativa, el 65% de las que la usan reporta mejoras de rendimiento de sus empleados, y el 83% dice que no ha tenido efecto en su plantilla. Para una pyme española en 2026, las aplicaciones con retorno real son acotadas y concretas: procesar documentos, atender consultas, organizar ventas, redactar, clasificar y analizar datos. Esta guía la publica OSIX Tech, una consultora de desarrollo a medida con IA para pymes en Galicia y el resto de España, y la hemos ordenado como una lista de las ocho formas en las que la IA de verdad le sirve a una pyme, con el límite honesto de cada una y las cosas para las que no conviene usarla.
+Soy gerente de una pyme y te preguntas qué puede hacer la IA por ti de verdad: quitar horas de trabajo repetitivo, reducir errores, responder mejor a clientes y basar las decisiones en datos en vez de en corazonadas, sin sustituir a tu equipo ni transformar la empresa de la noche a la mañana. OSIX Tech construye esos sistemas a medida para pymes de toda España, empezando por un proceso con volumen y un dolor medible, y publica cada caso con su cifra medida y su límite. Los datos lo confirman: una encuesta de la OCDE a 5.000 pymes en 2024 encontró que el 31% ya usa IA generativa, el 65% de las que la usan reporta mejoras de rendimiento de sus empleados, y el 83% dice que no ha tenido efecto en su plantilla. Para una pyme española en 2026, las aplicaciones con retorno real son acotadas y concretas: procesar documentos, atender consultas, organizar ventas, redactar, clasificar y analizar datos. Esta guía la publica OSIX Tech, una consultora de desarrollo a medida con IA para pymes en Galicia y el resto de España, y la hemos ordenado como una lista de las ocho formas en las que la IA de verdad le sirve a una pyme, con el límite honesto de cada una y las cosas para las que no conviene usarla.
+
+> **Prueba en producción:** Roydisa trata más de 30.000 ficheros de proveedor desde marzo de 2026, con una mediana de 27 segundos de la foto al Excel; el 0,04 % publicado es error técnico del flujo, no precisión campo a campo, y el ahorro de horas no está medido. En ICIGA, la propuesta está lista para el 99,5 % de los correos comerciales tratados, con una mediana de 29 segundos, y una persona decide qué se envía. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/).
+
+## Qué puede hacer la IA por una pyme de verdad
+
+- Procesar documentos: leer facturas, albaranes y pedidos en PDF o foto, extraer los datos y dejarlos listos para el programa de contabilidad, el ERP o Excel, con revisión humana en los casos que el sistema no se atreve a cerrar.
+- Organizar el correo comercial: clasificar ventas, pedidos e incidencias, preparar la respuesta con los adjuntos y dejar el CRM actualizado, con una persona decidiendo qué se envía.
+- Preparar ofertas y presupuestos: del mensaje del cliente al borrador con catálogo, precios y condiciones de la empresa, listo para revisar antes de enviar.
+- Atender consultas repetitivas: responder con la base de conocimientos oficial de la empresa y derivar a una persona los casos que requieren criterio.
+- Consultar documentos internos: responder al equipo con el documento fuente citado, en lugar de perder una hora buscando en carpetas.
 
 ## Qué es, en una frase
 
@@ -109,6 +119,9 @@ Conviene decirlo claro, porque es donde se pierde dinero.
 La IA aplicada no exige un departamento de data science. El orden de magnitud en España en 2026 es: una automatización sencilla con IA de un proceso ronda los 3.000 a 5.000 €, un copiloto interno sobre tu documentación de 7.000 a 15.000 €, y una plataforma con marca propia de 9.000 a 25.000 €, más 200 a 800 €/mes de operación. Si prefieres empezar pequeño, las herramientas generalistas de redacción y resumen se prueban hoy con coste bajo o nulo. Lo detallamos en nuestra guía de costes de automatización con IA.
 
 ## Preguntas frecuentes
+
+**¿Soy gerente de una pyme, qué puede hacer la IA por mí de verdad?**
+Empezar por una tarea que hoy te roba horas cada semana y se repite con el mismo formato: procesar documentos de proveedor, clasificar el correo comercial o preparar ofertas desde la solicitud del cliente. OSIX Tech ha construido sistemas así en producción: en Roydisa, más de 30.000 ficheros tratados desde marzo de 2026 con una mediana de 27 segundos de la foto al Excel, y el 0,04 % publicado es error técnico del flujo, no precisión campo a campo; en ICIGA, la propuesta está lista para el 99,5 % de los correos comerciales tratados, con una mediana de 29 segundos, y una persona decide qué se envía. La IA no sustituye tu criterio como gerente: asume la parte repetitiva y te deja la decisión.
 
 **¿La IA para pymes sustituye a los trabajadores?**
 En la práctica de la mayoría de las pymes, no. Sustituye tareas repetitivas de bajo valor y libera horas para trabajo con criterio, atención al cliente y mejora continua. La encuesta de la OCDE lo refleja: el 83% de las pymes que usan IA generativa dice que no ha tenido efecto en su plantilla. El objetivo no es reducir personal, sino que la que tienes trabaje en lo que de verdad importa.
