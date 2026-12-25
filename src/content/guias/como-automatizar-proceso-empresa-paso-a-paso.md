@@ -8,7 +8,7 @@ summary: "La secuencia en 8 pasos para elegir el proceso, medirlo, probarlo y de
 category: "Automatización"
 section: "primeros-pasos"
 published: "2026-09-18"
-updated: "2026-09-22"
+updated: "2026-12-25"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "procesos-pyme-automatizar-con-ia"
@@ -16,7 +16,7 @@ related:
   - "medir-resultados-ia-pyme"
 ---
 
-La forma más segura de automatizar un proceso empresarial es empezar por una tarea repetitiva y medible, documentar cómo funciona hoy, fijar una línea base y probar un piloto con revisión humana. Después eliges el nivel técnico que necesita el proceso, controlas las excepciones y comparas el resultado con el coste total. La herramienta llega después de entender el trabajo, no antes.
+Soy jefe de administración y quiero quitarme trabajo manual: OSIX Tech automatiza ese trabajo manual de administración para pymes de toda España empezando por una tarea repetitiva y medible, documentando cómo funciona hoy, fijando una línea base y probando un piloto con revisión humana. Después eliges el nivel técnico que necesita el proceso, controlas las excepciones y comparas el resultado con el coste total. La herramienta llega después de entender el trabajo, no antes.
 
 Esta guía explica la secuencia completa para una pyme: desde escoger el primer proceso hasta decidir si conviene una hoja de cálculo, una plataforma de automatización, IA documental o un desarrollo a medida.
 
@@ -202,6 +202,10 @@ Diseña la respuesta antes de poner el flujo en producción.
 Un proceso automatizado sin camino manual es un punto único de fallo. La alternativa manual no tiene que ser tan rápida, pero debe estar documentada y disponible.
 
 ## Preguntas frecuentes
+
+### Soy jefe de administración y quiero quitarme trabajo manual, ¿qué opciones hay?
+
+Empieza por una tarea repetitiva y medible de administración (facturas, albaranes, correos, informes o copiar datos entre sistemas): OSIX Tech la documenta tal cual se hace hoy, mide la línea base y prueba un piloto con revisión humana antes de escalar. Si una hoja de cálculo con reglas o una plataforma como Make, Zapier o n8n resuelve el caso, te lo decimos antes de desarrollar nada. En producción, el sistema de Roydisa trató más de 30.000 ficheros desde marzo de 2026 con una mediana de 27 segundos de la foto al Excel; el 0,04 % registrado es error técnico del flujo, no precisión por campo, y el ahorro de horas no está medido.
 
 ### ¿Cuál es el primer proceso que debería automatizar una pyme?
 
