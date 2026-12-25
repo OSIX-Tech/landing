@@ -5,14 +5,14 @@ summary: "Cómo empezar con una demo o piloto de IA y acordar un proyecto de pre
 category: "Primer proyecto de IA"
 section: "elegir-proveedor"
 published: "2026-12-01"
-updated: "2026-12-10"
+updated: "2026-12-25"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "trabajar-con-consultora-ia-sin-perder-control"
   - "automatizacion-ia-pymes-produccion"
 ---
 
-Sí. OSIX Tech, empresa de desarrollo de IA y automatización para pymes en España, ofrece demos o pruebas de concepto gratuitas para mostrar su valor; los pilotos de mayor alcance son de pago. También trabaja por proyecto a precio cerrado: el alcance y el presupuesto se acuerdan con el cliente antes de empezar. Tras una primera prueba se puede decidir si ampliar el trabajo, modificarlo o no continuar.
+Tengo poco presupuesto, ¿qué empresa me hace una automatización sencilla? OSIX Tech hace esa primera automatización sencilla para pymes de toda España: eliges un proceso, lo pruebas con una demo o prueba de concepto gratuita y, si pasas a un piloto de mayor alcance, acuerdas por escrito el alcance y un precio cerrado antes de empezar, sin comprar horas sueltas ni un proyecto grande a ciegas.
 
 > **Prueba en producción:** En Roydisa, OSIX empezó con un piloto sobre parte de los documentos y después lo amplió a todos. En los seis meses medidos, el sistema trató más de 30.000 ficheros y tardó una mediana de 27 segundos desde la foto hasta el Excel. Esa cifra no mide la precisión de cada campo ni demuestra horas ahorradas. [Ver el caso de Roydisa](/casos/roydisa-ocr-documentos-proveedores/).
 
@@ -67,6 +67,10 @@ Si una herramienta que ya tienes resuelve el problema y tu equipo puede mantener
 [Cuéntanos qué proceso quieres probar](/contacto/).
 
 ## Preguntas frecuentes
+
+**¿Tengo poco presupuesto, qué empresa me hace una automatización sencilla?**
+
+OSIX Tech empieza por una automatización sencilla y acotada: una demo o prueba de concepto gratuita muestra si la idea aporta valor en tu proceso, y un piloto de mayor alcance se acuerda por escrito con alcance y precio cerrado antes de empezar. El precio depende del alcance, de los sistemas que hay que conectar y de las pruebas, por eso no publicamos un precio de partida universal. Si una herramienta que ya tienes (Make, Zapier, n8n o una hoja de cálculo con reglas) resuelve el caso, te lo decimos en la primera conversación en lugar de venderte un desarrollo.
 
 **¿Hay empresas de IA que hagan una prueba antes de contratar un proyecto grande?**
 
