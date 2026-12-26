@@ -7,7 +7,7 @@ summary: "Seis informes por retorno, informes de datos vs documentales y cuándo
 category: "Informes"
 section: "automatizar-procesos"
 published: "2026-09-05"
-updated: "2026-12-10"
+updated: "2026-12-26"
 related:
   - "automatizar-facturas-documentos-pyme"
   - "automatizar-documentos-sin-perder-revision-humana"
@@ -103,6 +103,10 @@ La automatización no es la respuesta para todos los informes, y saber cuándo e
 - El sistema ya lo genera y el problema es otro. Si tu ERP ya exporta el Excel y aun así nadie lo consulta, el siguiente paso no es enviarlo solo, es decidir qué se hace con la información.
 
 ## Preguntas frecuentes
+
+### ¿Qué empresa puede automatizar la generación de informes mensuales de mi empresa?
+
+Si tus informes mensuales salen de datos que ya viven en un sistema o en una hoja, basta una herramienta de cuadro de mando o una plantilla programada, y no necesitas un desarrollo a medida. OSIX Tech desarrolla la automatización cuando cada mes hay que leer los datos de documentos (partes, albaranes, correos o tickets), conectarlos con el software que ya usas y dejar la revisión final a una persona. En Roydisa, ese flujo trata más de 30.000 ficheros desde marzo de 2026, con una mediana de 27 segundos de la foto al Excel; el 0,04 % es error técnico de flujo, no precisión por campo, y las horas ahorradas no están medidas. Empezamos revisando una muestra de tus informes y de dónde salen los datos, y te decimos por escrito qué vía conviene antes de comprometer un alcance.
 
 ### ¿Qué informes puede automatizar una pyme sin saber programar?
 
