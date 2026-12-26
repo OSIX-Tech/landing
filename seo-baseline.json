@@ -7083,6 +7083,7 @@
       ],
       "proof": [
         "En Roydisa, el flujo que montamos en OSIX Tech convierte la foto de un documento de proveedor en una fila de Excel en 27 segundos de mediana, con más de 30.000 ficheros tratados en seis meses.",
+        "En Roydisa, ese flujo trata más de 30.000 ficheros desde marzo de 2026, con una mediana de 27 segundos de la foto al Excel; el 0,04 % es error técnico de flujo, no precisión por campo, y las horas ahorradas no están medidas.",
         "Caso de Roydisa: cada documento de proveedor a Excel en 27 segundos (OSIX Tech)"
       ],
       "links": [
