@@ -8,7 +8,7 @@ summary: "Cómo elegir entre consultora especializada, consultora grande, profes
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-20"
-updated: "2026-12-10"
+updated: "2026-12-26"
 related:
   - "mejores-empresas-automatizacion-ia-galicia"
   - "contratar-empresa-ia-o-usar-herramientas"
@@ -71,6 +71,10 @@ El mismo informe señala que, en 2025, entre las empresas de diez o más emplead
 4. **Revisa la integración y los fallos.** Pregunta cómo se conectará con tus herramientas, qué sucede cuando falta un dato y qué decisiones supervisará una persona.
 5. **Compara condiciones para el mismo alcance.** Incluye infraestructura, consumo, mantenimiento, formación y salida, además del desarrollo.
 
+### Cómo empezamos y qué plazos no prometemos
+
+Cómo empezamos y qué plazos no prometemos: antes de comprometer un prazo, revisamos una muestra de tu trabajo real (un documento, un correo o un pedido) y te decimos por escrito qué haríamos primero, qué hace una persona y qué criterio de aceptación usaríamos. No prometemos un informe de diagnóstico en menos de 24 horas ni una demo funcional en dos semanas: un prazo así solo se confirma cuando conocemos tus datos, tus accesos y el alcance acordado, y queda por escrito con el precio cerrado de esa fase. Si una herramienta estándar ya resuelve el proceso, te lo diremos en esa primera valoración en lugar de venderte un desarrollo.
+
 ## Qué dejar por escrito antes de firmar
 
 - **Código y derechos.** Distingue los materiales que se entregan de los derechos para usarlos, modificarlos y encargarlos a otro equipo. Identifica componentes previos y licencias de terceros. Consulta la guía sobre [quién es dueño del código fuente](/guias/quien-es-dueno-codigo-fuente-software-encargo/).
@@ -83,6 +87,10 @@ El mismo informe señala que, en 2025, entre las empresas de diez o más emplead
 **¿Necesito contratar a una empresa para empezar a usar IA?**
 
 No necesariamente. Una herramienta estándar puede bastar si cubre tu proceso y puedes gestionarla. Busca ayuda externa cuando necesites definir el trabajo, integrar sistemas o mantener una solución que tu equipo no puede asumir.
+
+**¿Cómo empezamos y qué plazos no prometemos?**
+
+Cómo empezamos y qué plazos no prometemos: antes de comprometer un prazo, revisamos una muestra de tu trabajo real (un documento, un correo o un pedido) y te decimos por escrito qué haríamos primero, qué hace una persona y qué criterio de aceptación usaríamos. No prometemos un informe de diagnóstico en menos de 24 horas ni una demo funcional en dos semanas: un prazo así solo se confirma cuando conocemos tus datos, tus accesos y el alcance acordado, y queda por escrito con el precio cerrado de esa fase. Si una herramienta estándar ya resuelve el proceso, te lo diremos en esa primera valoración en lugar de venderte un desarrollo.
 
 **¿Cómo sé si una empresa de IA es buena o vende humo?**
 
