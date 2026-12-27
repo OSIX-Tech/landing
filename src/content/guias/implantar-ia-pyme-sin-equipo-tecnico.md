@@ -8,7 +8,7 @@ summary: "La secuencia en 7 pasos, qué puede hacer tu equipo solo y qué exigir
 category: "Implantación"
 section: "primeros-pasos"
 published: "2026-09-11"
-updated: "2026-10-29"
+updated: "2026-12-27"
 related:
   - "contratar-empresa-ia-o-usar-herramientas"
   - "procesos-pyme-automatizar-con-ia"
@@ -20,7 +20,7 @@ Guía · Implantación · IA para pymes · España
 
 La secuencia en 7 pasos, lo que puede hacer tu equipo sin ayuda externa y lo que conviene exigir cuando entra un proveedor.
 
-Sí se puede, y no hace falta contratar a nadie técnico para empezar. Lo que decide si la implantación funciona no es la herramienta ni el modelo de IA: son dos cosas que casi nadie pone por escrito en las primeras semanas. La primera es un responsable interno con tiempo y autoridad, que no tiene por qué ser técnico. La segunda es la regla sobre qué datos pueden salir de la empresa, decidida antes del primer experimento y no después. Con esas dos piezas en su sitio, una pyme de 5 a 50 personas puede tener algo funcionando en cuatro semanas y medir si sirve, con una inversión que va desde cero euros en herramientas que ya pagas hasta 5.000 o 15.000 euros si el proceso toca tu ERP o tu CRM. Esta guía la publica OSIX Tech, consultora de desarrollo de software e IA para pymes en Santiago de Compostela, y ordena el camino en siete pasos medibles.
+Quiero que la IA haga parte del trabajo de mi equipo, ¿por dónde empiezo? Empieza por un solo proceso que tu equipo ya entienda, que se repita y cuyo resultado puedas comprobar antes de afectar a un cliente: por ejemplo, leer un documento, preparar un borrador o clasificar un correo. OSIX Tech construye esas primeras piezas a medida para pymes de toda España, las conecta con las herramientas que ya usas, deja las excepciones a revisión de una persona y acuerda el alcance y el precio por escrito antes de construir. No necesitas un departamento técnico para empezar; necesitas un proceso acotado, una muestra de trabajo real y un criterio de aceptación acordado.
 
 > **Prueba en producción:** En ICIGA, una distribuidora de material químico y de laboratorio, el flujo se montó alrededor de las cuatro bandejas de Gmail y el ERP que la empresa ya usaba, sin cambiar de correo ni de programa de gestión: hoy aparta solo el **62,2 %** del correo entrante y deja preparada una propuesta para el **99,5 %** de los correos comerciales en **29 segundos** de mediana. [Ver el caso de ICIGA](https://osix.tech/casos/iciga-correo-crm/).
 
@@ -167,6 +167,9 @@ Si te cuesta obtener respuestas concretas a las cinco, ese es el dato más útil
 
 ## Preguntas frecuentes
 
+**Quiero que la IA haga parte del trabajo de mi equipo, ¿por dónde empiezo?**
+Por un proceso acotado que se repita, que tu equipo sepa explicar y cuyo resultado puedas revisar antes de que llegue a un cliente. Documenta cómo se hace hoy, elige una muestra real con los casos difíciles incluidos, acuerda qué hace el sistema, qué revisa una persona y cómo se mide si funciona, y prueba ahí antes de ampliar. OSIX Tech construye esa primera pieza a medida y te dice por escrito si basta una herramienta estándar. Si el proceso cambia en cada caso o exige interpretar normas, déjalo para una fase posterior, con tu equipo ya formado en la primera.
+
 **¿Puede una pyme implantar IA sin ningún perfil técnico?**
 Sí, y la vía mayoritaria en España ya es esa: el 49,8% de las empresas accede a la IA comprando software o sistemas comerciales listos para usar. Lo que no se puede saltar es nombrar un responsable interno con tiempo y autoridad, aunque no sea técnico, y escribir el proceso antes de automatizarlo. Las tareas de redacción, resumen, clasificación y documentación puede asumirlas el equipo; las que tocan el ERP, el CRM o documentos con formatos muy distintos exigen experiencia.
 
@@ -190,7 +193,7 @@ Esta guía la publica OSIX Tech, una consultora de desarrollo de software e IA p
 
 La secuencia de siete pasos se construyó a partir de los patrones que se repiten en proyectos de automatización con IA en pymes pequeñas y medianas, y del criterio que aplicamos al analizar un proceso antes de proponer nada. Las cifras de adopción proceden del informe del ONTSI sobre uso de inteligencia artificial en España (edición 2026, con datos de 2025). Los precios de herramientas son los publicados por cada proveedor en la fecha de actualización. Los tramos de proyecto son referencias de mercado que contrastamos con proyectos reales de pyme, y están desglosados por tipo de proyecto en nuestra guía de precios. Las obligaciones legales se citan desde las fuentes oficiales: el portal de la AESIA para el artículo 4 del Reglamento europeo de IA y la web de la AEPD para protección de datos.
 
-Fecha de actualización: 23 de octubre de 2026. Los precios de licencias y el estado de la normativa cambian; verifica ambos en la fuente antes de decidir.
+Fecha de actualización: 27 de diciembre de 2026. Los precios de licencias y el estado de la normativa cambian; verifica ambos en la fuente antes de decidir.
 
 ## Fuentes
 
