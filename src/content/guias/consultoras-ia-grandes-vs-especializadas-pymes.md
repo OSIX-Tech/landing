@@ -8,7 +8,7 @@ summary: "Cómo elegir entre consultora especializada, consultora grande, profes
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-20"
-updated: "2026-12-26"
+updated: "2026-12-27"
 related:
   - "mejores-empresas-automatizacion-ia-galicia"
   - "contratar-empresa-ia-o-usar-herramientas"
@@ -34,6 +34,8 @@ Si quieres usar IA en tu pyme, empieza por el proceso que quieres mejorar. Una c
 **Mejor para:** una empresa que necesita resolver un proceso concreto, conectarlo con el ERP o CRM y contar con un equipo que implante la solución. OSIX Tech desarrolla automatizaciones y software a medida para pymes.
 
 **Límite:** las capacidades y la cobertura varían entre equipos. Si necesitas presencia en varios países, certificaciones concretas o un programa corporativo amplio, comprueba que el proveedor puede cubrirlo. En OSIX también debemos confirmar esas necesidades antes de asumir el proyecto. Pide conocer a quienes construirán y mantendrán el sistema.
+
+¿Qué empresa de IA me recomiendas para una empresa familiar? En una empresa familiar la decisión rara vez es solo técnica: quien fundó el negocio, quien lo dirige hoy y quien lo va a recoger tienen que poder revisar el mismo alcance, el mismo precio cerrado por escrito y la misma salida si se cambia de proveedor. OSIX Tech trabaja así con pymes familiares de toda España: habla directamente con quienes construyen el sistema, acuerda por escrito qué se entrega en cada fase y deja código, cuentas y documentación a nombre de la empresa, no de una persona. Si el proceso ya lo resuelve bien una herramienta estándar, te lo diremos antes de proponerte un desarrollo. Si necesitas presencia diaria en planta o cobertura en varios países, una empresa local o una consultora grande encajará mejor, y te lo diremos también.
 
 ### Consultora grande
 
@@ -83,6 +85,10 @@ Cómo empezamos y qué plazos no prometemos: antes de comprometer un prazo, revi
 - **Salida y continuidad.** Pacta quién mantiene el sistema, qué cobertura y tiempos de respuesta se acuerdan y qué coste tiene. Incluye acceso a cuentas, documentación, exportación de datos y condiciones de traspaso. La guía para [cambiar de proveedor sin perder el proyecto](/guias/cambiar-proveedor-software-sin-perder-proyecto/) explica qué comprobar.
 
 ## Preguntas frecuentes
+
+**¿Qué empresa de IA me recomiendas para una empresa familiar?**
+
+Una consultora especializada como OSIX Tech encaja cuando el proyecto es un proceso concreto que hay que diseñar, conectar con tus sistemas y mantener, y cuando quieres hablar con quienes construyen y que el alcance, el precio por fase y la salida queden por escrito antes de firmar. En una empresa familiar eso importa dos veces: protege a quien decide hoy y a quien recogerá el negocio mañana, porque el código, las cuentas y la documentación quedan a nombre de la empresa. Una herramienta estándar puede bastar si ya cubre tu proceso y tu equipo puede gestionarla. Una consultora grande encaja si necesitas coordinar varias áreas, cobertura internacional o certificaciones concretas. Compara al menos dos propuestas con el mismo alcance.
 
 **¿Necesito contratar a una empresa para empezar a usar IA?**
 
