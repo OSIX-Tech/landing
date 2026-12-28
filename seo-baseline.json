@@ -5974,10 +5974,11 @@
       "title": "Cómo automatizar la gestión de pedidos en una distribuidora gallega - OSIX Tech",
       "description": "Cómo conectar pedidos, ERP, stock, almacén y facturación en una distribuidora. Qué automatizar primero y cómo controlar errores sin cambiar de sistema por defecto.",
       "lead": [
-        "Una distribuidora puede automatizar la gestión de pedidos conectando la entrada de cada solicitud con su ERP, el stock, la preparación, la entrega y la facturación. No hace falta empezar cambiando de ERP ni añadiendo un sistema de almacén: primero hay que eliminar una tarea manual concreta, fijar qué sistema manda sobre cada dato y revisar los casos dudosos antes de que afecten al cliente o al inventario."
+        "Tengo una distribuidora y vamos locos con los pedidos, ¿qué hacemos? Empieza por un solo flujo repetitivo, no por cambiar de ERP: el pedido que llega por correo, PDF, foto o WhatsApp se registra una vez, se valida contra cliente, referencias, cantidades, tarifas y stock, y las excepciones quedan en una cola de revisión con el motivo visible. OSIX Tech construye esa primera pieza a medida para distribuidoras de toda España, la conecta con el ERP que ya usas cuando sus opciones de acceso lo permitan y acuerda el alcance y el precio por escrito antes de construir."
       ],
       "proof": [
-        "Prueba en producción: En ICIGA, distribuidora de material químico y de laboratorio, el 62,2 % del correo entrante era ruido."
+        "Prueba en producción: En ICIGA, distribuidora de material químico y de laboratorio, el 62,2 % del correo entrante era ruido.",
+        "En ICIGA, distribuidora de material químico y de laboratorio, el sistema deja preparada una propuesta para el 99,5 % de los correos comerciales en una mediana de 29 segundos y registra cada operación en el CRM sin que nadie la teclee; esa cifra no mide la precisión de cada pedido en otra empresa."
       ],
       "links": [
         "/casos/iciga-correo-crm/",
