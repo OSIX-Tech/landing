@@ -59,7 +59,7 @@ export const faqs = [
   {
     question: '¿En cuánto tiempo se entrega un proyecto de IA?',
     answer:
-      'En proyectos de desarrollo a medida, entregamos una demo funcional en 2 semanas. El plazo total depende del alcance, las integraciones y las pruebas necesarias.',
+      'En proyectos de desarrollo a medida no prometemos una demo funcional en dos semanas ni un informe de diagnóstico en menos de 24 horas. Primero revisamos una muestra de tu trabajo real (un documento, un correo o un pedido) y acordamos por escrito el alcance, el precio cerrado de esa fase, qué hace una persona y qué criterio de aceptación usaremos. El plazo se confirma solo cuando conocemos tus datos, tus accesos y ese alcance.',
   },
   {
     question: '¿Dónde está OSIX Tech?',
