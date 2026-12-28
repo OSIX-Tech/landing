@@ -8,7 +8,7 @@ summary: "Comparativa de proveedores de software a medida en Galicia"
 category: "Desarrollo de software"
 section: "elegir-proveedor"
 published: "2026-10-23"
-updated: "2026-11-29"
+updated: "2026-12-28"
 related:
   - "mejores-empresas-desarrollo-software-espana"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
@@ -49,7 +49,7 @@ Orden alfabético. No es una clasificación.
 | **Inforges** | Implantación de CRM y ERP de terceros | Partner Gold de HubSpot, partner de Salesforce y agente digitalizador del Kit Digital | Empresas que necesitan un CRM estándar funcionando, no software propio |
 | **Innovatec Galicia** | Servicios informáticos integrales con desarrollo a medida | Integración entre sistemas distintos, incluidos entornos antiguos, y soporte posterior | Empresas con sistemas heredados que necesitan conectarlos sin rehacerlo todo |
 | **Irix Galicia** | Desarrollo a medida, redes y mantenimiento | Proveedor único de informática desde 2001, con programación, servidores y soporte | Empresas pequeñas que prefieren una sola empresa para software y sistemas |
-| **OSIX Tech** (consultora) | Desarrollo a medida y consultoría de IA | Aplicaciones, agentes y automatizaciones construidas para un proceso concreto | Pymes que quieren software nuevo con IA y una demo funcional en dos semanas |
+| **OSIX Tech** (consultora) | Desarrollo a medida y consultoría de IA | Aplicaciones, agentes y automatizaciones construidas para un proceso concreto | Pymes que quieren software nuevo con IA, construido por fases con alcance y precio acordados por escrito |
 | **Rowan Tech** | ERP, SGA y software empresarial a medida | Cooperativa con sede en Vigo, código propiedad del cliente y precios publicados por fases | Distribución, industria y logística que necesitan ERP o gestión de almacén a medida |
 | **Softigal** | Programas de gestión y facturación | Veinte años de producto, más de 750 clientes y más de diez sectores | Comercios y autónomos que quieren un programa de gestión probado |
 
@@ -107,9 +107,9 @@ Orden alfabético. No es una clasificación.
 
 ### OSIX Tech: desarrollo a medida con IA
 
-**Veredicto:** la propuesta de esta guía: construir el software que no existe, con IA dentro del proceso y una primera versión funcional en dos semanas.
+**Veredicto:** la propuesta de esta guía: construir el software que no existe, con IA dentro del proceso y una primera versión funcional acordada por escrito, sin prometer plazos antes de conocer tus datos, tus accesos y el alcance.
 
-**Qué publica:** nuestra [página de desarrollo a medida](/servicios/desarrollo-a-medida/) describe aplicaciones móviles, web y de escritorio, agentes inteligentes y automatizaciones, integradas con las herramientas que la empresa ya usa, sin obligarla a cambiar su forma de trabajar. Trabajamos desde Santiago de Compostela. Publicamos una demo funcional en dos semanas y un acuerdo de mantenimiento que detalla sistemas cubiertos, tiempos de respuesta y qué se presupuesta aparte, sin prometer disponibilidad 24/7. Los proyectos en producción están en [casos](/casos/), con lo que se entregó y cómo se midió, incluidos un distribuidor industrial y una distribuidora de laboratorio.
+**Qué publica:** nuestra [página de desarrollo a medida](/servicios/desarrollo-a-medida/) describe aplicaciones móviles, web y de escritorio, agentes inteligentes y automatizaciones, integradas con las herramientas que la empresa ya usa, sin obligarla a cambiar su forma de trabajar. Trabajamos desde Santiago de Compostela. No prometemos una demo funcional en dos semanas. Primero revisamos una muestra de tu trabajo real (un documento, un correo o un pedido) y acordamos por escrito el alcance, el precio cerrado de esa fase, qué hace una persona y qué criterio de aceptación usaremos. El plazo se confirma solo cuando conocemos tus datos, tus accesos y ese alcance. Mantenemos el acuerdo de mantenimiento que detalla sistemas cubiertos, tiempos de respuesta y qué se presupuesta aparte, sin prometer disponibilidad 24/7. Los proyectos en producción están en [casos](/casos/), con lo que se entregó y cómo se midió, incluidos un distribuidor industrial y una distribuidora de laboratorio.
 
 **Límite honesto:** somos un equipo joven y pequeño, con menos trayectoria que Irix desde 2001 o que Softigal con veinte años de producto. No publicamos tarifas. Si tu proyecto es un ERP completo con decenas de usuarios y soporte por turnos, una empresa con más estructura puede encajar mejor. Pide un caso de tu sector y compáralo con el de los demás.
 

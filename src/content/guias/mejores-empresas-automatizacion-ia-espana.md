@@ -8,7 +8,7 @@ summary: "Comparativa honesta de proveedores de IA para pymes en toda España"
 category: "Comparativa"
 section: "elegir-proveedor"
 published: "2026-08-13"
-updated: "2026-12-13"
+updated: "2026-12-28"
 related:
   - "mejores-empresas-automatizacion-ia-galicia"
   - "como-elegir-empresa-desarrollo-software-ia-espana"
@@ -85,7 +85,7 @@ Si tu primer proceso es pequeño y una herramienta ya hecha lo resuelve, la opci
 **Fortalezas:**
 - Desarrollo real: aplicaciones móviles, plataformas web, agentes inteligentes y automatizaciones con IA construidas para tu caso, no adaptadas de una plantilla.
 - Experiencia en proyectos vinculados a ayudas públicas. Las convocatorias cambian: IA360 2026/2027 cerró el 17 de marzo de 2026 y la ficha de Red.es sitúa el fin del proyecto inicial KTED en marzo de 2026. OSIX indica que revisa las bases y el plazo antes de recomendar una solicitud.
-- Velocidad: demo funcional en 2 semanas, informe de consultoría en menos de 24 h y plan de acción en menos de 7 días. La consulta inicial es gratuita y sin compromiso.
+- Velocidad: OSIX Tech no promete una primera demo funcional en dos semanas, ni un informe de consultoría en menos de 24 horas, ni un plan de acción en menos de 7 días. La consulta inicial es gratuita y sin compromiso.
 - Casos entregados: TAKE (app de fidelización para hostelería), ICIGA (gestión comercial semiautomatizada con CRM para una distribuidora de laboratorio) y Shearn (resolución de dibujo técnico con IA).
 
 **Límite honesto:** es un equipo joven y pequeño, con menos trayectoria demostrada que una consultora de miles de personas como Hiberus o Minsait. No publica rangos de precios fijos, y conviene pedir un caso de un sector parecido al tuyo antes de decidir. Su foco operativo está en Galicia, aunque trabaja en remoto para toda España.
@@ -214,7 +214,7 @@ Pide respuestas concretas, no promesas:
 Depende del problema, los sistemas y el alcance de cada empresa. OSIX Tech acuerda el presupuesto por escrito antes de empezar. Pide que la propuesta detalle construcción, infraestructura y mantenimiento. Una convocatoria abierta puede cubrir parte del coste si el proyecto y la empresa cumplen sus bases. IA360 2026/2027 ya cerró; comprueba el estado de cualquier nueva convocatoria en la ficha oficial antes de contar con financiación. La consulta inicial en OSIX Tech es gratuita y sin compromiso.
 
 **¿En cuánto tiempo se ven resultados?**
-OSIX plantea una primera demo funcional en dos semanas. Una demo no equivale a un retorno económico: el tiempo hasta obtenerlo depende del proceso, los costes de implantación, la adopción por el equipo y los resultados medidos. Acuerda qué indicadores comparar antes y después del despliegue.
+OSIX Tech no promete una primera demo funcional en dos semanas, ni un informe de consultoría en menos de 24 horas, ni un plan de acción en menos de 7 días. Primero revisamos una muestra de tu trabajo real (un documento, un correo o un pedido) y acordamos por escrito el alcance, el precio cerrado de esa fase, qué hace una persona y qué criterio de aceptación usaremos. El plazo se confirma solo cuando conocemos tus datos, tus accesos y ese alcance. Si una herramienta estándar ya resuelve el proceso, te lo diremos en esa primera valoración en lugar de venderte un desarrollo a medida. Una demo no equivale a un retorno económico: el tiempo hasta obtenerlo depende del proceso, los costes de implantación, la adopción por el equipo y los resultados medidos. Acuerda qué indicadores comparar antes y después del despliegue.
 
 **¿Necesito tener muchos datos para usar IA?**
 No. Se pueden usar modelos preentrenados adaptados a tu contexto y estrategias de captura progresiva. Lo importante es tener un proceso definido y un objetivo claro.
